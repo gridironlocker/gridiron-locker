@@ -1,16 +1,16 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 22,
+ "peak_mentions": 29,
  "stats": {
   "products": 97,
   "collections": 4,
   "images": 467,
   "avg_price": 23.83,
   "hot": 0,
-  "throwback": 0,
-  "steady": 97,
+  "throwback": 1,
+  "steady": 96,
   "gaps": 4,
   "moments": 4,
   "tracked_names": 18,
@@ -19,7 +19,7 @@
  "fti_rows": [
   {
    "name": "micah parsons",
-   "mentions": 22,
+   "mentions": 29,
    "index": 100,
    "status": "trending",
    "gap": false,
@@ -27,72 +27,54 @@
    "collection": "green-bay-packers"
   },
   {
-   "name": "bryce underwood",
-   "mentions": 16,
-   "index": 73,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "michigan"
-  },
-  {
    "name": "deshaun watson",
    "mentions": 15,
-   "index": 68,
+   "index": 52,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "cleveland-browns"
   },
   {
+   "name": "bryce underwood",
+   "mentions": 10,
+   "index": 34,
+   "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "michigan"
+  },
+  {
    "name": "dak prescott",
-   "mentions": 11,
-   "index": 50,
+   "mentions": 9,
+   "index": 31,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
   },
   {
-   "name": "kyle whittingham",
-   "mentions": 11,
-   "index": 50,
-   "status": "trending",
-   "gap": true,
-   "shoppable": false,
-   "collection": "michigan"
-  },
-  {
-   "name": "shedeur sanders",
-   "mentions": 6,
-   "index": 27,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
-  },
-  {
    "name": "matt lafleur",
-   "mentions": 5,
-   "index": 23,
+   "mentions": 8,
+   "index": 28,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "green-bay-packers"
   },
   {
-   "name": "myles garrett",
-   "mentions": 4,
-   "index": 18,
+   "name": "kyle whittingham",
+   "mentions": 7,
+   "index": 24,
    "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
+   "gap": true,
+   "shoppable": false,
+   "collection": "michigan"
   },
   {
    "name": "ceedee lamb",
    "mentions": 2,
-   "index": 9,
+   "index": 7,
    "status": "steady",
    "gap": false,
    "shoppable": false,
@@ -101,28 +83,28 @@
   {
    "name": "jordan love",
    "mentions": 2,
-   "index": 9,
+   "index": 7,
    "status": "steady",
    "gap": false,
    "shoppable": true,
    "collection": "green-bay-packers"
   },
   {
-   "name": "denzel ward",
-   "mentions": 1,
-   "index": 5,
-   "status": "steady",
-   "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
-  },
-  {
    "name": "todd monken",
    "mentions": 1,
-   "index": 5,
+   "index": 3,
    "status": "steady",
    "gap": false,
    "shoppable": false,
+   "collection": "cleveland-browns"
+  },
+  {
+   "name": "denzel ward",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
+   "gap": false,
+   "shoppable": true,
    "collection": "cleveland-browns"
   },
   {
@@ -171,6 +153,15 @@
    "collection": "cleveland-browns"
   },
   {
+   "name": "myles garrett",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "robert tonyan",
    "mentions": 0,
    "index": 0,
@@ -178,13 +169,22 @@
    "gap": false,
    "shoppable": true,
    "collection": "green-bay-packers"
+  },
+  {
+   "name": "shedeur sanders",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
   }
  ],
  "gaps": [
   {
    "name": "deshaun watson",
    "mentions": 15,
-   "index": 68,
+   "index": 52,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -192,30 +192,30 @@
   },
   {
    "name": "dak prescott",
-   "mentions": 11,
-   "index": 50,
+   "mentions": 9,
+   "index": 31,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
   },
   {
-   "name": "kyle whittingham",
-   "mentions": 11,
-   "index": 50,
-   "status": "trending",
-   "gap": true,
-   "shoppable": false,
-   "collection": "michigan"
-  },
-  {
    "name": "matt lafleur",
-   "mentions": 5,
-   "index": 23,
+   "mentions": 8,
+   "index": 28,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "green-bay-packers"
+  },
+  {
+   "name": "kyle whittingham",
+   "mentions": 7,
+   "index": 24,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "michigan"
   }
  ],
  "collections": [
@@ -228,12 +228,12 @@
    "products": 33,
    "avg_price": 23.3,
    "hot": 0,
-   "throwback": 0,
+   "throwback": 1,
    "gaps": [
     {
      "name": "deshaun watson",
      "mentions": 15,
-     "index": 68,
+     "index": 52,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -243,20 +243,20 @@
    "top_terms": [
     "browns",
     "cleveland",
-    "injury",
-    "vegas",
     "sunday",
+    "vegas",
     "night",
-    "watson",
-    "football"
+    "extension",
+    "football",
+    "watson"
    ],
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Rex Sunahara signs four-year contract extension with the Browns",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWRoRWtKNXJiR1JmQlRpSFF4Y29TRFRqY3ZrYVAybmNjRFJDLWlOa1hMNlpLU2dRRkRiN3loSTFMdFZETUtuYW1PLVZiazJpMEtFUkZwVTc4VmJhdjlWUFJtRHdobUFROURDdnpMUGdWYzNRcU54UENjTG5nQmwwRUVrSmpqMFM1WldzOFlsU2ZPWTRQalp2TGNmRzR1RGxNbmc?oc=5",
+     "title": "Cleveland Browns to celebrate Hulu\u2019s \u201cThe Land\u201d against the Las Vegas Raiders on Nov. 29",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTm50NUJUcTIxNE1KU0lEVDQyb2M1aWl1NklYMWFFSEpUN0VXWkhvX3k4UXN3WWpKQ29ZMks4Wi1CSzJoV0Q0VHpJMnZFbHdxQ2tqazFnUWFZdlJndncwcHgybVZkR0dwbWlhLWFoT2RURGpiOHM0OF9IckdocmMyX2JPUW9NY1MxQ3lWRy1tRUdMRXQ2bUswOHhiZjNmSk45LWNpZUw1dHBRcUlPMUFPOG1GbUdIY1czN2RUVTJxOA?oc=5",
      "source": "Cleveland Browns",
-     "pub": "Fri, 27 Nov 2026 20:36:10 GMT"
+     "pub": "Tue, 24 Nov 2026 19:03:43 GMT"
     },
     {
      "title": "Raiders' unofficial depth chart for Week 12 vs. Cleveland Browns",
@@ -271,16 +271,16 @@
      "pub": "Thu, 26 Nov 2026 20:00:00 GMT"
     },
     {
-     "title": "Cleveland Browns\u2019 Shedeur Sanders Receives Another Trade Update",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODZPdURZQlp4ZDFLTm5rcWJUbzY5WFBzNnRPdGlndS1HckwxY01jdy1TMUgzTzhxcjAxLV9tbU5jY2VUT0FBY2RkajVINGlVbEIwYjFpdEJOVXo0Z25Ick5IYVFfTlBPRVBFODYtUDRJU1RjeDd4R0Q4dEFkX2l2MFVlOUNwSGtVakNiZjNvVm5qS1JYWmdQdmpR?oc=5",
+     "title": "Aaron Rodgers Predicted to Take Browns\u2019 Job From Deshaun Watson",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSkhYaWU1QWEwZ05YSmVLbng1aXBMRF9zNHV3dW5VTGc2WUIxX1FhLWRIRVlGMFV6dmpmc1NlOHp6V1c5LVdCUVVFWGJlbnZRcnFTdWRRQzVEa2lKUHZfVGNwcFNBZUd5X1Jic1hVT1htSmZMR3Q0aVJLYm1WMnRmX1Rqcnl2cG1MX3Z5SWFRZlE?oc=5",
      "source": "Yahoo Sports",
-     "pub": "Wed, 25 Nov 2026 22:19:27 GMT"
+     "pub": "Thu, 26 Nov 2026 14:25:18 GMT"
     },
     {
-     "title": "Cleveland Browns can\u2019t give away a QB, even if they tried",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTm1TMWF3UEtlekY0WGdlNlVuYWJfNU1XZ3dJUHJNVzJKNHNHblFZM1NfeGVkSW9ValRkRklzTFgya01QT2I2YTdfeVdVdzQ5M3NPdU9JNFNuV1VPWWpsay1VRjR6NUl5R2MxbjhaLXJSQXRjb1BxUFlyRUp1MzdZNHd2eUxncUFvZUpPOElCYzY0ZXJRMk9jM1B6VWU2OFJzU3N2a19oaTYwQU5iTzBVZDUzME1Mc2RwclREX3hYblpSeDZqbXQwNQ?oc=5",
-     "source": "Dawgs By Nature",
-     "pub": "Tue, 24 Nov 2026 23:37:38 GMT"
+     "title": "Cleveland Browns News and Rumors 11/26/26: Saying Grace",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeW1OZjVNTUNab295M3VKTVhIUmRnZ0x5NDJyQTNReURqSEo3QmZkdXdUYUpxUjhsRjZJOVpCWno2OUpqeGZ5RVM4ZUNLTURvcjdMc2lvbXhXWFpFT3hzazBKOHc5ZktJNGNaUW8yekg1eVdWZHp6Z0Q5dUltSTExVUpybDRYYjZ1NEpkcnBVT2ozdw?oc=5",
+     "source": "Cleveland 19 News",
+     "pub": "Thu, 26 Nov 2026 15:31:00 GMT"
     }
    ],
    "fti_count": 7
@@ -298,8 +298,8 @@
    "gaps": [
     {
      "name": "dak prescott",
-     "mentions": 11,
-     "index": 50,
+     "mentions": 9,
+     "index": 31,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -313,23 +313,11 @@
     "loss",
     "brian",
     "schottenheimer",
-    "jerry",
-    "jones"
+    "defense",
+    "watch"
    ],
    "headline_count": 100,
    "headlines": [
-    {
-     "title": "Updates: The latest on Quinnen Williams injury",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XYnlkakRab0lRRVJfS0dyTU1saW51YnhMSGtMWm1xUTNpMHF2ZU5wQW9kZ0lxRDR2LUttekNTMkhpWXRwemkzb3U1SkIwUkxfV2xEeW5fRV8xVGdMV0o4YmJlYUEwV2c?oc=5",
-     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Wed, 18 Nov 2026 08:00:00 GMT"
-    },
-    {
-     "title": "We Must Always Remain Thankful For The Dallas Cowboys",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DMEJnYWpnR1Z5QVRBdlJ1c1N6R2E5bHUyWHIySmticzNncVpsbGh6UF9MNW13UXJUcHdRTXZ0V3dzMklDTWpTSXdQc3FIS2tmekEyWTlPTmloQ2xib0cwYmg4bHhsNWJEblFuMnFpNTBTZXR4a2c2VjhKVVdPRjQ?oc=5",
-     "source": "Defector",
-     "pub": "Fri, 27 Nov 2026 15:55:00 GMT"
-    },
     {
      "title": "Cowboys-Eagles: How to Watch, Listen, Stream on Thanksgiving",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSW13TWFNZjQyeml4X1MzVlRueDg5OWhXMk1lZFpKRWZSZjBfTEZheHNFaDJzRG9ibVBVQndSNm0waEtUa3dsYUt6WXF3SzlKUmJlVGxOc1lqQWp6U1Z0azlmYlV0X2J3Ri05ckdtSTRTZEp4b1liR2NndUR5NFZSU1JQLUZRSm9wOGlrZmFGV2xCdzRfLU9r?oc=5",
@@ -347,6 +335,18 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbjM3RHpmZnR1Umd1d1NfT2VXQTVvamJPTW8xS3BOaWpmQ19ZNmpDbnRXVzhlM2ZQTjlVWmtERmhQRkhzaUZvRDhXallXZUIzQ29jNkJQa0JxODZjdXk4bVRULUtGYjFSOVRyaVFiWFNMN2xzV2V4YldpWDRqTUNvMkExQmNFQlYzVUdsd2h2YmlSaWhoUER0THBmbUpvMTg?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
      "pub": "Fri, 27 Nov 2026 04:52:23 GMT"
+    },
+    {
+     "title": "Gut Feeling: Staff predictions for Cowboys-Eagles on Thanksgiving",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0Y3c0NfS3ktcUlOeGVKenVJbjJoYmhKOEF3clhiLUsyMTREdGdPUUt1Wkx6NjdnejVlYUJwYUFUZ3FFLUtLWHY3UXh1ME1pMlVBOFhIelVVNHY4cm9CYTMwY0Z3OWdVWTRnV0M3UHBXdEJiLU1ST0R4ejduWmV3b3Z4NHVWTHZOdHlhVmd2ampONjNuMXNCUnpVbWZRSGxO?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "pub": "Thu, 26 Nov 2026 03:33:36 GMT"
+    },
+    {
+     "title": "Pic 6: Cowboys defenders react to loss, Brian Schottenheimer on 4th and 1 late and more",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY1hEWFd1UG9fcDFXOXFxSmZydmhaTldpRmdmS0c1M2x6c1BnQnRDTzhaRkRDbkpfSjhlN1RrUGJyb2RCcGotVUFwd0t6SGx4YzJRaXFJSjJfMFhMWFlQWFF2a3BzTDNoekdncDlZdEM2VW5FTkdZUGRnM012TWRWQmpqOUhseTh3VXB4SDJhb0pNV01lXzFMSVRHNXVJYzlKUG1xMVF5SG1oWWgwTkNfRDRlQi1tTmJGYk94RQ?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "pub": "Fri, 27 Nov 2026 15:29:46 GMT"
     }
    ],
    "fti_count": 2
@@ -364,8 +364,8 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 5,
-     "index": 23,
+     "mentions": 8,
+     "index": 28,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -376,11 +376,11 @@
     "packers",
     "green",
     "thanksgiving",
+    "angeles",
     "parsons",
     "micah",
-    "angeles",
-    "watch",
-    "wednesday"
+    "loss",
+    "matt"
    ],
    "headline_count": 100,
    "headlines": [
@@ -403,10 +403,10 @@
      "pub": "Thu, 26 Nov 2026 01:30:00 GMT"
     },
     {
-     "title": "Rams vs. Packers prediction: Can Green Bay continue success with deep ball? Will L.A. overcome injuries?",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2xMQUE1NEtYV0VBRXd3YzNMYjY3V2hveGR1VXczQW56czFRVnM3WHp3ZmVRekw3akFBdW1GOERrNTRFT0lhMFlfbUVHRkdxVUpMeTZCNS03dlJjd3VnVERIMWhZWjlGemdPYXBHZmRnT1lyT0hUa2wxMW02ajhvT1BTSElfeEtxSkhXWEppblRlNzFiZ3dJOVBDVUpKZw?oc=5",
-     "source": "CBS Sports",
-     "pub": "Wed, 25 Nov 2026 22:41:00 GMT"
+     "title": "Packers' Parsons calls for accountability after Rams run wild",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjlNMkpjU014TnJsRzg1OXV3UFpfSnZDcW50SGJSdnpudGltWW9SdUh1NkFvbTVjcEJPUUV4THVyTHZHaGxvV0FlVlhKRXNVcHBuS052OElCdnlqZHBOZzAwRktYVl94V01RZmFpMGFJUS02a3hrcVhCck5Wb205MjZBX09WZkpjSTZ0TFJ5cC1IZFJHUjVxZA?oc=5",
+     "source": "ESPN",
+     "pub": "Thu, 26 Nov 2026 07:33:00 GMT"
     },
     {
      "title": "Green Bay Packers vs. L.A. Rams: How to watch tonight's Thanksgiving Eve NFL game",
@@ -430,8 +430,8 @@
    "gaps": [
     {
      "name": "kyle whittingham",
-     "mentions": 11,
-     "index": 50,
+     "mentions": 7,
+     "index": 24,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -440,13 +440,13 @@
    ],
    "top_terms": [
     "michigan",
-    "football",
     "ohio",
     "state",
+    "football",
     "ucla",
     "wolverines",
-    "whittingham",
-    "kyle"
+    "against",
+    "watch"
    ],
    "headline_count": 100,
    "headlines": [
@@ -460,25 +460,25 @@
      "title": "Michigan Football Star Charged With Indecent Exposure",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaExiTXFINXc3Vzc2RW82am5YNy1kVjh1eWVNNEJsXzktQjF1VlJhSzVkWENVTDJSRXNRVUNYY3p2SEZpMUVTUVRHb05jQnRYbmR2djltWFU1UTRxVEdRaU1iMTJRczN5LUZMOXpkZVNZckRidndzMVZ4OHBKYW8tWk1BTlh6MjFpYk05bTR4VUhxdw?oc=5",
      "source": "Yahoo Sports",
-     "pub": "Thu, 19 Nov 2026 19:24:58 GMT"
+     "pub": "Thu, 19 Nov 2026 08:00:00 GMT"
     },
     {
-     "title": "Michigan football receiver Andrew Marsh ruled out for Wolverines' game with UCLA (3:30 p.m., CBS) in Week 12 at Michigan Stadium. See link below \u2b07\ufe0f \ud83d\udcf8 Junfu Han, Detroit Free Press",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR0VtbFRHUnRwU1JTRjVFdndxd2ZiWmI0d0Fkc2p3aVBwV2JNUVQ2NnU0LWNBVmd1eDlqamEzZlBHMWJSQUJtWGVZa0g5ZERaNDM4cXBYZDJhTmtqc1FadDZwcGd6VHZDZnBPSTRZS2VpYTFFS3N4bnB4OGVYcTVxNnhhLUlPTnk3TDVONnE1cXN6OWk0UHdtWDZ3QzE1RV9MVjRyN2NaOGk1Nkt3UF81MTYtOEtCaWE4Vy05SVZ1aWc1OGtkTzFRcmx1WlNsTmlvbDJENV9vUDR3MXIwWUE?oc=5",
+     "title": "How to Watch Michigan vs. Ohio State: TV Channel, Live Stream, Time",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUd2bGQ0UVZERm9NeDdzSHd4NDdaQWk3dUpVYzB3cmJhRnNJU0E3MDlTbGFXM0pyV1NZbjFzTm55NGFmdlJDdFY5M2kxYnJ5aEIzZm15dXlCUmZJS0FDOEc0ZDNVazJ3VTJnRTgySDB0MlpMdi16dExoNjk3R0Q3YWMzTU9ZSmkzd0h3YTBVQm5pLUo2UzE2M0xJY2tlWjFrbk1vQXB2UnpiNzBBTGN3cjNXTW1sY2MtcDc2aFduVU5wWGdV?oc=5",
+     "source": "FOX Sports",
+     "pub": "Sat, 28 Nov 2026 13:22:47 GMT"
+    },
+    {
+     "title": "BROADCAST INFORMATION: No. 21 Ohio State vs. Michigan",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTVRzeDJWWS1rX201MWNsTFJDbV9Xc2xBVGUwTjBDU2pLSF9UNDFTdzktQlVfTHhqUDNrTVZHQzhfVDVQSnFkQXhPb1FnNEpxeXNGd3FfUHh4Rmw5OHMyRXZ4Sl85ZUcxaWVlbEtybTJZUk44OEdDTndMS09jVEhRdzlqUGR4UDE1OXFBcUtEb01uR0hHR2R0eWU3S1FLTVRZUmZhS3BuVFg?oc=5",
+     "source": "Ohio State | Official Athletics Website",
+     "pub": "Fri, 27 Nov 2026 21:30:30 GMT"
+    },
+    {
+     "title": "Michigan football now has 25 commitments in its class of 2027, which is rated the No. 12 class in the country by 247Sports composite rankings. See link below \u2b07\ufe0f \ud83d\udcf8 Junfu Han, Detroit Free Press",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObktXa005ZEVWNXEzdTBzYkRQQlVZeTZHQllHOVFSZHRZXzRwU3VJeDNDV29fdkViX18xOWh1TU9aR1FLS1VCMHJ6VG9kbjV1U0RQZ3B1ejVGY0JfclJFS19sS1lBdHVzc3AyUW9aYkR1eXN0RlUwUUJKaEhjc254bkM3OWZiS3d5WFBMU0ZmN05VQnkxMDU3RjdNQ1pkbW1xVThZZV9LbGt5Ry1tQ2hmYWhVS1d2dldBeWdmR2tPdVJwVjA5Z0JxdlpqOXhLUkpyamhUamc2MEppTGdWQkJj?oc=5",
      "source": "Facebook",
-     "pub": "Sat, 21 Nov 2026 23:00:16 GMT"
-    },
-    {
-     "title": "Watch Michigan vs Ohio State Live: Streaming, TV Channel & Start Time - Nov 28, 2026 | CFB Week 13",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVFIWm8yLUVLUlE3RWNSY1c4UF9MbGM1eFhGdUJmQ2dBb3NmM2Z2Q1VWVFlfdmFCMWdMbUM3dXFLZVROQ2ZnMG4zbk5tVjYtOGNfSEIzTWhsdlBtazBLZWxWaFBmVlpKY3lrSmxlaDF5MlYyV21VMDRUbHRwMmllaXQzTkdnU2lWQ0VFOG9ESmF4VkU5WmMtZkdzSi1EUXpNNEd3SGs5MFlhNU1uVkJYT1lDaw?oc=5",
-     "source": "FOX One",
-     "pub": "Fri, 27 Nov 2026 20:23:38 GMT"
-    },
-    {
-     "title": "How to watch Michigan vs. No. 25 Ohio State: TV channel and streaming options for November 28",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSGxjT2c1RHJoSlhKZmNLdzNaN1piVTRkMnNPUEM5VFFMRW9WdVBMR0JxSVByOVlacTFqZG5mcXZsS05iMFQ3b1ZsWEZONi1sSFp0VE5UVk04Rno1eTE4a3pzRGhZY1BLLTl3ZWFwT2ZCV19kblBsMHFWaFRvZGQ4MklfRnRjUDJhUjgxNGNXLXFwSGtQRG5uYnNaNWNrdGc4dVdCWA?oc=5",
-     "source": "The New York Times",
-     "pub": "Thu, 26 Nov 2026 17:11:00 GMT"
+     "pub": "Wed, 25 Nov 2026 21:30:11 GMT"
     }
    ],
    "fti_count": 4
@@ -818,33 +818,23 @@
  ],
  "moments": [
   {
-   "title": "Cleveland Browns\u2019 Shedeur Sanders Receives Another Trade Update",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODZPdURZQlp4ZDFLTm5rcWJUbzY5WFBzNnRPdGlndS1HckwxY01jdy1TMUgzTzhxcjAxLV9tbU5jY2VUT0FBY2RkajVINGlVbEIwYjFpdEJOVXo0Z25Ick5IYVFfTlBPRVBFODYtUDRJU1RjeDd4R0Q4dEFkX2l2MFVlOUNwSGtVakNiZjNvVm5qS1JYWmdQdmpR?oc=5",
+   "title": "Aaron Rodgers Predicted to Take Browns\u2019 Job From Deshaun Watson",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSkhYaWU1QWEwZ05YSmVLbng1aXBMRF9zNHV3dW5VTGc2WUIxX1FhLWRIRVlGMFV6dmpmc1NlOHp6V1c5LVdCUVVFWGJlbnZRcnFTdWRRQzVEa2lKUHZfVGNwcFNBZUd5X1Jic1hVT1htSmZMR3Q0aVJLYm1WMnRmX1Rqcnl2cG1MX3Z5SWFRZlE?oc=5",
    "source": "Yahoo Sports",
-   "pub": "Wed, 25 Nov 2026 22:19:27 GMT",
+   "pub": "Thu, 26 Nov 2026 14:25:18 GMT",
    "collection": "cleveland-browns",
    "entities": [
-    "shedeur sanders"
+    "deshaun watson"
    ]
   },
   {
-   "title": "2026 College Football Odds: Will Head Coach Kyle Whittingham Leave Michigan?",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeTJsXzlLMS1fOE1QdzNvVGxMdjNiRDM4V01qNEx3Mk9jSjdjdTJ6TDZPSXZHOHp5bmFndzZBQUxiVEEzWnBNNU51QlcwanZ4aEt6R0RDbGE0YTl2NWhvZ2hYQ1dhZFNvNnRpNEZ5NTdjamJNaUZndFBqUzM3Y2dEMTk4TGFZN3UxakJueWdDQTBqQ3FCUGY5TS1WUklXYVhM0gGgAUFVX3lxTE9PR3lZbDFxNGJVdDlQalp2anJnUWlxUy1uWFFSdGpoR1h6SUFhLWZ5VmlnckY2VTF3ZDVaU2RYVkJJd1E0bVF4ZjhKNl9mTmZkYzBoWGVOTFllbEtsVGlkb01BdGxRY180ZGFvdVhybXhoazJiR0x0MlF2QWZfN2tibGdfbURmUVVXN1RUNjhsODRDNExjakFhemJfenJFNDI?oc=5",
-   "source": "FOX Sports",
-   "pub": "Fri, 27 Nov 2026 19:10:50 GMT",
-   "collection": "michigan",
+   "title": "\u201cHe Can\u2019t Wait to Get Out of Cleveland\u201d: Browns Commentator Raises Alarm Over Deshaun Watson\u2019s Future After QB Dodges Extension Question",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3o3NFdQeHF2UzgtckItNTRIM0lxTUxuUkFIbDlBTFgwRDFYbTBuaVFVSDdfREZBRG8ta0NfNTVWdnJta0VrYkgyQjhlZDBlNjRobHVzZk9vSTVWd1pDLWhlaExqbzNkTDVtYWt4WHN5WURDdmh1d2xHZjFITjVjOWM3UnhidUI0SW4zTw?oc=5",
+   "source": "Yahoo Sports",
+   "pub": "Sat, 21 Nov 2026 12:44:40 GMT",
+   "collection": "cleveland-browns",
    "entities": [
-    "kyle whittingham"
-   ]
-  },
-  {
-   "title": "What Trev Alberts' News Could Mean for Michigan Football HC Kyle Whittingham",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVU9kdDRGLXZtT2g2ci0teVR4Q0pDWW9wYmNVWkRZdEx1cU5DTDZ1eWNvZnByV21iM1F4OF94cEJ6UUY5THBHRGUwczd1Q29abVBpMFpoY2FWVU95aS1sOEJvdkZhdVlsNGlnRGM0ODhZVl9TcktzaHBwMERUWFVvcDNmcUt0MFlfMzBMR0N6b0l3VjdJTUg1TmVIVk9UWmVhc21HS1I5TVg0TW8zMk9VMDlxdWFrRGRZNy01Rg?oc=5",
-   "source": "Sports Illustrated",
-   "pub": "Tue, 24 Nov 2026 16:10:14 GMT",
-   "collection": "michigan",
-   "entities": [
-    "kyle whittingham"
+    "deshaun watson"
    ]
   },
   {
@@ -855,6 +845,16 @@
    "collection": "green-bay-packers",
    "entities": [
     "micah parsons"
+   ]
+  },
+  {
+   "title": "Dak Prescott speaks on 'stunning' loss to Eagles on Thanksgiving",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWW5aVllrYkdMS2pUOTFiTjV5VVp5ZnYzNTB5YmdYaVZaeEdwd1I1VTVwY29wdXMtR3hlUDVVTWpnaTBhQmJCQmU0MW5zNTFWTWxGU0R3N3IxRnJRNjhObDZaRGJxWkRFYTgwcEladFNZUGZkaEU0bzY1ZmJTSHdqalpnTGRVRnJrd2ZwN09OOVBmemRrV0k1d0VsYkRRdw?oc=5",
+   "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+   "pub": "Fri, 27 Nov 2026 03:17:24 GMT",
+   "collection": "dallas-cowboys",
+   "entities": [
+    "dak prescott"
    ]
   }
  ]
