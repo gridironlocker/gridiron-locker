@@ -5821,16 +5821,6 @@ def page_football_gifts():
                  for n, s in enumerate(
                      [s for g in groups for s in g[1] if s in by], 1)]}
     body = f"""
-<p>Gifts for football fans, sorted by the person you are buying for. Every pick below
-is a live design with a real price, fan-made and printed on demand after you order -
-no warehouses, no gift-wrap promises, no mystery. Want deeper picks by team
-personality? Read the team gift guides: <a
-href="/guides/gifts-for-cleveland-browns-fans/">Browns</a>, <a
-href="/guides/michigan-wolverines-gift-ideas/">Michigan</a>, <a
-href="/guides/green-bay-packers-gift-ideas/">Packers</a> and <a
-href="/guides/dallas-cowboys-gift-ideas/">Dallas</a>. Buying on a budget? The
-<a href="/guides/football-fan-gift-guide-2026/">2026 gift guide</a> organises picks
-by price instead of person.</p>
 {blocks}
 <h2>Gifts for the funny fan and the vintage fan</h2>
 <p>Some fans are defined by their humor, not just their team - start at
@@ -5855,7 +5845,7 @@ tracking.</p>
                 "michigan gift ideas", "packers gifts", "game day gifts"])
           + header() + cb + f"""<main id="main"><section style="padding-top:6px">
 <div class="wrap prose">
- <h1>Football Gifts for Fans</h1>{body}
+ <h1 class="sr-only">Football Gifts</h1>{body}
 </div></section></main>""" + footer())
 
 
