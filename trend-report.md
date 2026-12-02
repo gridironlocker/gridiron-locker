@@ -1,6 +1,6 @@
 # Hunt Report - 2026-12-02
 
-Generated: 2026-12-02 20:10 UTC by src/hunter_intelligence.py
+Generated: 2026-12-02 20:19 UTC by src/hunter_intelligence.py
 
 Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 2 · ACTION 2 · HEADLINE 3
 
@@ -40,7 +40,7 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 
 ### 2. Recruiting: the class built around QB19 - Michigan Wolverines
 - Level: ACTION · Confidence: 76% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "Michigan State football transfer portal tracker: U-M game hero leaving" - Detroit Free Press (19 h ago)
+- Fan signal: "Michigan State football transfer portal tracker: U-M game hero leaving" - Detroit Free Press (20 h ago)
 - Evidence: 8 reaction items (8.0 weighted) · 5 outlets · 0 utility listings excluded · 0 fan posts
 - Phrase velocity: ↑ 200% / 240 min (3 vs 1)
 - Sentiment: pride - 'pride' on 1/2 lexicon hits across 8 item(s)
