@@ -2,7 +2,7 @@
  "generated": "2026-12-02",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 54,
+ "peak_mentions": 52,
  "stats": {
   "products": 97,
   "collections": 4,
@@ -12,14 +12,14 @@
   "throwback": 1,
   "steady": 96,
   "gaps": 5,
-  "moments": 6,
+  "moments": 3,
   "tracked_names": 18,
   "dead_campaigns": 66
  },
  "fti_rows": [
   {
    "name": "deshaun watson",
-   "mentions": 54,
+   "mentions": 52,
    "index": 100,
    "status": "trending",
    "gap": true,
@@ -29,7 +29,7 @@
   {
    "name": "kyle whittingham",
    "mentions": 28,
-   "index": 52,
+   "index": 54,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -37,8 +37,8 @@
   },
   {
    "name": "shedeur sanders",
-   "mentions": 21,
-   "index": 39,
+   "mentions": 23,
+   "index": 44,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -47,7 +47,7 @@
   {
    "name": "micah parsons",
    "mentions": 15,
-   "index": 28,
+   "index": 29,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -56,7 +56,7 @@
   {
    "name": "dak prescott",
    "mentions": 6,
-   "index": 11,
+   "index": 12,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -64,8 +64,8 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 5,
-   "index": 9,
+   "mentions": 6,
+   "index": 12,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -74,7 +74,7 @@
   {
    "name": "todd monken",
    "mentions": 5,
-   "index": 9,
+   "index": 10,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -183,7 +183,7 @@
  "gaps": [
   {
    "name": "deshaun watson",
-   "mentions": 54,
+   "mentions": 52,
    "index": 100,
    "status": "trending",
    "gap": true,
@@ -193,7 +193,7 @@
   {
    "name": "kyle whittingham",
    "mentions": 28,
-   "index": 52,
+   "index": 54,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -202,7 +202,7 @@
   {
    "name": "dak prescott",
    "mentions": 6,
-   "index": 11,
+   "index": 12,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -210,8 +210,8 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 5,
-   "index": 9,
+   "mentions": 6,
+   "index": 12,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -220,7 +220,7 @@
   {
    "name": "todd monken",
    "mentions": 5,
-   "index": 9,
+   "index": 10,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -241,7 +241,7 @@
    "gaps": [
     {
      "name": "deshaun watson",
-     "mentions": 54,
+     "mentions": 52,
      "index": 100,
      "status": "trending",
      "gap": true,
@@ -251,7 +251,7 @@
     {
      "name": "todd monken",
      "mentions": 5,
-     "index": 9,
+     "index": 10,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -266,7 +266,7 @@
     "sanders",
     "shedeur",
     "vegas",
-    "injury"
+    "sunday"
    ],
    "headline_count": 100,
    "headlines": [
@@ -289,16 +289,16 @@
      "pub": "Tue, 01 Dec 2026 22:24:48 GMT"
     },
     {
+     "title": "Saints 23-22 Browns (Nov 8, 2026) Final Score",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ma0ZHM1hMRFR6YV84QVJCUlh0ZTRiWVp3d3M3Wnoyb3Frb3owQTZ6dExXOVl4M3ZuM1UycWJRV0JFTkJ2eDFwYnd1andiRVk3MThiZk1jbWJkOG5TdUtzMFd2TlFjNk81MC1WZExKVQ?oc=5",
+     "source": "ESPN",
+     "pub": "Mon, 30 Nov 2026 08:00:00 GMT"
+    },
+    {
      "title": "Browns' Raiders Loss Changes Everything for Cleveland",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU28yQXVtN3NvQkpOSE1fRjVjUzFEaEs4LTloQXdMYTJZZVVqSy1MU3dKbTNhYTBXcjhFd09xMXRXWThYWWJPVm0tcUhpZUxsSXRkQUIyWWJ3THcwNEdRaWNfbVpfNHY2NGxLRFd2OGNZTEdzVnBrUE5GMWxmb1JaMGlKc2QtSy1zWjhtRzRSS0Y2c0txVjFJUW9NUHM1WnZCdG9DSy1LbEtJcER4bW1paGhOa2I?oc=5",
      "source": "247Sports",
      "pub": "Mon, 30 Nov 2026 02:19:00 GMT"
-    },
-    {
-     "title": "Cleveland Browns news: What now for the Browns?",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGVlZWdraXVZUzdDUjJhQXBhbmt0TGlEVXNFLWVIc1RhOUVzT2V5OW1RVEpnbUVYVnp6TWNwVWdlakhUMWtFQm9sNG9mVDBaNl83OXNkM29oR2x6cUR5QXdzN0s1eUo0TGEyZDFCMzZCZzVsMDlSSi1FRkJEOFpLS3R2RUVVc3Btc0NKSDFISWtabDJMWTV6S1RIWEo3bF9NbWo3XzllaW1DMnc4SjdURDQzeENzWWE0Q1c1MFUwcEo?oc=5",
-     "source": "Dawgs By Nature",
-     "pub": "Wed, 02 Dec 2026 11:00:00 GMT"
     }
    ],
    "fti_count": 7
@@ -317,7 +317,7 @@
     {
      "name": "dak prescott",
      "mentions": 6,
-     "index": 11,
+     "index": 12,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -328,11 +328,11 @@
     "cowboys",
     "dallas",
     "miller",
-    "schottenheimer",
     "brian",
+    "schottenheimer",
     "jerry",
     "jones",
-    "philadelphia"
+    "defensive"
    ],
    "headline_count": 100,
    "headlines": [
@@ -382,8 +382,8 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 5,
-     "index": 9,
+     "mentions": 6,
+     "index": 12,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -398,7 +398,7 @@
     "thanksgiving",
     "micah",
     "loss",
-    "angeles"
+    "matt"
    ],
    "headline_count": 100,
    "headlines": [
@@ -427,10 +427,10 @@
      "pub": "Wed, 25 Nov 2026 22:41:00 GMT"
     },
     {
-     "title": "Packers 20-17 Jets (Sep 20, 2026) Final Score",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55UnZYNGhXeGhSUm1KWTVlX2FoaFMzSUhXVzNuaXdEeS00NVBjMXF5c2FNTWNzRkJXWkdENVdwVEFTQnFhT3RlOVRCTm9VaEo0Qm4xQjYtRHp4MXVvRDk3YnJjaldVcGRGMm1MMnBR?oc=5",
-     "source": "ESPN",
-     "pub": "Mon, 30 Nov 2026 08:00:00 GMT"
+     "title": "Green Bay Packers insider reveals reason for Tucker Kraft struggles in 2026",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2w2aDQySmNVU21pV2p6ZEZuNVJxX2Nmd0xNc1Z1QW05elpwQk1nemdOOWl1aGhmS08teDNqWE90dGtMclJZQTh0bW5LdEZLSlVOd0h1UTlZQ2wwTXVtNnppbWxiSmJnVGFwaHd5MzR6QnJhY3d1NGlHb0haWFQ4YkkzclNiQzBTOThGM043QQ?oc=5",
+     "source": "Yahoo Sports",
+     "pub": "Sun, 29 Nov 2026 19:21:13 GMT"
     }
    ],
    "fti_count": 5
@@ -449,7 +449,7 @@
     {
      "name": "kyle whittingham",
      "mentions": 28,
-     "index": 52,
+     "index": 54,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -459,8 +459,8 @@
    "top_terms": [
     "michigan",
     "football",
-    "ohio",
     "state",
+    "ohio",
     "whittingham",
     "kyle",
     "wolverines",
@@ -856,16 +856,6 @@
    ]
   },
   {
-   "title": "Why Sunday night was the end for Deshaun Watson and the Cleveland Browns - The Athletic",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONnFpM0h0Q0syTWNfeHRGNWZaZUNuaktJTjlfY0phR2ZsVGZpU293a2EtUTVqNUR2NHZZdFczczRBTnBlYy1mZmEzUVQ4REEtbHdveTdUbnBRR18xY2xXRExMSUdMUmU2dFhnRzRqUHNWUTVvcWlwTjRmNENQWWJNZUswX0l2ZnFKNnlkTGNYaFVmejlUeUlqSDZyTjlaYlViVGpCc1c1UDJhejVX?oc=5",
-   "source": "The New York Times",
-   "pub": "Mon, 30 Nov 2026 17:51:43 GMT",
-   "collection": "cleveland-browns",
-   "entities": [
-    "deshaun watson"
-   ]
-  },
-  {
    "title": "Michigan annihilated by Ohio State as Kyle Whittingham era hits new low",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS3k0b3dLUkZsUHZWNmlVZVdocGd2aXhVeHRKQzUwZWNqdmJCZHEzYTFzWnlZaGlNSmsyYnQ3TllaM2dkUm9Wcm1UdFZCdVVQb3BmaFRoekswMGxGTk1UWWx0SzM3MVZOVXFUVldMZE9aUVAyWnZZOHZTQVF4aG1UWE9uZkpoUk9nbWVYMk84WDlzUXpBX2VDUUFfMDdqaTJNT0lndGNlbmNLcXgzRnI1di1uanE1MDdaZFA4VUtJWGkyTl92SVlYeENYWEZGQ3RMSUU4Yml2NXAxS3c?oc=5",
    "source": "Detroit Free Press",
@@ -873,26 +863,6 @@
    "collection": "michigan",
    "entities": [
     "kyle whittingham"
-   ]
-  },
-  {
-   "title": "Ohio State finds hope by humiliating Michigan. Will rivalry shutout doom Kyle Whittingham?",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemhCcXVqM2stZklIZFkwdFpLcTZkdVdvT08yaGNWUGU2T19xT0xXdm01M3F1aXFld1Q0bGUxWTV5RGNsbTZFQ3Q2c0FXa2ZuM2F5SFBWUHpJSlpVNnk3WVg1Zkg4WnNfd1VQbDZqNDNtUlFqX1dNS0NUSFhuSklUS19lMzk4REp0R1M1TUlDVVNMM1BQamZxdg?oc=5",
-   "source": "The New York Times",
-   "pub": "Sat, 28 Nov 2026 23:16:26 GMT",
-   "collection": "michigan",
-   "entities": [
-    "kyle whittingham"
-   ]
-  },
-  {
-   "title": "Micah Parsons active for Green Bay | Packers-Rams inactives",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51dTFRNVI4dFNYb3BfWldVem5GeFBPdW8xY0JsU1VrSE9yMG1FdlV4cy1ZaDdyVklFX2tyb181NWVXelAwVlZ4SUZxMlllXzNNZ1B6aXg5MVNlb0cxcjhYSmI4dGZRY3RFTzg4Z0ZEaG1tOHduaFNYbFlTRQ?oc=5",
-   "source": "Green Bay Packers \u2013 packers.com",
-   "pub": "Thu, 26 Nov 2026 03:00:12 GMT",
-   "collection": "green-bay-packers",
-   "entities": [
-    "micah parsons"
    ]
   }
  ]
