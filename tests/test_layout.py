@@ -669,6 +669,7 @@ class TeamCollectionPages(unittest.TestCase):
         # improvement pass). The pin stays strong: the rendered title must
         # match exactly one known-good source.
         import json
+        from html import escape as htmlesc
         ov_path = os.path.join(os.path.dirname(__file__), "..", "data",
                                "seo", "overrides.json")
         overrides = json.load(open(ov_path)).get("pages", {})
@@ -678,7 +679,11 @@ class TeamCollectionPages(unittest.TestCase):
             self.assertIn(f'<link rel="canonical" href="https://gridironlocker.store/{c["slug"]}/">', html)
             ent = overrides.get(f"/{c['slug']}/") or {}
             expected_title = ent.get("title") or f"{c['name']} | Gridiron Locker"
-            self.assertIn(f"<title>{expected_title}</title>", html, k)
+            # 2026-12-02: head() HTML-escapes the rendered title, so an
+            # approved override containing "&" renders as "&amp;" - compare
+            # against the escaped form (no-op for the older pins, which
+            # contain no escapable characters).
+            self.assertIn(f"<title>{htmlesc(expected_title)}</title>", html, k)
             self.assertIn('<meta name="description"', html)
             self.assertIn('"@type":"CollectionPage"', html)
             self.assertIn('"@type":"FAQPage"', html)

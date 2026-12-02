@@ -328,6 +328,20 @@
       "id": "seo-countfix-20261202",
       "path": "/",
       "type": "stale_fact_fix"
+    },
+    {
+      "after": {
+        "meta_description": "Dallas Cowboys shirts and apparel: 10 fan-made designs from $21.99, vintage and game-day styles. Printed on demand, sizes S-3XL, ships worldwide.",
+        "title": "Dallas Cowboys Shirts & Apparel | Gridiron Locker"
+      },
+      "at": "2026-12-02T20:25:00Z",
+      "before": {
+        "meta_description": "Dallas Vintage Sports Tees - 10 fan-made designs from $21.99. T-Shirt, sizes S-3XL. Printed on demand, ships worldwide.",
+        "title": "Dallas Vintage Sports Tees | Gridiron Locker"
+      },
+      "id": "seo-dalhub-20261202",
+      "path": "/dallas-cowboys-shirts/",
+      "type": "hub_query_alignment"
     }
   ],
   "pages": {
@@ -362,6 +376,14 @@
     "/contact/": {
       "change_id": "seo-weakctr-20261108",
       "meta_description": "Questions about an order, a design or a partnership? Contact Gridiron Locker - a real fan-run storefront. Order help, sizing, returns and press requests."
+    },
+    "/dallas-cowboys-shirts/": {
+      "change_id": "seo-dalhub-20261202",
+      "meta_description": "Dallas Cowboys shirts and apparel: 10 fan-made designs from $21.99, vintage and game-day styles. Printed on demand, sizes S-3XL, ships worldwide.",
+      "reason": "GSC Page indexing 2026-12-02: the Dallas hub sits at /dallas-cowboys-shirts/ with 10 Cowboys designs but titled \"Dallas Vintage Sports Tees\" (no Cowboys, no shirts) and a 119ch meta; crawled-not-indexed since Sep 23. Aligned to the Cleveland hub pattern on the hub-query rule.",
+      "title": "Dallas Cowboys Shirts & Apparel | Gridiron Locker",
+      "type": "hub_query_alignment",
+      "updated_at": "2026-12-02T20:25:00Z"
     },
     "/fan-trend-index/": {
       "change_id": "seo-weakctr-20261108",
@@ -458,5 +480,5 @@
     }
   },
   "schema_version": 1,
-  "updated": "2026-12-02T20:30:00Z"
+  "updated": "2026-12-02T20:25:00Z"
 }
