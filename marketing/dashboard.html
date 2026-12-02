@@ -608,7 +608,7 @@
 
     <section class="panel" id="panel-opps" aria-labelledby="opps-tab">
       <div class="panel-head">
-        <div><h2>Opportunities</h2><p>TREND-MASTER view — evidence-weighted opportunity score, confidence, trend stage, decision, gates, and social compliance per design.</p></div>
+        <div><h2>Opportunities</h2><p>TREND-MASTER view  -  evidence-weighted opportunity score, confidence, trend stage, decision, gates, and social compliance per design.</p></div>
         <div class="controls">
           <input class="input" id="opp-search" type="search" placeholder="Search designs, teams, themes…" aria-label="Search opportunities">
           <select class="select" id="opp-collection" aria-label="Filter by collection"><option value="all">All collections</option></select>
@@ -918,14 +918,14 @@
       const throwback = who.filter(p => p.status === 'throwback');
       const card = p => {
         const isTb = p.status === 'throwback';
-        const badge = isTb ? '<span class="who-badge throwback">THROWBACK — DO NOT USE</span>' : '<span class="who-badge current">CURRENT</span>';
+        const badge = isTb ? '<span class="who-badge throwback">THROWBACK  -  DO NOT USE</span>' : '<span class="who-badge current">CURRENT</span>';
         const designs = (p.designs || []).map(slug => `<span class="chip">${esc(slug)}</span>`).join('');
         return `<article class="who-card ${isTb ? 'throwback' : ''}"><div class="who-head"><h3>${esc(p.name)}</h3>${badge}</div><div class="who-role">${esc(p.team)} · ${esc(p.role)}</div><p class="who-why">${esc(p.why)}</p>${designs ? `<div class="who-designs">${designs}</div>` : `<div class="who-designs"><span class="chip cold">no designs in catalogue</span></div>`}${p.note ? `<div class="who-note">${esc(p.note)}</div>` : ''}</article>`;
       };
       document.getElementById('who-list').innerHTML =
-        `<h3 class="who-section-title" style="margin: 4px 0 10px; font-size:.85rem; color:var(--green);">Current — safe to use (${current.length})</h3>` +
+        `<h3 class="who-section-title" style="margin: 4px 0 10px; font-size:.85rem; color:var(--green);">Current  -  safe to use (${current.length})</h3>` +
         `<div class="who-grid">${current.map(card).join('') || '<div class="empty">None listed.</div>'}</div>` +
-        `<h3 class="who-section-title" style="margin: 22px 0 10px; font-size:.85rem; color:#ff8a8a;">Throwback — do not use or mention (${throwback.length})</h3>` +
+        `<h3 class="who-section-title" style="margin: 22px 0 10px; font-size:.85rem; color:#ff8a8a;">Throwback  -  do not use or mention (${throwback.length})</h3>` +
         `<div class="who-grid">${throwback.map(card).join('') || '<div class="empty">None listed.</div>'}</div>`;
     }
 
@@ -934,7 +934,7 @@
       const compliance = plan.compliance || {};
       const banner = document.getElementById('compliance-banner');
       if (banner) {
-        banner.innerHTML = '<strong>Social compliance:</strong> licensing status <strong>' + esc(compliance.licensing_status || 'UNVERIFIED') + '</strong> &mdash; ' + esc(compliance.restriction || '') + ' <strong>' + esc(compliance.social_blocked_designs ?? 0) + ' blocked</strong> / ' + esc(compliance.social_safe_designs ?? 0) + ' safe for social.';
+        banner.innerHTML = '<strong>Social compliance:</strong> licensing status <strong>' + esc(compliance.licensing_status || 'UNVERIFIED') + '</strong>  -  ' + esc(compliance.restriction || '') + ' <strong>' + esc(compliance.social_blocked_designs ?? 0) + ' blocked</strong> / ' + esc(compliance.social_safe_designs ?? 0) + ' safe for social.';
       }
       const strategy = plan.strategy || [];
       const stratGrid = document.getElementById('strategy-grid');
@@ -1017,7 +1017,7 @@
       const top = brief.top_5_products_today || [];
       const sources = Object.values(brief.source_registry || {});
       const wired = sources.filter(source => source.status === 'wired').length;
-      const average = top.length ? (top.reduce((sum, row) => sum + Number(row.opportunity_score || 0), 0) / top.length).toFixed(1) : '—';
+      const average = top.length ? (top.reduce((sum, row) => sum + Number(row.opportunity_score || 0), 0) / top.length).toFixed(1) : ' - ';
       const economics = brief.economics || {};
       document.getElementById('commercial-banner').innerHTML = '<strong>' + esc(brief.meta.role_name) + ' is decision support, not an autopilot.</strong> Human approval is required. Current top opportunities are ranked from the existing catalogue, and any team/player identifiers remain held by the licensing gate.';
       document.getElementById('commercial-kpis').innerHTML = [
@@ -1031,7 +1031,7 @@
         const risk = row.risk || {};
         return '<article class="commercial-card"><span class="rank">' + String(row.rank).padStart(2, '0') + '</span><div><h3>' + esc(row.product) + '</h3><p class="commercial-meta">' + esc(row.team) + ' · ' + esc(row.trend_stage) + ' · emotion: ' + esc(row.fan_emotion) + ' · motivation: ' + esc(row.fan_motivation) + '</p><p class="commercial-hook">' + esc(row.hook) + '</p><div class="commercial-tags">' + (row.creative_style || []).map(style => '<span class="chip">' + esc(style) + '</span>').join('') + (row.platforms || []).map(platform => '<span class="chip hot">' + esc(labelFor(platform)) + '</span>').join('') + '</div></div><div class="commercial-score"><strong>' + esc(row.opportunity_score) + '</strong><small>opportunity</small></div><div class="commercial-details"><span><b>Trend:</b> ' + esc(row.trend) + '</span><span><b>Timing:</b> ' + esc((row.timing || {}).recommendation) + '</span><span><b>Risk:</b> ' + esc(risk.score) + ' · ' + esc(risk.action) + '</span><span><b>SEO:</b> ' + esc((row.seo_keywords || []).slice(0, 4).join(' · ')) + '</span><span><b>Pinterest:</b> ' + esc(((row.pinterest_seo || {}).title_variants || [])[0] || 'draft title pending') + '</span><span><b>CTA:</b> ' + esc(row.cta) + '</span><span><b>Factors:</b> ' + esc(factorText) + '</span></div></article>';
       }).join('') || '<div class="empty">No product matches are available.</div>';
-      document.getElementById('commercial-runway').innerHTML = (brief.event_runway || []).map(event => '<article class="runway-card"><h4>' + esc(event.team) + '</h4><p>' + esc(event.event) + '</p><p>Kickoff: ' + esc(event.kickoff || 'not supplied') + '</p>' + (event.horizons || []).map(step => '<div class="runway-step"><b>' + esc(step.horizon) + '</b><span>' + esc(step.job) + '</span></div>').join('') + (event.runway || []).map(step => '<div class="runway-step"><b>' + esc(step.offset) + '</b><span><strong>' + esc(step.job) + '</strong> — ' + esc(step.content) + '</span></div>').join('') + '</article>').join('') || '<div class="empty">No verified game runway is loaded.</div>';
+      document.getElementById('commercial-runway').innerHTML = (brief.event_runway || []).map(event => '<article class="runway-card"><h4>' + esc(event.team) + '</h4><p>' + esc(event.event) + '</p><p>Kickoff: ' + esc(event.kickoff || 'not supplied') + '</p>' + (event.horizons || []).map(step => '<div class="runway-step"><b>' + esc(step.horizon) + '</b><span>' + esc(step.job) + '</span></div>').join('') + (event.runway || []).map(step => '<div class="runway-step"><b>' + esc(step.offset) + '</b><span><strong>' + esc(step.job) + '</strong>  -  ' + esc(step.content) + '</span></div>').join('') + '</article>').join('') || '<div class="empty">No verified game runway is loaded.</div>';
       document.getElementById('commercial-experiments').innerHTML = (brief.experiments || []).map(test => '<article class="experiment-card"><strong>' + esc(test.variant) + '</strong><span>Control: ' + esc(test.control) + '</span><span>Measure: ' + esc(test.metric) + '</span></article>').join('') || '<div class="empty">No experiments defined.</div>';
       const formulas = economics.formulas || {};
       document.getElementById('commercial-guardrails').innerHTML = '<strong>' + esc(economics.status || 'UNKNOWN') + ':</strong> ' + esc(economics.decision_rule || '') + '<br><span class="window-src">' + esc(economics.missing_data_action || '') + '</span><br><span class="window-src">Gross profit: ' + esc(formulas.gross_profit || 'not defined') + ' · ROAS: ' + esc(formulas.roas || 'not defined') + ' · Break-even ROAS: ' + esc(formulas.break_even_roas || 'not defined') + '</span>';

@@ -206,31 +206,31 @@ PROMPT_FORMATS = {
 BEST_TIMES = {
     "instagram": {
         "label": "Instagram",
-        "windows": ["Tue–Thu · 11:30–13:00", "Sun · 18:00–20:00"],
+        "windows": ["Tue-Thu · 11:30-13:00", "Sun · 18:00-20:00"],
         "default_time": "12:00",
         "why": "A lunch scroll and a Sunday evening game-day reset catch both planning and browsing intent.",
     },
     "tiktok": {
         "label": "TikTok",
-        "windows": ["Tue–Thu · 18:30–21:00", "Sat · 10:00–12:00"],
+        "windows": ["Tue-Thu · 18:30-21:00", "Sat · 10:00-12:00"],
         "default_time": "19:30",
         "why": "Evening leisure time gives short-form hooks room to travel before the next day’s conversations.",
     },
     "facebook": {
         "label": "Facebook",
-        "windows": ["Wed–Fri · 12:00–14:00", "Sun · 17:30–20:00"],
+        "windows": ["Wed-Fri · 12:00-14:00", "Sun · 17:30-20:00"],
         "default_time": "18:30",
         "why": "Midday sharing and pregame family-group browsing are useful for gift and group-buy intent.",
     },
     "x": {
         "label": "X",
-        "windows": ["Mon–Fri · 08:00–10:00", "Game days · 30 min before kickoff"],
+        "windows": ["Mon-Fri · 08:00-10:00", "Game days · 30 min before kickoff"],
         "default_time": "09:00",
         "why": "Morning news and pregame conversation are the best moments for a timely one-line hook.",
     },
     "pinterest": {
         "label": "Pinterest",
-        "windows": ["Fri–Sun · 19:00–22:00", "Sat · 09:00–11:00"],
+        "windows": ["Fri-Sun · 19:00-22:00", "Sat · 09:00-11:00"],
         "default_time": "20:30",
         "why": "Weekend evening saves and Saturday planning support evergreen outfit and gift discovery.",
     },

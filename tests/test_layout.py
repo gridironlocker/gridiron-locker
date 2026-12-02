@@ -4924,19 +4924,19 @@ class AuditFixes20260918(unittest.TestCase):
         js = page("assets/app.js")
         home = page("index.html")
         self.assertIn("googletagmanager", home + js)
-        self.assertIn("gl_analytics", js)
+        self.assertIn("gl-analytics", js)
         self.assertIn("Allow analytics", js)
         # the tag itself may only be injected after consent - never by a
         # static <script src> in the head
         self.assertNotRegex(
             home, r'<script[^>]+src="https://www\.googletagmanager\.com/gtag/js')
         self.assertIn("window.glLoadAnalytics", home)
-        self.assertIn("gl_analytics=1", home)
+        self.assertIn("gl-analytics=1", home)
         priv = page("privacy/index.html")
         for tool in ("Google Analytics 4", "FormSubmit", "Google Fonts", "Mayzing"):
             self.assertIn(tool, priv, tool)
         self.assertIn("opt-in", priv)
-        self.assertIn("gl_analytics", priv)
+        self.assertIn("gl-analytics", priv)
         self.assertIn("mailto:", page("contact/index.html"))
 
     # ------------------------------------------------------------ F4 forms

@@ -26,7 +26,7 @@ code{background:rgba(255,255,255,.07);padding:1px 6px;border-radius:5px;font-siz
 <div class="wrap">
 <h1>Creator Program</h1>
 <p>Private. Not indexed, not linked from public nav. Commission terms live here and in
-<code>data/creators.json</code> (single source of truth) &mdash; never on customer-facing pages.</p>
+<code>data/creators.json</code> (single source of truth)  -  never on customer-facing pages.</p>
 
 <div class="note"><b>One link per creator.</b> Every creator gets a single permanent destination
 (e.g. <a href="https://gridironlocker.store/michigan/joe/">/michigan/joe/</a>). New designs are added to the
@@ -38,7 +38,7 @@ curation without ever changing the link the creator posts from social media.</di
 <tr><th>Creator ID</th><th>Partner</th><th>Collection</th><th>Permanent link</th><th>Commission</th></tr>
 <tr>
   <td><code>JOE</code></td>
-  <td>Joe &mdash; Michigan football creator</td>
+  <td>Joe  -  Michigan football creator</td>
   <td>Michigan (curation: 14 picks, 4 featured)</td>
   <td><a href="https://gridironlocker.store/michigan/joe/">gridironlocker.store/michigan/joe/</a></td>
   <td><span class="rate">20%</span> of net product sales</td>
@@ -46,15 +46,15 @@ curation without ever changing the link the creator posts from social media.</di
 </table>
 </div>
 
-<h2>Commission basis &mdash; Joe (JOE)</h2>
+<h2>Commission basis  -  Joe (JOE)</h2>
 <div class="card">
 <p><span class="rate">20%</span> of <b>net product sales</b> generated through Joe's dedicated
 collection/page, excluding: <b>taxes &middot; shipping &middot; refunds &middot; cancellations &middot; chargebacks</b>.</p>
 <p>Reconcile from Viralstyle order data: take the attributed order's product subtotal, subtract the
 excluded items above, and apply 20%. Payment terms: per the signed partnership agreement.</p>
 <div class="note"><b>Customer-facing rule:</b> the page communicates the collaboration
-(&ldquo;Joe &times; Gridiron Locker&rdquo;) and nothing more. The rate is never advertised &mdash;
-the guardrail test <code>test_no_commission_terms_on_customer_page</code> fails the build if
+(&ldquo;Joe &times; Gridiron Locker&rdquo;) and nothing more. The rate is never advertised  - 
+the guardrail test <code>the no-commission-terms customer-page test</code> fails the build if
 &ldquo;commission&rdquo;, &ldquo;20%&rdquo; or affiliate wording reaches the public page.</div>
 </div>
 
@@ -96,7 +96,7 @@ for the top row) in <code>data/creators.json</code>, then rebuild. Stale slugs s
 <li>Add a new creator: new record in <code>creators.json</code> with its own <code>page_slug</code>
 (e.g. <code>michigan/&lt;name&gt;</code>); the build generates the page, footer link, feed item,
 llms.txt entry and Michigan cross-link automatically.</li>
-<li>Delisting a design: as usual via <code>data/delisted.json</code> &mdash; the curation filter
+<li>Delisting a design: as usual via <code>data/delisted.json</code>  -  the curation filter
 drops it from the locker on the next build.</li>
 </ul>
 </div>

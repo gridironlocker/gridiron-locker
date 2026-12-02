@@ -1,6 +1,6 @@
 # Hunt Report - 2026-12-02
 
-Generated: 2026-12-02 20:40 UTC by src/hunter_intelligence.py
+Generated: 2026-12-02 21:09 UTC by src/hunter_intelligence.py
 
 Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 3 · ACTION 1 · HEADLINE 5
 
@@ -21,7 +21,7 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 
 ### 1. Recruiting: the class built around QB19 - Michigan Wolverines
 - Level: ACTION · Confidence: 81% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "Michigan 4-star OL commit flips to Big Ten school on signing day" - MLive.com (1 h ago)
+- Fan signal: "Michigan 4-star OL commit flips to Big Ten school on signing day" - MLive.com (2 h ago)
 - Evidence: 9 reaction items (9.0 weighted) · 7 outlets · 0 utility listings excluded · 0 fan posts
 - Phrase velocity: ↑ 400% / 240 min (5 vs 1)
 - Sentiment: pride - 'pride' on 2/2 lexicon hits across 9 item(s)
@@ -32,14 +32,14 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Action: Threads - alternate angle (+20 min)
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
 - Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Michigan 4-star OL commit flips to Big Ten school on signing day - MLive.com - google_news (1 h ago) https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMC1kV1ZrcWY2VXREZWFFTHFQS2tobGZqZVNfRVJOOS16Z25pVlN6YWE5dS1sUlFqTndYczIyT0JtX05sOTJGWldtN2lVelZWM0l1OWxiZVBhS0t2OGZ1T3NXUnZrMG5GSFdSSXFRQzdhaW9FSTgxTkFjeU01SlRNV29FX0NrTG5KWDVmS2VxSGc5MWxBR3drZFBWaGd1WUNUajR3eEc5MDRUVlNuUTZTSVZpajl2SUtEdnNn0gHPAUFVX3lxTFBib1E0NGljcjVjQUhuOG5GeTJXa0dReDNuOUM1NDdYdm92b0g3YXpncDFHc1ptTlRObVR3X29GaTJlR184b0Y0NkhwNVpUblRpTEt3SlhoT0hQX2YtOEV4UmRGOU4za1FyWnZhQWU3VUEwb0VMbDRJdDFjRjlHZG5zTVhmSTdsRDZIUVBwNlZMN2FJWDdaVGg0NjBUdU9TOXFaVUhLZHVKdjlDU3lGMGotU1VBX3hJa0VtV2s2YUgtUk9lWUU0NXJjeEhBVXBMMA?oc=5
+  - Michigan 4-star OL commit flips to Big Ten school on signing day - MLive.com - google_news (2 h ago) https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMC1kV1ZrcWY2VXREZWFFTHFQS2tobGZqZVNfRVJOOS16Z25pVlN6YWE5dS1sUlFqTndYczIyT0JtX05sOTJGWldtN2lVelZWM0l1OWxiZVBhS0t2OGZ1T3NXUnZrMG5GSFdSSXFRQzdhaW9FSTgxTkFjeU01SlRNV29FX0NrTG5KWDVmS2VxSGc5MWxBR3drZFBWaGd1WUNUajR3eEc5MDRUVlNuUTZTSVZpajl2SUtEdnNn0gHPAUFVX3lxTFBib1E0NGljcjVjQUhuOG5GeTJXa0dReDNuOUM1NDdYdm92b0g3YXpncDFHc1ptTlRObVR3X29GaTJlR184b0Y0NkhwNVpUblRpTEt3SlhoT0hQX2YtOEV4UmRGOU4za1FyWnZhQWU3VUEwb0VMbDRJdDFjRjlHZG5zTVhmSTdsRDZIUVBwNlZMN2FJWDdaVGg0NjBUdU9TOXFaVUhLZHVKdjlDU3lGMGotU1VBX3hJa0VtV2s2YUgtUk9lWUU0NXJjeEhBVXBMMA?oc=5
   - Michigan Football Signing Day Superlatives: Best Player, Biggest Sleeper, Instant Impact Prospects & More - 247Sports - google_news (2 h ago) https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZUpCdm5ycmQ3SGUtbUx3TmFLZEJSZU9zcDJtMVhhVHVjSGJPSUM5UVlpalVsVXBySDlhcnBWTkI1dF80V19zM3ktSmgxSnpOdnpJM3FWcTdsU0NWMFBaZFhhWWUwb2ZpdElHc2lzTGdqZnZYSUdRZDl1dG1KVERxeE9DNkI1NFdYaHpNU2syX3JhdlVpNEdDb2c0MDJJQmdQYkhpLXFSOXY1OTRCNER1eEExSU1wcmFFdUZCLXhySzNOV3FWWmNtNk1Qcm13T0hXb25Ea3ZVSjRrNUpBSDVHTDhNRzNQOWZTVnFjTjR6Ny01bjRUMjFwTjl1R2hPUQ?oc=5
-  - Michigan Football Loses 4-star OL Lincoln Mageo to Big Ten Foe on Signing Day - Sports Illustrated - google_news (2 h ago) https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbnRHVmRSWFZnOWpJT3dQTktXN3AyTkFWVEc3T1NyaTl3NUcyVG5zMk1Vems4cXNhbmJaNGlQR3pZeWJua29OdlEzc01HVkxYMVRNY3VWWFRLRmxRN0s0amEzM0gyRUNsMEgyU1JqMWhCQnd5RjdxQkN0d21kb1hFN1Rtbzc2cFE0M0JSUFdLVXVWVXJrY0pQNGFQdi05Q0dzQWVaN1JXVEtYeG9PWXNQcFZoQU5BUGlhMkdXV2N1aGRBdw?oc=5
+  - Michigan Football Loses 4-star OL Lincoln Mageo to Big Ten Foe on Signing Day - Sports Illustrated - google_news (3 h ago) https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbnRHVmRSWFZnOWpJT3dQTktXN3AyTkFWVEc3T1NyaTl3NUcyVG5zMk1Vems4cXNhbmJaNGlQR3pZeWJua29OdlEzc01HVkxYMVRNY3VWWFRLRmxRN0s0amEzM0gyRUNsMEgyU1JqMWhCQnd5RjdxQkN0d21kb1hFN1Rtbzc2cFE0M0JSUFdLVXVWVXJrY0pQNGFQdi05Q0dzQWVaN1JXVEtYeG9PWXNQcFZoQU5BUGlhMkdXV2N1aGRBdw?oc=5
   - Michigan Football OL recruit flips to another Big Ten school on NSD - Maize n Brew - google_news (3 h ago) https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZGczWHJXN2hlVE1oazFFQUdfWDJMcUJGYmZYbktrOTlQcGtlSWJMbnBRU0hyTWxid2h0UzJGZE5CMzZWNG8wdGhsdXMzSzloZGJQSE1oZzQyQk9qNm1kR1BuU2hLSkpqb1pQMm93UDlObWZReF80UlgwUW9yR0pJU3lvR0JMTld6RGhoSkZTbFdySGRTRUZBNTlfNXFBbE1nSHRmN0JiSHJ5c25vU1FZc1dMNV9ySnNVU2hXNHJxZlZMMDNVY3lZNGhYZ0FsZ09WQ2duSTdZVXZzQ29CUjJtblhB?oc=5
 
 ### 2. Go Blue: The Big House identity - Michigan Wolverines
 - Level: OPPORTUNITY · Confidence: 72% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "Wolverines Officially Sign Quarterback of the Future Kamden Lopati" - Sports Illustrated (16 min ago)
+- Fan signal: "Wolverines Officially Sign Quarterback of the Future Kamden Lopati" - Sports Illustrated (44 min ago)
 - Evidence: 6 reaction items (6.0 weighted) · 5 outlets · 0 utility listings excluded · 0 fan posts
 - Phrase velocity: new - 1 item in last 60 min, none in the window before
 - Sentiment: pride - 'pride' on 6/6 lexicon hits across 6 item(s)
@@ -50,16 +50,16 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Action: Threads - alternate angle (+20 min)
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
 - Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Wolverines Officially Sign Quarterback of the Future Kamden Lopati - Sports Illustrated - google_news (16 min ago) https://news.google.com/rss/articles/CBMivwFBVV95cUxPRHJnRTJJLVlvMTJyZUpQYXJLOE10Wm9HYklZaEFTdnBuWDBtSy0tTmFyWnZVSllFR1FZMC1uZVRtYWRGZGpnSkZKeThxVzNNb2kzT0FpQWNmSHpEYmdScVkwZms5U3RudFBZYlhYSWczOVpCMjU4YUlfRFN5cTI3bTMyN2ZZdWo0R1BvcHdaaHZuUHNmRnI1eTNRRXhXaUtScG5XZ2xjWWpIZl9ibUdSRnA2THg3MTBSZUFKa0VJWQ?oc=5
-  - Princeton 4-star Monsanna Torbert signs with Michigan Wolverines - Cincinnati Enquirer - google_news (3 h ago) https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajhFaW1KWDdlN19QQnRyM0pMLU5CY1VQUDdlVl9lNUJPNnNqdHdkdnFrWjBGX1dFc19EcDVlMEF6Z1hSTkFocWZMa1ZZZUNaMmR5R1VXc21zNTg0VzF0MUxUMTZqNFUtc0V4eEEzN2tBOTczeWFIUkVkcGtHclJzbkZNQ2xNeTVJUHdrUmhvM3NGMFBTeTFRb0xrRnZocEsxWWNkMHpXZGhHSk55b1JEenY5bEdCaUdJdU5CbGhxTGl3c244T1lhbEQwUWdIQTRNWFltN0NEalhHTnRtQ3RF?oc=5
-  - Michigan football recruiting: CB Darius Johnson signs with Wolverines - Miami Herald - google_news (5 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uTWFJZm9xcEhZRHJaeGlpNzB5elA4Vk5qT1NMLWxzV2dROGttR2tZVnBoci0xTmlJb0JBYTd2VWZ5OG9CUlJtcXl6dnRmUHJPNDYxV09kT0FIN0QyaXhiWm10eFprWEE?oc=5
+  - Wolverines Officially Sign Quarterback of the Future Kamden Lopati - Sports Illustrated - google_news (44 min ago) https://news.google.com/rss/articles/CBMivwFBVV95cUxPRHJnRTJJLVlvMTJyZUpQYXJLOE10Wm9HYklZaEFTdnBuWDBtSy0tTmFyWnZVSllFR1FZMC1uZVRtYWRGZGpnSkZKeThxVzNNb2kzT0FpQWNmSHpEYmdScVkwZms5U3RudFBZYlhYSWczOVpCMjU4YUlfRFN5cTI3bTMyN2ZZdWo0R1BvcHdaaHZuUHNmRnI1eTNRRXhXaUtScG5XZ2xjWWpIZl9ibUdSRnA2THg3MTBSZUFKa0VJWQ?oc=5
+  - Princeton 4-star Monsanna Torbert signs with Michigan Wolverines - Cincinnati Enquirer - google_news (4 h ago) https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajhFaW1KWDdlN19QQnRyM0pMLU5CY1VQUDdlVl9lNUJPNnNqdHdkdnFrWjBGX1dFc19EcDVlMEF6Z1hSTkFocWZMa1ZZZUNaMmR5R1VXc21zNTg0VzF0MUxUMTZqNFUtc0V4eEEzN2tBOTczeWFIUkVkcGtHclJzbkZNQ2xNeTVJUHdrUmhvM3NGMFBTeTFRb0xrRnZocEsxWWNkMHpXZGhHSk55b1JEenY5bEdCaUdJdU5CbGhxTGl3c244T1lhbEQwUWdIQTRNWFltN0NEalhHTnRtQ3RF?oc=5
+  - Michigan football recruiting: CB Darius Johnson signs with Wolverines - Miami Herald - google_news (6 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uTWFJZm9xcEhZRHJaeGlpNzB5elA4Vk5qT1NMLWxzV2dROGttR2tZVnBoci0xTmlJb0JBYTd2VWZ5OG9CUlJtcXl6dnRmUHJPNDYxV09kT0FIN0QyaXhiWm10eFprWEE?oc=5
   - Michigan Early Signing Day Tracker: Every Player Coming to the Wolverines in 2027 - Sports Illustrated - google_news (10 h ago) https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXA4c3FzSjBFWUpBUUZGcmdNLXlqUE5hM1p2cElNVkRQOWxsMldScHhVTWRNNnFySmFndndNRlhXU0EtUFFzZ2g5QWU2U1ZQVWhBRm5Na3p6QnRMaDdxNW5fU3JKS1JrY05FV2I2U3RDdlJRLXA2QWJGMmdUamctZ2FYQTJlQ0JkVi1iSlprT1gwWEVLRTRJZmV1ZG90Z3ZpeG51R01fdHh6Y0RLU0Uyb3dJd0RVQ0hjMjdnbUlIN2c0b0lSVGc?oc=5
 
 ### 3. Doomsday memory: defence and the pass rush - Dallas Cowboys
-- Level: OPPORTUNITY · Confidence: 70% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "Jerry Jones Explains Why Dallas Cowboys Cut Ties With Von Miller" - Sports Illustrated (4 h ago)
+- Level: OPPORTUNITY · Confidence: 72% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Fan signal: "Jerry Jones Explains Why Dallas Cowboys Cut Ties With Von Miller" - Sports Illustrated (5 h ago)
 - Evidence: 4 reaction items (4.0 weighted) · 4 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: new - 4 items in last 1440 min, none in the window before
+- Phrase velocity: ↑ 200% / 1440 min (3 vs 1)
 - Sentiment: proud - 'proud' on 2/2 lexicon hits across 4 item(s)
 - Game state: next game in ~4 day(s)
 - Commercial: exact - Doomsday Defense Dallas Cowboys Shirt $21.99 (sellable) - DOOMSDAY DEFENSE
@@ -69,14 +69,14 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Action: Threads - alternate angle (+20 min)
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
 - Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Jerry Jones Explains Why Dallas Cowboys Cut Ties With Von Miller - Sports Illustrated - google_news (4 h ago) https://news.google.com/rss/articles/CBMilAFBVV95cUxOa3EwZF9rR1AyeXFBcTR2b3lyTEJIR3hKdmUyV3k5OVljelI4Q2F3bDR5SWVSTl90UFY3WThTc1FVRWo4ZFVTemdpOTZ3eEFsQ2lrZGdNaWZUM0FYN2FIRk4xVmN4bGwxOHVueGtMemtNWVpwMlZDc3RKWmRjSVdNVDVKQ1BpOTZQQU1wMnB3andOcFJw?oc=5
+  - Jerry Jones Explains Why Dallas Cowboys Cut Ties With Von Miller - Sports Illustrated - google_news (5 h ago) https://news.google.com/rss/articles/CBMilAFBVV95cUxOa3EwZF9rR1AyeXFBcTR2b3lyTEJIR3hKdmUyV3k5OVljelI4Q2F3bDR5SWVSTl90UFY3WThTc1FVRWo4ZFVTemdpOTZ3eEFsQ2lrZGdNaWZUM0FYN2FIRk4xVmN4bGwxOHVueGtMemtNWVpwMlZDc3RKWmRjSVdNVDVKQ1BpOTZQQU1wMnB3andOcFJw?oc=5
   - Mailbag: How to fix the EDGE in Dallas? - Dallas Cowboys | Official Site of the Dallas Cowboys - google_news (6 h ago) https://news.google.com/rss/articles/CBMihAFBVV95cUxObm42STRIUEtBQU9wWFhsOGR2VGp0WXZLOVBnM2I3ZFJjOThLRkpSb0N4Z3NuNG9QN2tjMVZVc0x4VDhCXzNoa2ZreGhZQzg1RlZFa1lPSzc5a1ZRRHRHRjFEdEVvRFhhVy11TGNON2laTHVPT253Ql91ZXJKdlVrcnpRQlQ?oc=5
-  - Cowboys release Von Miller | 'The NFL Report' - NFL.com - google_news (20 h ago) https://news.google.com/rss/articles/CBMid0FVX3lxTE1GTmxyZ0ZNMXk4U3Fua2w2bXNXdEdxWWlWZEFQaEs2dEM3MEJGQlZiV3lBYm5LRUtPbkVRNU5pNzIzbDRvalpaWXNhLXJKVTlPeVhlRDlLMkNWeVdjdUk3WFVLSnNWQTJZMTV5OFBMMlg4UUJvQTQ0?oc=5
-  - Cowboys waive pass rusher Von Miller, NFL's active sacks leader - ESPN - google_news (24 h ago) https://news.google.com/rss/articles/CBMiowFBVV95cUxOLTQzOENmVGUtam85eGFaNWp0WmdhMC1fUmdYYVRDUVJUcmctWHlrQ0xPQzZaU002dzFleEtGNThNMEFGeFA5cVBDUXMxb2hzNV9qanl0UVlEcGdiZzZNMHB3eTV6OHluakRFTVlEc0NMeEh3eDVEbmtTdmhyQjZGY0J2YWo2NjFLc1dxcExkTWFSUFNnY0V5RWpob3ZVc3cxS1pB?oc=5
+  - Cowboys release Von Miller | 'The NFL Report' - NFL.com - google_news (21 h ago) https://news.google.com/rss/articles/CBMid0FVX3lxTE1GTmxyZ0ZNMXk4U3Fua2w2bXNXdEdxWWlWZEFQaEs2dEM3MEJGQlZiV3lBYm5LRUtPbkVRNU5pNzIzbDRvalpaWXNhLXJKVTlPeVhlRDlLMkNWeVdjdUk3WFVLSnNWQTJZMTV5OFBMMlg4UUJvQTQ0?oc=5
+  - Cowboys waive pass rusher Von Miller, NFL's active sacks leader - ESPN - google_news (1 d ago) https://news.google.com/rss/articles/CBMiowFBVV95cUxOLTQzOENmVGUtam85eGFaNWp0WmdhMC1fUmdYYVRDUVJUcmctWHlrQ0xPQzZaU002dzFleEtGNThNMEFGeFA5cVBDUXMxb2hzNV9qanl0UVlEcGdiZzZNMHB3eTV6OHluakRFTVlEc0NMeEh3eDVEbmtTdmhyQjZGY0J2YWo2NjFLc1dxcExkTWFSUFNnY0V5RWpob3ZVc3cxS1pB?oc=5
 
 ### 4. QB room: who is QB1 in Cleveland - Cleveland Browns
 - Level: OPPORTUNITY · Confidence: 65% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "How Deshaun Watson’s contract dictated the Browns’ exit plan even before the injury - The New York Times" - google_news (10 h ago)
+- Fan signal: "How Deshaun Watson’s contract dictated the Browns’ exit plan even before the injury - The New York Times" - google_news (11 h ago)
 - Evidence: 7 reaction items (7.0 weighted) · 5 outlets · 0 utility listings excluded · 0 fan posts
 - Phrase velocity: new - 1 item in last 240 min, none in the window before
 - Sentiment: anxious - 'anxious' on 5/9 lexicon hits across 7 item(s)
@@ -88,8 +88,8 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Action: Threads - alternate angle (+20 min)
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
 - Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Browns QB Shedeur Sanders Could Be Without Two Key Weapons Against Bengals - 247Sports - google_news (3 h ago) https://news.google.com/rss/articles/CBMitwFBVV95cUxPYnRsYXZlWGlweUx3bzE4WDMzSmRKbnRKMk1ydGNUOTBBWFRBLVp4V1phc1ktNzJGTXFCX2psZzYxb1pEeUszR2VPb041ZlRVdkFGWGVwcmhZakpSclRRYXpNUXFHbXNtODkzb0Zhek45T2k5Y3pZd085S0pJN0xVZllGZUZ1WkMxZVNZN3l0emJ4T1l3UlRTck5MdlA5NUNwT0NEbF9nMUppdXI4MFJ1dkFicXBHQlE?oc=5
-  - How Deshaun Watson’s contract dictated the Browns’ exit plan even before the injury - The New York Times - google_news (10 h ago) https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVU4VjQzOUpoWEJhUWd1MkM4U2JWbTI3VkxGZFBuS2xGUno1eUFoRkM3ejVWR21fT1k4OEJIWUFZaDJraEJqNnBtM1RXaVowa1JEai11a2hyeEgtQ1JHNWVtejdxQ2FSV2Jfc3VnUmQxVVItQlNpUzNDbVM2bmZvM2htUHU0NTAxQXJ1cm13UnpQWkg5WW1saXlzMWhuOTZCaFE?oc=5
+  - Browns QB Shedeur Sanders Could Be Without Two Key Weapons Against Bengals - 247Sports - google_news (4 h ago) https://news.google.com/rss/articles/CBMitwFBVV95cUxPYnRsYXZlWGlweUx3bzE4WDMzSmRKbnRKMk1ydGNUOTBBWFRBLVp4V1phc1ktNzJGTXFCX2psZzYxb1pEeUszR2VPb041ZlRVdkFGWGVwcmhZakpSclRRYXpNUXFHbXNtODkzb0Zhek45T2k5Y3pZd085S0pJN0xVZllGZUZ1WkMxZVNZN3l0emJ4T1l3UlRTck5MdlA5NUNwT0NEbF9nMUppdXI4MFJ1dkFicXBHQlE?oc=5
+  - How Deshaun Watson’s contract dictated the Browns’ exit plan even before the injury - The New York Times - google_news (11 h ago) https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVU4VjQzOUpoWEJhUWd1MkM4U2JWbTI3VkxGZFBuS2xGUno1eUFoRkM3ejVWR21fT1k4OEJIWUFZaDJraEJqNnBtM1RXaVowa1JEai11a2hyeEgtQ1JHNWVtejdxQ2FSV2Jfc3VnUmQxVVItQlNpUzNDbVM2bmZvM2htUHU0NTAxQXJ1cm13UnpQWkg5WW1saXlzMWhuOTZCaFE?oc=5
   - It’s Shedeur Sanders’ time to be legendary or ordinary for Cleveland Browns - Andscape (1 d ago) https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXhtTDhqeDJrdDE0eHZicG1OYmhVemlRcElCZWZBVWxYWl9YYUxiSTU0SzIzemUwTXBGOGY4MTFVTjZSTUI1NGg3MFlYbjFjWnNtTUJGNDk3RTgwMTRiNjQ1Smg1VFRQOVlhVVBJZGo2WUVWYVo3dHo5Zm50TmxPVld6TXg0SXdwQjNzNllKUkViV1RfeFhhNmVB?oc=5
   - Deshaun Watson’s Browns career has been terrible. So has the discussion of his alleged assaults - The Guardian - google_news (1 d ago) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTElBUFdlSUo5MkJGajJ6UllQck8zVXVfelR5ejBJWDJ3eWRNNWhBZUlsb1FaM0ZuYmJ6elV5Vm1ZMGlEbHF4eGlTT3NLcU9CVDJYTThROUpJZHZ0YWRNMFZsMnR4c1FFWGRhOHZzVTBMUDkwdFVXQWRFeUl4QkJQajRkbzd5QU45?oc=5
 

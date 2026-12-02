@@ -11,7 +11,7 @@ from public nav; listed only from ops/index.html.
 
 Shows the last audit snapshot, the AUTO / PR / HUMAN action queue,
 current overrides, GSC status, verification history, and PR content opportunities.
-All numbers are read from data/seo/*.json — never invented.
+All numbers are read from data/seo/*.json - never invented.
 
 Usage:
     python3 -m seo_engine.dashboard
@@ -75,7 +75,7 @@ def _load_all() -> Dict[str, Any]:
     gsc = read_json(GSC_EXPORT_PATH, default={}) or {}
     indexing = read_json(GSC_INDEXING_PATH, default={}) or {}
     memory = read_json(MEMORY_PATH, default={}) or {}
-    # opportunities are PR-only and depend on crawl + catalogue — guard heavily.
+    # opportunities are PR-only and depend on crawl + catalogue - guard heavily.
     try:
         try:
             from .content import scan_opportunities  # type: ignore
@@ -183,7 +183,7 @@ def _render(data: Dict[str, Any]) -> str:
     opps: Dict[str, Any] = data.get("opportunities") or {}
     gen_at: str = data.get("generated_at") or _now()
 
-    # derived numbers — defensive defaults so missing artefacts never 500
+    # derived numbers - defensive defaults so missing artefacts never 500
     finding_count = audit.get("finding_count") or len(audit.get("findings") or [])
     page_count = audit.get("page_count", "?")
     indexable = audit.get("indexable_count", "?")
@@ -195,7 +195,7 @@ def _render(data: Dict[str, Any]) -> str:
         rows = gsc.get("rows") or []
         gsc_rows = len(rows) if isinstance(rows, list) else "?"
     gsc_pages = audit.get("gsc_pages", "?")
-    audit_at = audit.get("generated_at") or "—"
+    audit_at = audit.get("generated_at") or " - "
     domain = audit.get("domain") or ""
     # decisions summary
     actions: List[Dict[str, Any]] = decisions.get("actions") or []
@@ -204,7 +204,7 @@ def _render(data: Dict[str, Any]) -> str:
     pr_count = summary.get("PR", summary.get("pr", 0))
     human_count = summary.get("HUMAN", summary.get("human", 0))
     observe = summary.get("observe", 0)
-    decisions_at = decisions.get("generated_at") or "—"
+    decisions_at = decisions.get("generated_at") or " - "
     # overrides
     pages = overrides.get("pages") or {}
     overrides_count = len(pages)
@@ -225,7 +225,7 @@ def _render(data: Dict[str, Any]) -> str:
 
     # boards header pills
     audit_warn = finding_count == "?" or finding_count is None
-    auto_warn = auto_ready is None or auto_ready == 0  # not an error — just colour
+    auto_warn = auto_ready is None or auto_ready == 0  # not an error - just colour
     # KPI values
     # Build severity chips
     sev_high = by_sev.get("high", 0)
@@ -247,12 +247,12 @@ def _render(data: Dict[str, Any]) -> str:
 
     def changes_html(changes: Dict[str, Any]) -> str:
         if not changes:
-            return '<span class="muted">—</span>'
+            return '<span class="muted"> - </span>'
         parts = []
         for k, v in changes.items():
             vv = esc(v if not isinstance(v, str) else (v[:160] + "…" if len(v) > 160 else v))
             parts.append(f"<b>{esc(k)}</b>: {vv}")
-        return "<br>".join(parts) or '<span class="muted">—</span>'
+        return "<br>".join(parts) or '<span class="muted"> - </span>'
 
     def finding_row(f: Dict[str, Any]) -> str:
         t = esc(f.get("type", ""))
@@ -283,7 +283,7 @@ def _render(data: Dict[str, Any]) -> str:
         elif status == "observe":
             st_cls, st_lbl = "st-observe", "observe"
         else:
-            st_cls, st_lbl = "st-needs", status or "—"
+            st_cls, st_lbl = "st-needs", status or " - "
         detail = esc(a.get("detail", ""))[:220]
         changes = changes_html(a.get("changes") or {})
         reason = esc(a.get("reason", ""))[:260]
@@ -298,10 +298,10 @@ def _render(data: Dict[str, Any]) -> str:
             f'</tr>'
         )
 
-    # overrides table rows — cap at 18 for readability, full json in <details>
+    # overrides table rows - cap at 18 for readability, full json in <details>
     overrides_rows = ""
     if not pages:
-        overrides_rows = '<tr><td colspan="3" class="muted small">No active overrides — <code>data/seo/overrides.json</code> is empty. AUTO writes land here after <code>apply --commit</code> and are applied on next <code>src/build.py</code>.</td></tr>'
+        overrides_rows = '<tr><td colspan="3" class="muted small">No active overrides - <code>data/seo/overrides.json</code> is empty. AUTO writes land here after <code>apply --commit</code> and are applied on next <code>src/build.py</code>.</td></tr>'
     else:
         for path in sorted(pages.keys())[:20]:
             entry = pages[path] or {}
@@ -315,10 +315,10 @@ def _render(data: Dict[str, Any]) -> str:
                         v = str(v)[:110] + "…"
                     preview += f"{esc(k)}: {esc(v)}<br>"
             if not preview:
-                preview = '<span class="muted">—</span>'
+                preview = '<span class="muted"> - </span>'
             overrides_rows += (
                 f'<tr><td><code class="small">{esc(path)}</code></td>'
-                f'<td class="small">{fields or "<span class=muted>—</span>"}</td>'
+                f'<td class="small">{fields or "<span class=muted> - </span>"}</td>'
                 f'<td class="changes">{preview}</td></tr>'
             )
         if len(pages) > 20:
@@ -327,27 +327,27 @@ def _render(data: Dict[str, Any]) -> str:
     # learning memory rows
     verif_rows = ""
     if not verifs:
-        verif_rows = '<tr><td colspan="5" class="muted small">No verifications yet — run <code>python3 -m seo_engine verify --record</code> after a rebuild to record pass/fail.</td></tr>'
+        verif_rows = '<tr><td colspan="5" class="muted small">No verifications yet - run <code>python3 -m seo_engine verify --record</code> after a rebuild to record pass/fail.</td></tr>'
     else:
         for v in reversed(verifs[-10:]):
             verif_rows += (
-                f'<tr><td class="mono small">{esc(v.get("at","—"))}</td>'
-                f'<td class="num">{esc(v.get("override_count","—"))}</td>'
-                f'<td class="num" style="color:var(--green)">{esc(v.get("passed","—"))}</td>'
-                f'<td class="num" style="color:var(--red)">{esc(v.get("failed","—"))}</td>'
-                f'<td class="num muted">{esc(v.get("missing_file","—"))}</td></tr>'
+                f'<tr><td class="mono small">{esc(v.get("at"," - "))}</td>'
+                f'<td class="num">{esc(v.get("override_count"," - "))}</td>'
+                f'<td class="num" style="color:var(--green)">{esc(v.get("passed"," - "))}</td>'
+                f'<td class="num" style="color:var(--red)">{esc(v.get("failed"," - "))}</td>'
+                f'<td class="num muted">{esc(v.get("missing_file"," - "))}</td></tr>'
             )
 
     # opportunities rows
     opp_rows = ""
     if not opp_list:
-        opp_rows = '<tr><td colspan="4" class="muted small">No active opportunities. Seed gaps are PR-only proposals — see policy notes below. GSC content gaps appear automatically when <code>data/seo/gsc_export.json</code> has real impressions.</td></tr>'
+        opp_rows = '<tr><td colspan="4" class="muted small">No active opportunities. Seed gaps are PR-only proposals - see policy notes below. GSC content gaps appear automatically when <code>data/seo/gsc_export.json</code> has real impressions.</td></tr>'
     else:
         for o in opp_list[:12]:
             opp_rows += (
                 f'<tr>'
-                f'<td><span class="badge m-pr">{esc(o.get("priority","—"))}</span> <span class="kbd" style="margin-left:6px">{esc(o.get("opportunity","—"))}</span></td>'
-                f'<td><code class="small">{esc(o.get("path") or o.get("collection_path") or "—")}</code></td>'
+                f'<td><span class="badge m-pr">{esc(o.get("priority"," - "))}</span> <span class="kbd" style="margin-left:6px">{esc(o.get("opportunity"," - "))}</span></td>'
+                f'<td><code class="small">{esc(o.get("path") or o.get("collection_path") or " - ")}</code></td>'
                 f'<td class="small">{esc(o.get("landing_hint") or o.get("content_hint") or o.get("reason") or "")[:180]}</td>'
                 f'<td class="small muted">{", ".join(esc(x) for x in (o.get("emerging_language") or [])[:3])}</td>'
                 f'</tr>'
@@ -359,20 +359,20 @@ def _render(data: Dict[str, Any]) -> str:
         # sorted desc by count
         for t, n in sorted(by_type.items(), key=lambda kv: -kv[1]):
             by_type_lines += f'<span class="kbd">{esc(t)}</span> <span class="muted">{n}</span> &nbsp; '
-        by_type_lines = by_type_lines.strip() or '<span class="muted">—</span>'
+        by_type_lines = by_type_lines.strip() or '<span class="muted"> - </span>'
     else:
-        by_type_lines = '<span class="muted">no findings — clean audit</span>'
+        by_type_lines = '<span class="muted">no findings - clean audit</span>'
 
     gsc_note = ""
     gsc_rows_val = gsc.get("rows")
     if isinstance(gsc_rows_val, list) and len(gsc_rows_val) == 0:
-        gsc_note = "Empty — paste a Search Console export into <code>data/seo/gsc_export.json</code> to enable CTR-aware titles and GSC content gaps. See <code>seo_engine/README.md</code>. Numbers are never invented."
+        gsc_note = "Empty - paste a Search Console export into <code>data/seo/gsc_export.json</code> to enable CTR-aware titles and GSC content gaps. See <code>seo_engine/README.md</code>. Numbers are never invented."
     elif isinstance(gsc_rows_val, list) and len(gsc_rows_val) > 0:
-        gsc_note = f"{len(gsc_rows_val)} row(s) present — engine uses them for <span class=kbd>weak_ctr_title</span> detection."
+        gsc_note = f"{len(gsc_rows_val)} row(s) present - engine uses them for <span class=kbd>weak_ctr_title</span> detection."
     else:
-        gsc_note = "No <code>gsc_export.json</code> — technical audit only (still useful)."
+        gsc_note = "No <code>gsc_export.json</code> - technical audit only (still useful)."
 
-    # page-indexing card (GSC "Page indexing" export — gsc_indexing.json)
+    # page-indexing card (GSC "Page indexing" export - gsc_indexing.json)
     idx_daily = [d for d in (indexing.get("daily") or []) if d.get("indexed") is not None]
     if indexing:
         latest = idx_daily[-1] if idx_daily else None
@@ -407,7 +407,7 @@ def _render(data: Dict[str, Any]) -> str:
             '<table><tr><th>Reason</th><th>Source</th><th>Validation</th>'
             f'<th class="num">Pages</th></tr>{idx_rows}</table>'
             f'<p class="small muted">{esc(noncrit_line)} File: '
-            '<code>data/seo/gsc_indexing.json</code> — Search Console "Page indexing" '
+            '<code>data/seo/gsc_indexing.json</code> - Search Console "Page indexing" '
             'export, copied verbatim by <code>seo_engine.import_gsc</code>.</p>'
             '</div>'
         )
@@ -424,7 +424,7 @@ def _render(data: Dict[str, Any]) -> str:
     # historic overrides history
     hist_note = ""
     if history:
-        hist_note = f"{len(history)} change(s) in history (last: {esc(history[-1].get('at') or history[-1].get('date') or '—')})"
+        hist_note = f"{len(history)} change(s) in history (last: {esc(history[-1].get('at') or history[-1].get('date') or ' - ')})"
     else:
         hist_note = "No committed changes yet."
 
@@ -435,7 +435,7 @@ def _render(data: Dict[str, Any]) -> str:
         if len(findings_sorted) > 14:
             top_findings_preview += f'\n<tr><td colspan="4" class="muted small">… {len(findings_sorted)-14} more findings in raw JSON</td></tr>'
     else:
-        top_findings_preview = '<tr><td colspan="4" class="muted small">No findings — the site is clean against the audited rules (title / description budgets, canonical, OG, H1, duplicate titles, GSC CTR when data is present).</td></tr>'
+        top_findings_preview = '<tr><td colspan="4" class="muted small">No findings - the site is clean against the audited rules (title / description budgets, canonical, OG, H1, duplicate titles, GSC CTR when data is present).</td></tr>'
 
     # build final HTML
     return f"""<!doctype html>
@@ -445,7 +445,7 @@ def _render(data: Dict[str, Any]) -> str:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#070e1a">
-<title>SEO Engine — Ops Dashboard | Gridiron Locker</title>
+<title>SEO Engine - Ops Dashboard | Gridiron Locker</title>
 <style>{CSS}</style>
 </head>
 <body>
@@ -459,7 +459,7 @@ def _render(data: Dict[str, Any]) -> str:
 
 <main class="wrap" style="padding:28px 0 10px">
  <h1>SEO Engine <span style="color:var(--green)">Ops Dashboard</span></h1>
- <p class="lead">Controlled-autonomy loop — <span class="kbd">audit → decide → apply → verify → learn</span>. AUTO writes only <code>data/seo/overrides.json</code>; <code>src/build.py</code> materialises into <code>site/</code>. PR / HUMAN are proposal-only and never touch production without operator approval. No fabricated metrics.</p>
+ <p class="lead">Controlled-autonomy loop - <span class="kbd">audit → decide → apply → verify → learn</span>. AUTO writes only <code>data/seo/overrides.json</code>; <code>src/build.py</code> materialises into <code>site/</code>. PR / HUMAN are proposal-only and never touch production without operator approval. No fabricated metrics.</p>
 
  <div class="ops-nav">
   <a href="../scout/index.html">Scout</a>
@@ -487,7 +487,7 @@ def _render(data: Dict[str, Any]) -> str:
  <div class="grid2">
   <div class="card">
    <h2>Audit snapshot</h2>
-   <p class="muted small">From <code>data/seo/last_audit.json</code> @ <span class="mono">{esc(audit_at)}</span> · domain {esc(domain or "—")} · engine {esc(audit.get("engine","—"))}</p>
+   <p class="muted small">From <code>data/seo/last_audit.json</code> @ <span class="mono">{esc(audit_at)}</span> · domain {esc(domain or " - ")} · engine {esc(audit.get("engine"," - "))}</p>
    <p class="small muted">By type: {by_type_lines}</p>
    <p class="small muted">By severity: <span class="badge s-high">high {sev_high}</span> <span class="badge s-medium">medium {sev_med}</span> <span class="badge s-low">low {sev_low}</span> · GSC rows {esc(gsc_rows)}, pages {esc(gsc_pages)} · Page count {esc(page_count)}, indexable {esc(indexable)}</p>
    <p class="small">{esc(gsc_note)}</p>
@@ -495,7 +495,7 @@ def _render(data: Dict[str, Any]) -> str:
   <div class="card">
    <h2>Contract</h2>
    <p class="small" style="margin-top:6px"><b>AUTO</b> writes <code>data/seo/overrides.json</code> fields: <code>title</code> · <code>meta_description</code> · <code>og_title</code> · <code>og_description</code>. Rebuild required before <code>verify</code> can pass. <b>PR</b> proposals land under <code>data/seo/proposals/</code> · <b>HUMAN</b> never auto-applies.</p>
-   <p class="small muted">Still forbidden: fabricated trust signals, thin fan-intent pages at scale, meta-keywords stuffing, player-likeness / team-logo suggestions. <code>site/</code> is never hand-edited — see AGENTS.md §3.3.</p>
+   <p class="small muted">Still forbidden: fabricated trust signals, thin fan-intent pages at scale, meta-keywords stuffing, player-likeness / team-logo suggestions. <code>site/</code> is never hand-edited - see AGENTS.md §3.3.</p>
    <p class="small">Runbook: <code class="kbd">python3 -m seo_engine run</code> (dry-run) · <code class="kbd">python3 -m seo_engine apply --commit</code> then <code class="kbd">python3 src/build.py</code> then <code class="kbd">python3 -m seo_engine verify --record</code></p>
    <p class="small muted">Generated {esc(gen_at)} · <span class="kbd">seo_engine/dashboard.py</span> → <span class="kbd">ops/seo/index.html</span> → <span class="kbd">site/ops/seo/</span></p>
   </div>
@@ -504,7 +504,7 @@ def _render(data: Dict[str, Any]) -> str:
  <section id="audit">
   <div class="card">
    <h2>Audit findings <span class="muted" style="font-weight:600">· {esc(finding_count)} total</span></h2>
-   <p class="muted small">Crawl of <code>site/</code> (indexable pages only — redirect stubs & noindex pages excluded). Full list also in <code>data/seo/last_audit.json</code>.</p>
+   <p class="muted small">Crawl of <code>site/</code> (indexable pages only - redirect stubs & noindex pages excluded). Full list also in <code>data/seo/last_audit.json</code>.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Severity</th><th>Type</th><th>Detail</th></tr></thead>
@@ -533,7 +533,7 @@ def _render(data: Dict[str, Any]) -> str:
    {f'<p class="small muted">… +{len(auto_actions)-18} more AUTO rows in raw JSON</p>' if len(auto_actions) > 18 else ''}
 
    <h3>PR · needs human review</h3>
-   <p class="small muted">Content rewrites, new guides, internal-link clusters, schema enrichment — proposal files under <code>data/seo/proposals/</code>; never auto-merged.</p>
+   <p class="small muted">Content rewrites, new guides, internal-link clusters, schema enrichment - proposal files under <code>data/seo/proposals/</code>; never auto-merged.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Type</th><th>Score</th><th>Changes</th><th>Detail</th><th>Status</th></tr></thead>
@@ -544,7 +544,7 @@ def _render(data: Dict[str, Any]) -> str:
    </div>
 
    <h3>HUMAN · flag only</h3>
-   <p class="small muted">URL changes, deletes, merges, redirect remaps — flagged, never auto-applied.</p>
+   <p class="small muted">URL changes, deletes, merges, redirect remaps - flagged, never auto-applied.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Type</th><th>Score</th><th>Changes</th><th>Detail</th><th>Status</th></tr></thead>
@@ -560,7 +560,7 @@ def _render(data: Dict[str, Any]) -> str:
  <section id="overrides">
   <div class="card">
    <h2>Active overrides <span class="muted" style="font-weight:600">· {esc(overrides_count)} page(s)</span></h2>
-   <p class="muted small">Live file: <code>data/seo/overrides.json</code> (schema v{esc(overrides.get("schema_version","—"))}) · updated {esc(overrides.get("updated") or "—")} · {esc(hist_note)}. Keys are URL paths (<code>/shop/slug/</code>, <code>/michigan-wolverines-shirts/</code>). Supported fields: <code>title</code> · <code>meta_description</code> · <code>og_title</code> · <code>og_description</code>.</p>
+   <p class="muted small">Live file: <code>data/seo/overrides.json</code> (schema v{esc(overrides.get("schema_version"," - "))}) · updated {esc(overrides.get("updated") or " - ")} · {esc(hist_note)}. Keys are URL paths (<code>/shop/slug/</code>, <code>/michigan-wolverines-shirts/</code>). Supported fields: <code>title</code> · <code>meta_description</code> · <code>og_title</code> · <code>og_description</code>.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Fields</th><th>Preview</th></tr></thead>
@@ -589,7 +589,7 @@ def _render(data: Dict[str, Any]) -> str:
     <tbody>{verif_rows}</tbody>
    </table>
    </div>
-   <p class="small muted" style="margin-top:10px">Tracked outcomes: {len(outcomes)} · Memory file: <code>data/seo/learning_memory.json</code> · Last updated {esc(memory.get("last_updated") or "—")}</p>
+   <p class="small muted" style="margin-top:10px">Tracked outcomes: {len(outcomes)} · Memory file: <code>data/seo/learning_memory.json</code> · Last updated {esc(memory.get("last_updated") or " - ")}</p>
    <details><summary>Raw learning_memory.json</summary><pre>{esc(json.dumps(memory, indent=2, ensure_ascii=False)[:6000])}</pre></details>
   </div>
  </section>
@@ -597,7 +597,7 @@ def _render(data: Dict[str, Any]) -> str:
  <section>
   <div class="card">
    <h2>Content opportunities <span class="muted" style="font-weight:600">· PR-only · {esc(opp_count)}</span></h2>
-   <p class="muted small">Seed concepts (from radar) + GSC gaps. Producing any page still needs a guide/collective rewrite PR — no thin intent pages. Policy: <em>{esc("; ".join(policy_notes[:3]) or "—")}</em></p>
+   <p class="muted small">Seed concepts (from radar) + GSC gaps. Producing any page still needs a guide/collective rewrite PR - no thin intent pages. Policy: <em>{esc("; ".join(policy_notes[:3]) or " - ")}</em></p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Opportunity</th><th>Path</th><th>Hint</th><th>Emerging language</th></tr></thead>
@@ -614,10 +614,10 @@ def _render(data: Dict[str, Any]) -> str:
  <section>
   <div class="card" style="border-color:rgba(114,224,186,.28)">
    <h2 style="color:var(--green)">How to run</h2>
-   <p class="small"><code class="kbd">python3 -m seo_engine run</code> — report-only full loop (safe default). Add <code class="kbd">--commit</code> to let AUTO write <code>overrides.json</code>.</p>
+   <p class="small"><code class="kbd">python3 -m seo_engine run</code> - report-only full loop (safe default). Add <code class="kbd">--commit</code> to let AUTO write <code>overrides.json</code>.</p>
    <p class="small"><code class="kbd">python3 -m seo_engine audit --save</code> · <code class="kbd">python3 -m seo_engine decide --save</code> · <code class="kbd">python3 -m seo_engine apply</code> (dry) · <code class="kbd">python3 -m seo_engine apply --commit</code> (writes)</p>
-   <p class="small"><code class="kbd">python3 src/build.py</code> — materialise overrides into HTML · <code class="kbd">python3 -m seo_engine verify --record</code> · <code class="kbd">python3 qa_audit.py</code> must stay <b>TOTAL: 0</b></p>
-   <p class="small muted">Do not hand-edit <code>site/</code> for SEO content — see AGENTS.md §3.3. Overrides go through <code>data/seo/overrides.json</code> + rebuild.</p>
+   <p class="small"><code class="kbd">python3 src/build.py</code> - materialise overrides into HTML · <code class="kbd">python3 -m seo_engine verify --record</code> · <code class="kbd">python3 qa_audit.py</code> must stay <b>TOTAL: 0</b></p>
+   <p class="small muted">Do not hand-edit <code>site/</code> for SEO content - see AGENTS.md §3.3. Overrides go through <code>data/seo/overrides.json</code> + rebuild.</p>
   </div>
  </section>
 </main>
@@ -640,7 +640,7 @@ def main() -> int:
     print(f"seo_engine dashboard: wrote {html_out} ({len(rendered)} bytes)")
     # also ensure audit/decisions files exist for the build's verification step
     # (they are expected by the dashboard but not required for the storefront)
-    # If they were missing, _load_all already handled it — now ensure they are
+    # If they were missing, _load_all already handled it - now ensure they are
     # persisted so the next build's dashboard has history.
     try:
         try:
@@ -672,7 +672,7 @@ def main() -> int:
             ensure_seo_dirs()
             write_json(DECISIONS_PATH, dec)
     except Exception as e:
-        # non-fatal — dashboard is already written
+        # non-fatal - dashboard is already written
         print(f"seo_engine dashboard: back-fill skipped: {e}")
     return 0
 

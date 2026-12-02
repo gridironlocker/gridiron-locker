@@ -252,7 +252,7 @@ class PinterestTagConsent(unittest.TestCase):
             self.assertIn("window.glLoadPinterest", snippet)
             self.assertIn("pintrk('load', \"2612345678901\")", snippet)
             self.assertIn("pintrk('page')", snippet)
-            self.assertIn("gl_analytics=1", snippet)
+            self.assertIn("gl-analytics=1", snippet)
             # the loader is the ONLY path to core.js: no static <script src>,
             # no <noscript> pixel (which would fire without consent)
             self.assertNotRegex(head, r'<script[^>]+src="https://s\.pinimg\.com')

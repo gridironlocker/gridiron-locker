@@ -53,7 +53,7 @@ DOMAIN = CFG["domain"].rstrip("/")
 #                       Ads Manager: with no ID, no Pinterest script is
 #                       emitted anywhere. With one, head() emits a loader
 #                       that runs ONLY behind the same opt-in as GA4 (the
-#                       gl_analytics cookie / consent banner in app.js) and
+#                       gl-analytics cookie / consent banner in app.js) and
 #                       /privacy/ describes it.
 PINTEREST_VERIFY = (CFG.get("pinterest_verify") or "").strip()
 PINTEREST_TAG = (CFG.get("pinterest_tag_id") or "").strip()
@@ -1082,13 +1082,22 @@ URLS = []  # (loc, priority, changefreq)
 
 
 def esc(s):
-    return html.escape(str(s), quote=True)
+    # 2026-12-02: visible copy never carries em/en dashes (user style rule) -
+    # normalize here so every escaped string is covered, including headlines
+    # and sources pulled from external feeds.
+    s = str(s).replace("\u2014", " - ").replace("\u2013", "-")
+    return html.escape(s, quote=True)
 
 
 def write(path, content):
     full = os.path.join(SITE, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
-    content = re.sub(r"\s*(?:&mdash;|—)\s*", " - ", content)
+    # 2026-12-02: user style rule: no em/en dashes on the site. En-dashes
+    # become bare hyphens (ranges keep their shape, 0-100); em-dashes and
+    # their &mdash; entity become " - ". This must NOT match an ordinary
+    # " - " or copied sources (style.css comments) stop being byte-identical.
+    content = content.replace("\u2013", "-")
+    content = re.sub(r"\s*(?:&mdash;|\u2014)\s*", " - ", content)
     # Every page the build emits goes through here, so this one leaked a handle
     # per page (206 per build) until GC collected it.
     with open(full, "w", encoding="utf-8") as fh:
@@ -1297,7 +1306,7 @@ _offered = [s for it in ALL for s in it["sizes_avail"]]
 SIZE_RUN = [s for s in _SIZE_ORDER if s in set(_offered)] or list(SIZES)
 SIZE_RANGE = f"{SIZE_RUN[0]}-{SIZE_RUN[-1]}"          # "S-5XL"
 SIZE_RANGE_TO = f"{SIZE_RUN[0]} to {SIZE_RUN[-1]}"    # "S to 5XL"
-SIZE_RANGE_EN = SIZE_RANGE.replace("-", "&ndash;")    # typographic form
+SIZE_RANGE_EN = SIZE_RANGE.replace("-", "-")    # typographic form
 SIZE_COUNT = len(SIZE_RUN)
 
 # Flat garment measurements, in inches: (chest width, body length, neck,
@@ -1518,7 +1527,7 @@ def head(title, desc, path, image=None, schema=None, keywords=None, col=None,
 {acc}
 {sc}
 <!-- Google tag (gtag.js) - consent-gated. The tag is NOT loaded until the
-     visitor opts in via the banner in app.js; the gl_analytics cookie records
+     visitor opts in via the banner in app.js; the gl-analytics cookie records
      the choice. /privacy/ describes this exactly. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -1534,7 +1543,7 @@ def head(title, desc, path, image=None, schema=None, keywords=None, col=None,
     gtag('config', 'G-5RHGJSLZNG');
   }};
   (function(){{
-    var m = document.cookie.match(/(?:^|; )gl_analytics=1(?:;|$)/);
+    var m = document.cookie.match(/(?:^|; )gl-analytics=1(?:;|$)/);
     if (m) window.glLoadAnalytics();
   }})();
 </script>
@@ -1548,7 +1557,7 @@ def pinterest_tag_snippet():
 
     Same contract as the GA4 block above: nothing Pinterest-related is fetched
     until window.glLoadPinterest() runs, and that only happens (a) when the
-    gl_analytics=1 cookie is already present on page load or (b) when the
+    gl-analytics=1 cookie is already present on page load or (b) when the
     banner in app.js records an "Allow" click. The official base code's
     <noscript> pixel is deliberately omitted - it would fire without consent.
     Event calls (pagevisit / viewcategory / checkout) live in app.js and are
@@ -1557,7 +1566,7 @@ def pinterest_tag_snippet():
     if not PINTEREST_TAG:
         return ""
     tag = json.dumps(PINTEREST_TAG)   # a JS string literal, safely quoted
-    return f"""<!-- Pinterest Tag - consent-gated, same opt-in as GA4 (gl_analytics=1).
+    return f"""<!-- Pinterest Tag - consent-gated, same opt-in as GA4 (gl-analytics=1).
      Not loaded until the visitor allows analytics; /privacy/ describes this. -->
 <script>
   window.glLoadPinterest = function(){{
@@ -1575,7 +1584,7 @@ def pinterest_tag_snippet():
     pintrk('page');
   }};
   (function(){{
-    var m = document.cookie.match(/(?:^|; )gl_analytics=1(?:;|$)/);
+    var m = document.cookie.match(/(?:^|; )gl-analytics=1(?:;|$)/);
     if (m) window.glLoadPinterest();
   }})();
 </script>
@@ -1975,6 +1984,26 @@ def trust(heading=False):
  <div><b>Secure Checkout</b>Card &amp; PayPal</div>
 </div>
 <p class="trust-more muted small">New here? <a href="/how-ordering-works/">How ordering works</a> - who prints your order, who charges you, how returns work.</p>"""
+
+
+def holiday_band():
+    """Seasonal gift nudge. True statements only: every design really is
+    printed after the order is placed, so "shop early" is honest advice, not
+    invented scarcity. No countdowns, no cut-off dates we cannot verify
+    (NoCountdownAnywhere tests forbid them anyway)."""
+    return f"""<section class="customband"><div class="wrap">
+ <div class="customband-in">
+  <span class="eyebrow"><span class="dot"></span> Holiday gift shopping</span>
+  <h2>Gifts For The Football Fan On Your List</h2>
+  <p>Every design here is printed after you order, so the earlier you shop,
+  the smoother the surprise. Not sure where to start? The gift guide sorts
+  ideas by team, budget and fan type.</p>
+ </div>
+ <div class="customband-act">
+  <a class="btn" href="/football-gifts/" data-placement="holiday_band">Open The Gift Guide &rarr;</a>
+  <a class="link custom-link" data-placement="holiday_band" href="/custom-t-shirts/">Or design something personal &rarr;</a>
+ </div>
+</div></section>"""
 
 
 #: The sitewide behaviour script (search, filters, favourite toasts, consent
@@ -2481,13 +2510,13 @@ def custom_design():
     <li><b>03</b><span>Your shirt</span></li>
    </ol>
    <p class="cf-lead">Have an idea for a football shirt? Tell us the team, the colors and the
-   phrase or concept &mdash; we turn it into an original custom football graphic you can buy
+   phrase or concept  -  we turn it into an original custom football graphic you can buy
    one at a time.</p>
    <form id="customForm"
          method="POST" action="https://formsubmit.co/{CONTACT_EMAIL}"
          data-formsubmit="1" aria-label="Custom design request form">
     <div class="cf-head">Tell us about your idea</div>
-    <p class="cf-sub">A free inquiry, not an order &mdash; send the details and we&rsquo;ll reply
+    <p class="cf-sub">A free inquiry, not an order  -  send the details and we&rsquo;ll reply
     with a proof and a price.</p>
     <input type="hidden" name="_subject" value="New Custom Design Request from your website">
     <input type="hidden" name="_template" value="table">
@@ -2512,7 +2541,7 @@ def custom_design():
     <label>Anything else?<textarea name="details" rows="2"
      placeholder="Sizes, quantity, or the story behind the design (optional)"></textarea></label>
     <button class="btn block lg" type="submit">Start Your Custom Design &rarr;</button>
-    <p class="formmsg" id="formmsg" aria-live="polite">We'll reply by email, usually within 1&ndash;2 days.</p>
+    <p class="formmsg" id="formmsg" aria-live="polite">We'll reply by email, usually within 1-2 days.</p>
    </form>
   </div>
  </div>
@@ -2675,6 +2704,7 @@ def page_home():
     body = f"""<main id="main">
 {home_banner()}
 {shop_nav()}
+{holiday_band()}
 {shop_by_team()}
 {shop_the_locker(picks=locker)}
 {trending}
@@ -3258,7 +3288,7 @@ def page_collection(k):
     cres = creators_by_collection(k)
     if len(cres) == 1:
         cre = cres[0]
-        cre_link = (f'<p><b>New &mdash; {esc(cre["page_name"])}:</b> a creator-curated '
+        cre_link = (f'<p><b>New  -  {esc(cre["page_name"])}:</b> a creator-curated '
                     f'capsule from this collection, built with {esc(cre["display_name"])}, '
                     f'a {esc(cre["role"])}. '
                     f'<a class="link" href="/{cre["page_slug"]}/">Visit '
@@ -3270,7 +3300,7 @@ def page_collection(k):
         links = " ".join(f'<a class="link" href="/{cre["page_slug"]}/">Visit '
                          f'{esc(cre["display_name"])}\'s locker &rarr;</a>'
                          for cre in cres)
-        cre_link = (f'<p><b>New &mdash; creator capsules from this collection:</b> '
+        cre_link = (f'<p><b>New  -  creator capsules from this collection:</b> '
                     f'curated with {names} and {esc(cres[-1]["display_name"])}. '
                     f'{links}</p>')
     # Page order: compact hero -> this team's moving ticker -> the complete
@@ -3344,13 +3374,14 @@ def page_collection(k):
  <div class="grid" id="pg">{cards}</div>
  <p class="muted center" id="nores" style="display:none;padding:40px 0">No designs match that search.</p>
 </div></section>
+{holiday_band()}
 <section class="customband"><div class="wrap">
  <div class="customband-in">
   <div>
    <span class="eyebrow"><span class="dot"></span> Custom football designs</span>
    <h2>Your Team. Your Colors. Your Phrase.</h2>
    <p>Have a {esc(c['short'])} idea you don&rsquo;t see above? Tell us the team, the colors,
-   the phrase and the story &mdash; we turn it into an original one-off graphic.
+   the phrase and the story  -  we turn it into an original one-off graphic.
    <strong>You dream it. We design it.</strong></p>
   </div>
   <div class="customband-act">
@@ -4655,24 +4686,24 @@ def page_product(it):
                    (f"campaign price on {it['partner']}" if not styles
                     else f"starting price &middot; set by style on {it['partner']}"))
     if fixed_campaign:
-        handoff_note = (f"Checkout happens on {it['partner']} &mdash; confirm your size there "
+        handoff_note = (f"Checkout happens on {it['partner']}  -  confirm your size there "
                         "before completing your purchase.")
         mid_note = f"Confirm your size on {it['partner']} before completing your purchase."
     elif it["garment"] == "Beanie":
-        handoff_note = (f"Checkout happens on {it['partner']} &mdash; confirm the available "
+        handoff_note = (f"Checkout happens on {it['partner']}  -  confirm the available "
                         "colour and finish there before completing your purchase.")
         mid_note = (f"Confirm the available colour and finish on {it['partner']} before "
                     "completing your purchase.")
     elif it["garment"] == "Mug":
-        handoff_note = (f"Checkout happens on {it['partner']} &mdash; confirm the available mug "
+        handoff_note = (f"Checkout happens on {it['partner']}  -  confirm the available mug "
                         "option there before completing your purchase.")
         mid_note = f"Confirm the available mug option on {it['partner']} before completing your purchase."
     elif it["garment"] == "Phone Case":
-        handoff_note = (f"Checkout happens on {it['partner']} &mdash; choose your device model "
+        handoff_note = (f"Checkout happens on {it['partner']}  -  choose your device model "
                         "there before completing your purchase.")
         mid_note = f"Choose your device model on {it['partner']} before completing your purchase."
     else:
-        handoff_note = (f"Checkout happens on {it['partner']} &mdash; pick your garment style, "
+        handoff_note = (f"Checkout happens on {it['partner']}  -  pick your garment style, "
                         "colour and size there.")
         mid_note = (f"Choose your garment style, colour and size on {it['partner']} before "
                     "completing your purchase.")
@@ -4771,7 +4802,7 @@ def page_product(it):
 </div></section>
 
 <section id="faq" style="border-top:1px solid var(--line)"><div class="wrap">
- <h2>{esc(it['name'])} &ndash; Frequently Asked Questions</h2>
+ <h2>{esc(it['name'])} - Frequently Asked Questions</h2>
  <div style="max-width:80ch">{faqhtml}</div>
 </div></section>
 
@@ -4793,7 +4824,7 @@ def page_product(it):
   <div>
    <span class="eyebrow"><span class="dot"></span> Custom football designs</span>
    <h2>Want It With Your Name On It?</h2>
-   <p>We also turn fan ideas into original one-off graphics &mdash; your team,
+   <p>We also turn fan ideas into original one-off graphics  -  your team,
    your colors, your phrase. <strong>You dream it. We design it.</strong></p>
   </div>
   <div class="customband-act">
@@ -4802,6 +4833,7 @@ def page_product(it):
  </div>
 </div></section>
 
+{trust()}
 <section id="related" style="border-top:1px solid var(--line)"><div class="wrap">
  <div class="sechead"><div><h2>More From {esc(c['short'])}</h2>
   <p>Same collection, same print partner, same hand-off to {it['partner']}.</p></div>
@@ -5062,8 +5094,8 @@ address.</li>
 <p>Links to our social profiles (X, Instagram, Facebook, Threads, Pinterest, YouTube and Google News)
 are plain outbound links: nothing is sent to those services until you click one and leave this site.</p>
 <h2>Cookies</h2>
-<p>Cookies this site sets itself: <code>gl_analytics</code> records your allow/decline choice for 180
-days; <code>_ga</code> and <code>_ga_*</code> are set by Google Analytics <em>only if you allowed it</em>.{pin_cookie}
+<p>Cookies this site sets itself: <code>gl-analytics</code> records your allow/decline choice for 180
+days; the Google Analytics cookies are set by Google <em>only if you allowed it</em>.{pin_cookie}
 Two browser-only stores never leave your device: a localStorage list of designs you favourite, and a
 sessionStorage flag so the custom-design prompt shows once per session. {pin_adv} Any further cookies
 set after you click through belong to the checkout platform.</p>
@@ -5078,7 +5110,7 @@ deleted. We answer every message.</p>""", "0.3")
 <p>We are a small team and we answer every email.</p>
 <div class="panel"><h2>Email us directly</h2>
 <p><a href="mailto:{CONTACT_EMAIL}" style="color:var(--accent)">{CONTACT_EMAIL}</a> &middot;
-we reply within 1&ndash;2 days. Include your order number if your question is about a delivery.</p></div>
+we reply within 1-2 days. Include your order number if your question is about a delivery.</p></div>
 <div class="panel"><h2>Contact form</h2><p>Use the <a class="custom-link" data-placement="contact_page" href="/#custom-design" style="color:var(--accent)">custom design form on the home page</a> - every message lands straight with us.</p>
 <p class="muted">Include your order number if your question is about a delivery.</p></div>
 <h2>What to contact us about</h2>
@@ -5215,17 +5247,17 @@ def page_week1_graphics():
             f'background:var(--ca-tint);color:var(--ca-ink);'
             f'border-radius:999px;padding:6px 13px;font-size:.74rem;font-weight:700;'
             f'letter-spacing:.05em">{esc(s["slogan"])}</span>' for s in slots)
-        notes = "".join(f'<li><strong>{esc(s["slogan"])}</strong> &mdash; {esc(s["note"])} '
+        notes = "".join(f'<li><strong>{esc(s["slogan"])}</strong>  -  {esc(s["note"])} '
                         f'<span class="muted" style="font-size:.8rem">'
                         f'({esc(s["garment"])})</span></li>' for s in slots)
         picks = week1_picks(k, 4)
         blocks += f"""<div class="panel reveal" style="margin-bottom:20px;{theme_vars(k)};
 border-top:3px solid var(--ca)">
- <h2 style="color:var(--ca-ink)">{esc(c['short'])} &middot; Week 1 &mdash; {esc(week1_game(se))}</h2>
+ <h2 style="color:var(--ca-ink)">{esc(c['short'])} &middot; Week 1  -  {esc(week1_game(se))}</h2>
  <p class="muted" style="margin:0 0 10px">Kickoff {kick.strftime('%A, %b')} {kick.day} &middot;
  {esc(WEEK1_LINES[k])}</p>
  <div class="chips" style="margin:0 0 12px">{chips}</div>
- <p>The Week 1 direction for {esc(c['short'])} is slogan-first &mdash; chant lettering, city and state
+ <p>The Week 1 direction for {esc(c['short'])} is slogan-first  -  chant lettering, city and state
  shapes, era marks. No faces, no surnames, no numbers: a slogan outlives a depth chart.</p>
  <ul style="margin:0 0 16px">{notes}</ul>
  <div class="grid">{''.join(card(i) for i in picks)}</div>
@@ -6101,7 +6133,7 @@ def page_custom_t_shirts():
          "order - one shirt is a normal order, and the same file can go on "
          "hoodies, sweatshirts, mugs or beanies later."),
         ("How long does a custom design take?",
-         "We usually reply by email within 1&ndash;2 days with the first proof. "
+         "We usually reply by email within 1-2 days with the first proof. "
          "After you approve it, printing is made to order and ships with "
          "tracking - allow production plus shipping time for delivery."),
         ("What should I put in my request?",
@@ -6432,7 +6464,7 @@ def page_guides():
                   '<h3><a href="/guides/2026-week-1-shirts/">2026 Week 1 Fan Shirts: '
                   'Kickoff Fits &amp; Slogan Tees</a></h3>'
                   '<p class="muted" style="margin:0">Every Week 1 kickoff date, the slogan direction '
-                  f'for each team and the graphics to order now &mdash; {esc(season_recap_short())}</p></div>')
+                  f'for each team and the graphics to order now  -  {esc(season_recap_short())}</p></div>')
     second_act_card = ('<div class="panel" style="margin-bottom:14px;border-top:3px solid var(--ink)">'
                        '<h3><a href="/guides/michigan-second-act-shirts/">'
                        'Michigan Second Act Shirts: The Slogan Explained</a></h3>'
@@ -6659,7 +6691,7 @@ def page_season():
  <p class="muted" style="max-width:72ch">Updated {DATA_DATE}. {esc(season_recap_long())}
  Here is what changed on each roster this
  year, and which designs fans are buying because of it.
- See the <a class="link" href="/fan-trend-index/">Fan Trend Index</a> for the 0–100 score behind
+ See the <a class="link" href="/fan-trend-index/">Fan Trend Index</a> for the 0-100 score behind
  every Trending tag.</p>
  {fti_block(None, 8, heading="Fan Trend Index · all four fanbases", level=2)}
  <div style="margin-top:26px">{blocks}</div>
@@ -6706,7 +6738,7 @@ def page_fti():
                 f'<a class="moment-shop" href="{esc(store_href(p))}">{esc(p["name"])} · ${p["price"]:.2f}</a>'
                 for p in picks)
         elif r.get("gap"):
-            shop = ('<span class="fti-gap">Trending — no design in the locker yet. '
+            shop = ('<span class="fti-gap">Trending, but no design in the locker yet. '
                     '<a href="/contact/">Request a custom</a></span>')
         else:
             shop = '<span class="muted">No matching design</span>'
@@ -6766,7 +6798,7 @@ def page_fti():
  <h1>Fan <span class="accentword">Trend Index</span></h1>
  <p class="muted" style="max-width:72ch">Who the football headlines are actually about.
  Every day we read the public headlines for Cleveland, Green Bay, Dallas and Michigan, count how
- often each tracked player or coach is named, and turn that count into a 0&ndash;100 score against
+ often each tracked player or coach is named, and turn that count into a 0-100 score against
  the hottest name in the window (peak this run: <strong>{peak} mentions</strong>). The same signal
  tags designs <strong>Trending</strong> - here it reads as a leaderboard, with the headlines
  (live player moments) attached.</p>
@@ -6885,7 +6917,7 @@ def page_drops():
 
     URLS.append((DOMAIN + path, "0.95", "daily"))
     write("drops/index.html",
-          head(f"Today's Trending Fan Drops — Live | {BRAND}", desc, path,
+          head(f"Today's Trending Fan Drops - Live | {BRAND}", desc, path,
                "/img/hero-home.jpg?v=5", schema,
                ["trending fan shirts", "live drops", "shedeur sanders shirt",
                 "browns roster shirt", "michigan miracle shirt", "packers trending",
@@ -7028,7 +7060,7 @@ def page_redirects():
 <main data-gl-redirect="{target}"><section><div class="wrap center" style="padding:70px 0">
 <h1>This design moved</h1>
 <p class="muted" style="max-width:60ch;margin:0 auto 22px">{body_who} no longer
-sold on its own page. Taking you to the {esc(COLLECTIONS[ckey]['name'])} &mdash; the current
+sold on its own page. Taking you to the {esc(COLLECTIONS[ckey]['name'])}  -  the current
 {esc(COLLECTIONS[ckey]['short'])} designs.</p>
 <div class="btnrow" style="justify-content:center">
 <a class="btn" href="{target}">Go to {esc(COLLECTIONS[ckey]['short'])} designs</a>
@@ -7771,17 +7803,17 @@ Sitemap: {DOMAIN}/sitemap-images.xml
 // ---------- analytics consent ----------
 // Google Analytics is opt-in. The tag itself is only injected by
 // window.glLoadAnalytics() (see head()), and only after this banner records a
-// choice in the gl_analytics cookie. /privacy/ states this in plain words.
+// choice in the gl-analytics cookie. /privacy/ states this in plain words.
 // The Pinterest Tag (when a Tag ID is configured) rides the SAME choice:
 // window.glLoadPinterest() exists only on builds that have one, and is only
 // ever called from here or from head() when the cookie already says 1.
 (function(){
   function choice(){
-    var m=document.cookie.match(/(?:^|; )gl_analytics=([01])(?:;|$)/);
+    var m=document.cookie.match(/(?:^|; )gl-analytics=([01])(?:;|$)/);
     return m?m[1]:null;
   }
   function set(v){
-    document.cookie='gl_analytics='+v+';path=/;max-age=15552000;SameSite=Lax';
+    document.cookie='gl-analytics='+v+';path=/;max-age=15552000;SameSite=Lax';
   }
   if(choice()!==null) return;
   var b=document.createElement('div');
@@ -9183,6 +9215,37 @@ def save_published_manifest():
     return len(slugs)
 
 
+def tidy_internal_pages():
+    """Internal dashboards (/ops/, /marketing/) obey the site style rule:
+    no em/en dashes and no underscores in VISIBLE text. Applied as a
+    text-node-only pass so hrefs, ids, class names and script blocks keep
+    their real identifiers (links and JS stay valid); raw data dumps show
+    humanised keys on the page while the files on disk keep their real
+    keys. Runs at publish time because the dashboards regenerate from live
+    data every build, including connector status strings and source names
+    that arrive with underscores and dashes."""
+    import glob as _glob
+    text_re = re.compile(r'>([^<>]+)<')
+    splitter = re.compile(r'(<script\b.*?</script>|<style\b.*?</style>)', re.S)
+
+    def _fix(m):
+        t = m.group(1).replace('\u2014', ' - ').replace('\u2013', '-')
+        t = t.replace('_', ' ')
+        t = re.sub(r'\s+-\s+', ' - ', t)
+        return f'>{t}<'
+
+    paths = _glob.glob(os.path.join(SITE, 'ops', '**', '*.html'), recursive=True)
+    paths += _glob.glob(os.path.join(SITE, 'marketing', '*.html'))
+    for path in paths:
+        with open(path, encoding='utf-8') as fh:
+            page_html = fh.read()
+        segs = splitter.split(page_html)
+        for i in range(0, len(segs), 2):
+            segs[i] = text_re.sub(_fix, segs[i])
+        with open(path, 'w', encoding='utf-8') as fh:
+            fh.write(''.join(segs))
+
+
 def main():
     page_home()
     page_collections_index()
@@ -9214,6 +9277,7 @@ def main():
     write(".nojekyll", "")
     sync_marketing()
     sync_ops()
+    tidy_internal_pages()
     n = relativise()
     print(f"homepage team order (priority teams first): {', '.join(HOMEPAGE_ORDER)}")
     print(f"relative-linked {n} pages for GitHub Pages / offline")

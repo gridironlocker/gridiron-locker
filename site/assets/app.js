@@ -2,17 +2,17 @@
 // ---------- analytics consent ----------
 // Google Analytics is opt-in. The tag itself is only injected by
 // window.glLoadAnalytics() (see head()), and only after this banner records a
-// choice in the gl_analytics cookie. /privacy/ states this in plain words.
+// choice in the gl-analytics cookie. /privacy/ states this in plain words.
 // The Pinterest Tag (when a Tag ID is configured) rides the SAME choice:
 // window.glLoadPinterest() exists only on builds that have one, and is only
 // ever called from here or from head() when the cookie already says 1.
 (function(){
   function choice(){
-    var m=document.cookie.match(/(?:^|; )gl_analytics=([01])(?:;|$)/);
+    var m=document.cookie.match(/(?:^|; )gl-analytics=([01])(?:;|$)/);
     return m?m[1]:null;
   }
   function set(v){
-    document.cookie='gl_analytics='+v+';path=/;max-age=15552000;SameSite=Lax';
+    document.cookie='gl-analytics='+v+';path=/;max-age=15552000;SameSite=Lax';
   }
   if(choice()!==null) return;
   var b=document.createElement('div');

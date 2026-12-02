@@ -301,7 +301,7 @@ def opportunity_score(factors: dict[str, int]) -> tuple[int, float]:
 def hook_for(item: dict[str, Any], motivation: str, emotion: str, trend: dict[str, Any]) -> str:
     name = str(item.get("name", "this design"))
     hooks = {
-        "identity": f"Some fans wear the team. Others wear the mentality — {name}.",
+        "identity": f"Some fans wear the team. Others wear the mentality - {name}.",
         "player_belief": f"The design for fans who still believe in the next chapter: {name}.",
         "emotion": f"Built for the feeling that makes game day matter: {name}.",
         "culture": f"The in-group reference your football people will recognize: {name}.",

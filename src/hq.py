@@ -139,7 +139,7 @@ def _evidence_grid(opp, payload):
         # as evidence and our own level as the verdict - that is the whole point
         # of the rewrite.
         names.append(
-            f'{esc(ent["name"].title())} — {ent["mentions"]} window mention(s), FTI {esc(ent["fti"])}'
+            f'{esc(ent["name"].title())} - {ent["mentions"]} window mention(s), FTI {esc(ent["fti"])}'
             f'{" · jersey " + esc(ent["jersey"]) if ent.get("jersey") else ""}'
             f'{" · no design yet" if ent.get("gap") else ""}'
         )
@@ -168,7 +168,7 @@ def _commercial_box(opp):
         alts = ('<div class="muted small" style="margin-top:6px">Also on the shelf: '
                 + "; ".join(esc(a["title"]) + (" (not sellable)" if not a.get("sellable") else "")
                             for a in com["alternates"]) + "</div>")
-    return f"""<div class="box"><h4>Commercial match — {esc(com.get("type", ""))}</h4>
+    return f"""<div class="box"><h4>Commercial match - {esc(com.get("type", ""))}</h4>
  <p style="margin:0"><span class="arrow">→</span> {link} {price} {sellable}</p>
  <div class="small muted" style="margin-top:4px">{esc(com.get("campaign", ""))} · matched because {esc(com.get("reason", ""))}</div>
  <div class="small" style="margin-top:6px"><b>Creative angle:</b> {esc(com.get("angle", ""))}</div>{alts}</div>"""
@@ -177,7 +177,7 @@ def _commercial_box(opp):
 def _action_box(opp):
     if not opp.get("actions"):
         return ('<div class="box"><h4>Recommended action</h4>'
-                '<p class="small muted">No posting plan yet — this is a watch item, '
+                '<p class="small muted">No posting plan yet - this is a watch item, '
                 'not a post. It becomes an action at OPPORTUNITY with a matched design.</p></div>')
     rows = "".join(
         f'<li><span class="arrow">→</span> <b>{esc(a["platform"])}:</b> {esc(a["play"])} '
@@ -198,10 +198,10 @@ def _sources_list(opp):
     for it in items[:5]:
         link = (f'<a href="{esc(it["url"])}" target="_blank" rel="noopener">{esc(it["text"])}</a>'
                 if it.get("url") else esc(it["text"]))
-        rows += (f'<li>{link} <span class="muted small">— {esc(it["source"])} · '
+        rows += (f'<li>{link} <span class="muted small"> -  {esc(it["source"])} · '
                  f'{tag.get(it.get("demand", ""), it.get("demand", ""))} · '
                  f'{esc(_age(it.get("age_min")))}</span></li>')
-    return f'<div class="box"><h4>Evidence — what was actually published</h4><ul>{rows}</ul></div>'
+    return f'<div class="box"><h4>Evidence - what was actually published</h4><ul>{rows}</ul></div>'
 
 
 def _opportunity_card(opp, payload):
@@ -237,7 +237,7 @@ def _opportunity_card(opp, payload):
 {_commercial_box(opp)}
 {_action_box(opp)}
 {_sources_list(opp)}
-<div class="muted small" style="margin-top:8px">Status {esc(opp['status_emoji'])} {esc(opp['status'])} — {esc(opp['status_why'])}</div>
+<div class="muted small" style="margin-top:8px">Status {esc(opp['status_emoji'])} {esc(opp['status'])} - {esc(opp['status_why'])}</div>
 </div>"""
 
 
@@ -245,7 +245,7 @@ def _filtered_section(payload):
     rows = ""
     for opp in payload["filtered"]:
         e = opp["evidence"]
-        rows += (f'<li><b>{esc(opp["team_label"])}</b> — {esc(opp["title"])} '
+        rows += (f'<li><b>{esc(opp["team_label"])}</b> - {esc(opp["title"])} '
                  f'<span class="muted small">({e["items"]} reaction item(s), {e["sources"]} outlet(s), '
                  f'confidence {opp["confidence"]}%, {esc(opp["commercial"]["type"])} match)</span></li>')
     ladder = "".join(
@@ -255,15 +255,15 @@ def _filtered_section(payload):
         for step in payload["ladder"]
     )
     if not rows:
-        rows = '<li class="muted">Nothing was filtered this run — every tracked topic cleared SIGNAL.</li>'
+        rows = '<li class="muted">Nothing was filtered this run - every tracked topic cleared SIGNAL.</li>'
     counts = payload["counts"]
     tally = " · ".join(f"{lvl} {counts.get(lvl, 0)}" for lvl in
                        ("ACTION", "OPPORTUNITY", "TREND", "SIGNAL", "HEADLINE"))
     return f"""<section>
- <h2>🚫 Filtered as HEADLINE — {len(payload['filtered'])} topic(s)</h2>
+ <h2>🚫 Filtered as HEADLINE - {len(payload['filtered'])} topic(s)</h2>
  <p class="muted small">A published story is not a trend. These topics had coverage but not a
  reaction: too few items, one outlet, or nothing but TV listings. They are listed so you can see
- what was dropped and why — they never become a card, and they never earn an article.</p>
+ what was dropped and why - they never become a card, and they never earn an article.</p>
  <div class="card"><ul>{rows}</ul>
  <div class="muted small" style="margin-top:8px">This run: {esc(tally)}</div>
  <h3>The ladder</h3><div class="ladder">{ladder}</div></div>
@@ -273,9 +273,9 @@ def _filtered_section(payload):
 def _articles_section(articles):
     if not articles:
         return """<section>
- <h2>📝 Article Ideas — Medium / Quora / Reddit</h2>
+ <h2>📝 Article Ideas - Medium / Quora / Reddit</h2>
  <div class="card"><p class="muted">No article ideas. Articles are only drafted for OPPORTUNITY
- and above — confidence ≥ 60 with a design that matches. Nothing today cleared that bar, and a
+ and above - confidence ≥ 60 with a design that matches. Nothing today cleared that bar, and a
  headline does not earn a 900-word post.</p></div>
 </section>"""
     cards = ""
@@ -291,9 +291,9 @@ def _articles_section(articles):
           <div class="small"><b>Image idea:</b> {esc(art['image_idea'])}</div>
         </div>"""
     return f"""<section>
- <h2>📝 Article Ideas — Medium / Quora / Reddit</h2>
+ <h2>📝 Article Ideas - Medium / Quora / Reddit</h2>
  <p class="muted small">Only for OPPORTUNITY and above: a trend, a matched design and commercial
- intent. You write it in your voice and post it yourself — nothing auto-publishes.</p>
+ intent. You write it in your voice and post it yourself - nothing auto-publishes.</p>
  <div class="grid">{cards}</div>
 </section>"""
 
@@ -302,7 +302,7 @@ def _board_section(payload):
     board = payload.get("board")
     if not board:
         return """<div class="card"><p class="muted">No opportunity cleared SIGNAL this run.
- Nothing to post — that is the correct answer when the evidence is not there.</p></div>"""
+ Nothing to post - that is the correct answer when the evidence is not there.</p></div>"""
     return f"""<div class="board">
  <h2>🎯 Best thing Gridiron Locker should do right now</h2>
  <p class="answer">{esc(board['answer'])}</p>
@@ -342,7 +342,7 @@ def render(d):
                  "evidence.</p></div>")
 
     connector_rows = "".join(
-        f'<li><b>{esc(name)}</b> — {esc(meta.get("status"))}'
+        f'<li><b>{esc(name)}</b> - {esc(meta.get("status"))}'
         + (f' <span class="muted small">{esc(meta.get("reason"))}</span>' if meta.get("reason") else "")
         + f' <span class="muted small">({meta.get("items", 0)} items)</span></li>'
         for name, meta in (d.get("connectors") or {}).items()
@@ -367,17 +367,17 @@ def render(d):
  <h1>You post, <span style="color:var(--green)">I hunt</span></h1>
  <p class="lead">I hunt fan demand, not headlines. Every card below has evidence, a matched
  design, a platform plan and a confidence score. A single published story is a HEADLINE and is
- filtered off this board — only SIGNAL and above is shown, and only OPPORTUNITY and above earns
+ filtered off this board - only SIGNAL and above is shown, and only OPPORTUNITY and above earns
  an article idea.</p>
  {_board_section(d)}
  {_team_strip(d)}
 </section>
 
 <section>
- <h2>🔥 Opportunities — ranked by confidence</h2>
+ <h2>🔥 Opportunities - ranked by confidence</h2>
  <p class="muted small">Ranked by level, then confidence, then how fresh and shippable they are.
  Evidence is real: outlet names, timestamps and velocity measured on the items below. Fan-post
- counts are zero while X and Reddit are disconnected — see the connector list at the bottom.</p>
+ counts are zero while X and Reddit are disconnected - see the connector list at the bottom.</p>
  {cards}
 </section>
 
@@ -391,12 +391,12 @@ def render(d):
   <p><b>Start at the top.</b> The green card answers "what do we do right now". Post that, on that
   platform, at that time. The rest of the list is the queue behind it.</p>
   <p><b>Read the evidence before you post.</b> Fan discussion, phrase velocity, outlets, sentiment,
-  game state and confidence are all measured from the files named at the bottom — nothing here is
+  game state and confidence are all measured from the files named at the bottom - nothing here is
   guessed. If the fan-discussion row says zero, the level was earned on journalism, not fans, and
   the confidence is capped for exactly that reason.</p>
   <p><b>Commercial match first, caption second.</b> The box names the design that answers the
   demand and the creative angle for it. "Sellable" means it is in the live catalogue with a real
-  buy link; "crawl artefact" means the campaign may be gone — check before you post it.</p>
+  buy link; "crawl artefact" means the campaign may be gone - check before you post it.</p>
   <p><b>Articles only for OPPORTUNITY+.</b> Medium / Quora / Reddit drafts appear only when there
   is a trend, a matched design and commercial intent. Write them in your voice, post them
   yourself.</p>

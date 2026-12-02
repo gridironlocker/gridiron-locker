@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Live Engine — replaces the repetitive platform_package with vault-driven unique copy.
+Live Engine - replaces the repetitive platform_package with vault-driven unique copy.
 
 Reads:
 - data/products.json, facts.json, order.json, trends.json, people.json
@@ -11,7 +11,7 @@ Writes:
 - marketing/live_drops.json (public benefit page data)
 - marketing/pinterest_feed.csv (Pinterest bulk upload ready)
 
-This is the "real work that makes benefit" — unique, trend-catching, reliable.
+This is the "real work that makes benefit" - unique, trend-catching, reliable.
 """
 from __future__ import annotations
 import json, sys, datetime as dt
@@ -66,7 +66,7 @@ def build_designs_unique(products, facts, order, trends, people):
             continue
         if slug not in products or slug not in facts:
             # Campaign no longer live at the supplier (or no facts entry):
-            # de facto retired — skip instead of crashing the daily build.
+            # de facto retired - skip instead of crashing the daily build.
             skipped_ended.append(slug)
             continue
         product = products[slug]
@@ -153,7 +153,7 @@ def build_designs_unique(products, facts, order, trends, people):
     return designs
 
 def build_live_drops(designs, trends, delisted_slugs=None):
-    """Top trending products with live headlines — for public /drops/ page"""
+    """Top trending products with live headlines - for public /drops/ page"""
     if delisted_slugs is None:
         delisted_slugs = set()
     active_designs = [d for d in designs if d["slug"] not in delisted_slugs]
@@ -187,7 +187,7 @@ def build_live_drops(designs, trends, delisted_slugs=None):
     }
 
 def build_pinterest_feed(designs):
-    """CSV ready for Pinterest bulk upload — unique titles/descriptions"""
+    """CSV ready for Pinterest bulk upload - unique titles/descriptions"""
     rows = []
     for d in designs[:60]:  # top 60 for Pinterest
         title = d["platforms"]["pinterest"]["caption"][:100]  # Pinterest title limit 100
