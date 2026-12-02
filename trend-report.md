@@ -1,6 +1,6 @@
 # Hunt Report - 2026-12-02
 
-Generated: 2026-12-02 22:43 UTC by src/hunter_intelligence.py
+Generated: 2026-12-02 22:45 UTC by src/hunter_intelligence.py
 
 Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 1 · ACTION 2 · HEADLINE 6
 
@@ -34,7 +34,7 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Action: Pinterest - keyword pin of the matched design (+2 h)
   - Michigan football recruiting: TE Christian Hanshaw signs with Wolverines - Yahoo Sports - google_news (1 h ago) https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzNqU2pTQzZsWG5YQzdvSDdfNnNLQUJ1YUxhRTd2TkRMbnotMm5PMlVfVXF3azg0RzRvQU8zeklEMDhaa2VhYW82a1lKbVVURExERXJWUmFpRXJyaHRGWk9uSVFxN2xoVF9KeURBNHJjTmhGdVplT2FXRmVPSl9NelBpdnlYTER1amVsbkFfUmUzMmlNdkdsdVdBWGxhZDNWN0NOTU9YdmNJR0U?oc=5
   - Michigan football recruiting: Kamden Lopati signs with Wolverines - Miami Herald - google_news (2 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idzhIX0dncFVhME1ZVnJMTG1WbXRqcVplNHg2T1pGTmJPOVBJZDVyY0FKZUk1ZnQwR2plb1E0eE55T3JjMnpvbW5DLWhfWHMtY1dFQWUyWk9XcUlrbm8tejdDbFBJZGs?oc=5
-  - Michigan football recruiting: WR Quentin Burrell signs with Wolverines - Centre Daily Times - google_news (3 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwR05IandMVkRCczdsRnIwMm1HYjY5QXRfWEJ3RHQtaXZHYWM5dGNjVGFzejU4aFQxbll4N0NFZjhJSWNQSHIzLWp2MGd1X0wzNkFRWkdjYVVZWFZ3UkRhaVBpMmRnbEk?oc=5
+  - Michigan football recruiting: WR Quentin Burrell signs with Wolverines - Centre Daily Times - google_news (4 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwR05IandMVkRCczdsRnIwMm1HYjY5QXRfWEJ3RHQtaXZHYWM5dGNjVGFzejU4aFQxbll4N0NFZjhJSWNQSHIzLWp2MGd1X0wzNkFRWkdjYVVZWFZ3UkRhaVBpMmRnbEk?oc=5
   - Princeton 4-star Monsanna Torbert signs with Michigan Wolverines - Cincinnati Enquirer - google_news (5 h ago) https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajhFaW1KWDdlN19QQnRyM0pMLU5CY1VQUDdlVl9lNUJPNnNqdHdkdnFrWjBGX1dFc19EcDVlMEF6Z1hSTkFocWZMa1ZZZUNaMmR5R1VXc21zNTg0VzF0MUxUMTZqNFUtc0V4eEEzN2tBOTczeWFIUkVkcGtHclJzbkZNQ2xNeTVJUHdrUmhvM3NGMFBTeTFRb0xrRnZocEsxWWNkMHpXZGhHSk55b1JEenY5bEdCaUdJdU5CbGhxTGl3c244T1lhbEQwUWdIQTRNWFltN0NEalhHTnRtQ3RF?oc=5
 
 ### 2. Recruiting: the class built around QB19 - Michigan Wolverines
@@ -53,7 +53,7 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
   - Michigan football recruiting: TE Christian Hanshaw signs with Wolverines - Yahoo Sports - google_news (1 h ago) https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzNqU2pTQzZsWG5YQzdvSDdfNnNLQUJ1YUxhRTd2TkRMbnotMm5PMlVfVXF3azg0RzRvQU8zeklEMDhaa2VhYW82a1lKbVVURExERXJWUmFpRXJyaHRGWk9uSVFxN2xoVF9KeURBNHJjTmhGdVplT2FXRmVPSl9NelBpdnlYTER1amVsbkFfUmUzMmlNdkdsdVdBWGxhZDNWN0NOTU9YdmNJR0U?oc=5
   - Michigan football recruiting: Kamden Lopati signs with Wolverines - Miami Herald - google_news (2 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idzhIX0dncFVhME1ZVnJMTG1WbXRqcVplNHg2T1pGTmJPOVBJZDVyY0FKZUk1ZnQwR2plb1E0eE55T3JjMnpvbW5DLWhfWHMtY1dFQWUyWk9XcUlrbm8tejdDbFBJZGs?oc=5
   - Michigan football has made its first off-the-board addition in the opening hours of early national signing day Wednesday, Dec. 2. See link below ⬇️ 📸 Photo: Isaiah Hole - Facebook - google_news (3 h ago) https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUXRXc2tjcVgxelFNdkxDeWk0amd5WmR0aHFkRXlLZ1p4WmpsS2tadW5vRWZOSnRqc1kwMlVIVGJ1UEFieFpvMXFneWQxSEhocWtVNnVCQ3lNTEZ3TjYxeXJoT3d5bEEzM1ByWWtSbndMdk1iYW02SkNpazl3bFFja2pIUW5oMTJGR2EzbkhxdkNrcTVORXowY0E3cUxsbXVpdjlCNnV3UjZrY1c4VEs3cEktUVRuVXJ6N3JHcUdrTS11Mkk1d003eHlaamNDVmszdVU5Rjc4ODlIQmpTdi1j?oc=5
-  - Michigan football recruiting: WR Quentin Burrell signs with Wolverines - Centre Daily Times - google_news (3 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwR05IandMVkRCczdsRnIwMm1HYjY5QXRfWEJ3RHQtaXZHYWM5dGNjVGFzejU4aFQxbll4N0NFZjhJSWNQSHIzLWp2MGd1X0wzNkFRWkdjYVVZWFZ3UkRhaVBpMmRnbEk?oc=5
+  - Michigan football recruiting: WR Quentin Burrell signs with Wolverines - Centre Daily Times - google_news (4 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwR05IandMVkRCczdsRnIwMm1HYjY5QXRfWEJ3RHQtaXZHYWM5dGNjVGFzejU4aFQxbll4N0NFZjhJSWNQSHIzLWp2MGd1X0wzNkFRWkdjYVVZWFZ3UkRhaVBpMmRnbEk?oc=5
 
 ### 3. QB room: who is QB1 in Cleveland - Cleveland Browns
 - Level: OPPORTUNITY · Confidence: 68% · 🟢 READY (matched design, posting window open, evidence under 12 h)

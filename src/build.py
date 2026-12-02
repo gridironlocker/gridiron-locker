@@ -1986,26 +1986,6 @@ def trust(heading=False):
 <p class="trust-more muted small">New here? <a href="/how-ordering-works/">How ordering works</a> - who prints your order, who charges you, how returns work.</p>"""
 
 
-def holiday_band():
-    """Seasonal gift nudge. True statements only: every design really is
-    printed after the order is placed, so "shop early" is honest advice, not
-    invented scarcity. No countdowns, no cut-off dates we cannot verify
-    (NoCountdownAnywhere tests forbid them anyway)."""
-    return f"""<section class="customband"><div class="wrap">
- <div class="customband-in">
-  <span class="eyebrow"><span class="dot"></span> Holiday gift shopping</span>
-  <h2>Gifts For The Football Fan On Your List</h2>
-  <p>Every design here is printed after you order, so the earlier you shop,
-  the smoother the surprise. Not sure where to start? The gift guide sorts
-  ideas by team, budget and fan type.</p>
- </div>
- <div class="customband-act">
-  <a class="btn" href="/football-gifts/" data-placement="holiday_band">Open The Gift Guide &rarr;</a>
-  <a class="link custom-link" data-placement="holiday_band" href="/custom-t-shirts/">Or design something personal &rarr;</a>
- </div>
-</div></section>"""
-
-
 #: The sitewide behaviour script (search, filters, favourite toasts, consent
 #: banner, analytics, Bella's apparel-style buttons) plus the document close.
 #: It normally rides at the end of the footer - but a girly creator page drops
@@ -2704,7 +2684,6 @@ def page_home():
     body = f"""<main id="main">
 {home_banner()}
 {shop_nav()}
-{holiday_band()}
 {shop_by_team()}
 {shop_the_locker(picks=locker)}
 {trending}
@@ -3374,7 +3353,6 @@ def page_collection(k):
  <div class="grid" id="pg">{cards}</div>
  <p class="muted center" id="nores" style="display:none;padding:40px 0">No designs match that search.</p>
 </div></section>
-{holiday_band()}
 <section class="customband"><div class="wrap">
  <div class="customband-in">
   <div>
