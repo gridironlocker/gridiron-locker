@@ -342,6 +342,30 @@
       "id": "seo-dalhub-20261202",
       "path": "/dallas-cowboys-shirts/",
       "type": "hub_query_alignment"
+    },
+    {
+      "after": {
+        "title": "Cleveland Browns Shirts & Apparel | Gridiron Locker"
+      },
+      "at": "2026-12-02T20:45:00Z",
+      "before": {
+        "title": "Cleveland Browns Fan Shirts | Gridiron Locker"
+      },
+      "id": "seo-gsc28d-20261202",
+      "path": "/cleveland-browns-shirts/",
+      "type": "weak_ctr_title_test"
+    },
+    {
+      "after": {
+        "meta_description": "Doomsday Defense Dallas Cowboys Shirt - bold fan-made letters, printed on demand at $21.99. Unofficial Cowboys fan design, sizes S-5XL, ships worldwide."
+      },
+      "at": "2026-12-02T20:45:00Z",
+      "before": {
+        "meta_description": "Doomsday Defense Dallas Cowboys Shirt - the defense-section slogan tee, fan-made and made to order at $21.99 on Viralstyle, sizes S-5XL. Ships worldwide."
+      },
+      "id": "seo-gsc28d-20261202",
+      "path": "/shop/doomsday-defense-tee/",
+      "type": "weak_ctr_description"
     }
   ],
   "pages": {
@@ -367,11 +391,13 @@
       "updated_at": "2026-10-26T20:17:46Z"
     },
     "/cleveland-browns-shirts/": {
-      "change_id": "seo-hubquery-20261108",
+      "change_id": "seo-gsc28d-20261202",
       "meta_description": "Cleveland football shirts for Browns fans: 33 fan-made designs from $23.00 - Dawg Pound tees in sizes S-5XL, printed on demand, ships worldwide.",
-      "reason": "3-month GSC: query \"cleveland football shirts\" 9 impr at pos 44.6 - exact phrase front-loaded in meta only; title untouched because the hub already earns clicks at pos 8.2.",
-      "type": "weak_query_ctr_meta",
-      "updated_at": "2026-11-09T00:45:00Z"
+      "og_title": "Cleveland Browns Shirts & Apparel | Gridiron Locker",
+      "reason": "28-day GSC (Nov 03-30): hub 479 impr at pos 29.5 with 0 clicks - biggest demand pool on the site, page-3 on every head term (\"cleveland browns shirts\" 50 impr @32.4, \"cleveland browns t-shirts\" 39 @31.1, \"browns shirts\" 31 @19.9). Title \"Cleveland Browns Fan Shirts\" breaks the exact head phrase; aligning to the tested GB pattern and the new Dallas hub title. Nov-8 meta weave stays in place (its query \"cleveland football shirts\" moved 44.6 -> 33.2). Title test - measure 2-3 weeks.",
+      "title": "Cleveland Browns Shirts & Apparel | Gridiron Locker",
+      "type": "weak_ctr_title_test",
+      "updated_at": "2026-12-02T20:45:00Z"
     },
     "/contact/": {
       "change_id": "seo-weakctr-20261108",
@@ -444,8 +470,11 @@
       "meta_description": "Star Lightning Vintage Dallas Cowboys Shirt - retro fan-made tee, printed on demand. $21.99 on Viralstyle, sizes S-5XL. Style and color picked at checkout."
     },
     "/shop/doomsday-defense-tee/": {
-      "change_id": "seo-weakctr-20261108",
-      "meta_description": "Doomsday Defense Dallas Cowboys Shirt - the defense-section slogan tee, fan-made and made to order at $21.99 on Viralstyle, sizes S-5XL. Ships worldwide."
+      "change_id": "seo-gsc28d-20261202",
+      "meta_description": "Doomsday Defense Dallas Cowboys Shirt - bold fan-made letters, printed on demand at $21.99. Unofficial Cowboys fan design, sizes S-5XL, ships worldwide.",
+      "reason": "28-day GSC: 42 impressions at pos 5.6 with 0 clicks on a generated meta that under-sells the design phrase. Merchandising rewrite on the research contract; price and sizes from the live listing.",
+      "type": "weak_ctr_description",
+      "updated_at": "2026-12-02T20:45:00Z"
     },
     "/shop/limited-edition-cleveland-football-beware-of-the-dawgs/": {
       "change_id": "seo-weakctr-20261108",
@@ -480,5 +509,5 @@
     }
   },
   "schema_version": 1,
-  "updated": "2026-12-02T20:25:00Z"
+  "updated": "2026-12-02T20:45:00Z"
 }

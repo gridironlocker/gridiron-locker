@@ -1,8 +1,8 @@
 # Hunt Report - 2026-12-02
 
-Generated: 2026-12-02 20:19 UTC by src/hunter_intelligence.py
+Generated: 2026-12-02 20:31 UTC by src/hunter_intelligence.py
 
-Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 2 · ACTION 2 · HEADLINE 3
+Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 3 · ACTION 1 · HEADLINE 3
 
 Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); x not_configured (Set X_BEARER_TOKEN to use the official X recent-search API.); facebook not_configured (Set META_PAGE_ID and META_PAGE_ACCESS_TOKEN for the official Meta Page feed API.)
 
@@ -39,10 +39,10 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
   - How Deshaun Watson’s contract dictated the Browns’ exit plan even before the injury - The New York Times - google_news (10 h ago) https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVU4VjQzOUpoWEJhUWd1MkM4U2JWbTI3VkxGZFBuS2xGUno1eUFoRkM3ejVWR21fT1k4OEJIWUFZaDJraEJqNnBtM1RXaVowa1JEai11a2hyeEgtQ1JHNWVtejdxQ2FSV2Jfc3VnUmQxVVItQlNpUzNDbVM2bmZvM2htUHU0NTAxQXJ1cm13UnpQWkg5WW1saXlzMWhuOTZCaFE?oc=5
 
 ### 2. Recruiting: the class built around QB19 - Michigan Wolverines
-- Level: ACTION · Confidence: 76% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Level: OPPORTUNITY · Confidence: 74% · 🟢 READY (matched design, posting window open, evidence under 12 h)
 - Fan signal: "Michigan State football transfer portal tracker: U-M game hero leaving" - Detroit Free Press (20 h ago)
 - Evidence: 8 reaction items (8.0 weighted) · 5 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: ↑ 200% / 240 min (3 vs 1)
+- Phrase velocity: new - 3 items in last 240 min, none in the window before
 - Sentiment: pride - 'pride' on 1/2 lexicon hits across 8 item(s)
 - Game state: result coverage in the last 30 h (2 item(s))
 - Commercial: campaign - Second Act QB19 Vintage Michigan Wolverines Shirt $23.00 (sellable) - SECOND ACT — the class behind QB19
@@ -53,7 +53,7 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Action: Pinterest - keyword pin of the matched design (+2 h)
   - Michigan Football Loses 4-star OL Lincoln Mageo to Big Ten Foe on Signing Day - Sports Illustrated - google_news (2 h ago) https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbnRHVmRSWFZnOWpJT3dQTktXN3AyTkFWVEc3T1NyaTl3NUcyVG5zMk1Vems4cXNhbmJaNGlQR3pZeWJua29OdlEzc01HVkxYMVRNY3VWWFRLRmxRN0s0amEzM0gyRUNsMEgyU1JqMWhCQnd5RjdxQkN0d21kb1hFN1Rtbzc2cFE0M0JSUFdLVXVWVXJrY0pQNGFQdi05Q0dzQWVaN1JXVEtYeG9PWXNQcFZoQU5BUGlhMkdXV2N1aGRBdw?oc=5
   - Michigan football recruiting: IOL Lincoln Mageo flips to Washington - Yahoo Sports - google_news (2 h ago) https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT2lZdUpvV1AwSTBnM3NhTXlQZVlSZ211Qk9RSzZWRjhJN0U1bUVpTkdQRXBfTUl5a2EyaGlQT1RqQVQ3STBBRjllbjIzd0R6am1Ia2hTdV9NS2RyaG5Ba0RKWm5XQVp1Z0JQc0xHaTlSc0lROGRVbjlPSVBMMnltZ3UxZXhQLXMyaTJacUtHRkZOeklyUkx0dWh2WnFXMGd6MmN1blpsZWo4dw?oc=5
-  - Michigan football has 24 verbal commits in its class of 2027 which is rated No. 15 in the country per 247Sports composite rankings. See link below ⬇️ 📸 Photo: Isaiah Hole, WolverinesWire - Facebook - google_news (2 h ago) https://news.google.com/rss/articles/CBMi3wFBVV95cUxNODZNdkwzUFFPYXB5WnhVdUFfWkc3S1VvcVhjVkQ3eWF3cU9XcklEU1lBZVV6U3BkNnpXU3NCRnZYNjM1SkJHQVZLNnpiZTk1UjJ6YlljZHM1RnNCOGc5clFld1pEbjJ2bEh4eVR2MlpUX3k2Z2Q5TVh5OEpuVGF3WUhTdkdkVEtvZEpGZ1hBcGhRU2tZdV9jWDNnNjBaZDFQSUZKMVIzT3pvYWlFZGNURTNXRDE2NTBJT2ZNM0xWM0NVSEszaTlRS0FpRzh4NmFRTjFpdHNpejVQWUZ6ZU9F?oc=5
+  - Michigan football has 24 verbal commits in its class of 2027 which is rated No. 15 in the country per 247Sports composite rankings. See link below ⬇️ 📸 Photo: Isaiah Hole, WolverinesWire - Facebook - google_news (3 h ago) https://news.google.com/rss/articles/CBMi3wFBVV95cUxNODZNdkwzUFFPYXB5WnhVdUFfWkc3S1VvcVhjVkQ3eWF3cU9XcklEU1lBZVV6U3BkNnpXU3NCRnZYNjM1SkJHQVZLNnpiZTk1UjJ6YlljZHM1RnNCOGc5clFld1pEbjJ2bEh4eVR2MlpUX3k2Z2Q5TVh5OEpuVGF3WUhTdkdkVEtvZEpGZ1hBcGhRU2tZdV9jWDNnNjBaZDFQSUZKMVIzT3pvYWlFZGNURTNXRDE2NTBJT2ZNM0xWM0NVSEszaTlRS0FpRzh4NmFRTjFpdHNpejVQWUZ6ZU9F?oc=5
   - Michigan Football Holds Off LSU to Secure Five-Star Jakari Lipsey - Sports Illustrated - google_news (8 h ago) https://news.google.com/rss/articles/CBMisgFBVV95cUxOUUhkUGYwMkNtXzFKZzhqYndsZTRNUGEzYnAxN3l4dGJYZV9qUmU0dEV5Y0czZTFQSmhyaV9UZV91VEJCQWpIaWw4ZWtoWVNHRlpkMGpYekNCZE0yZEtUb1lsT1YxRXdDRm8xdHpfS09HQmIteUVBdjZEcFg3TlRkQTFyZzBSNmlacksxTEp6Z2dEVE8wVFNxSXlIdDJTZEJaNGh6alVWOEJ1NHFMOHB5Z1ZR?oc=5
 
 ### 3. Go Blue: The Big House identity - Michigan Wolverines
@@ -70,7 +70,7 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
 - Action: Pinterest - keyword pin of the matched design (+2 h)
   - Princeton 4-star Monsanna Torbert signs with Michigan Wolverines - Cincinnati Enquirer - google_news (3 h ago) https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajhFaW1KWDdlN19QQnRyM0pMLU5CY1VQUDdlVl9lNUJPNnNqdHdkdnFrWjBGX1dFc19EcDVlMEF6Z1hSTkFocWZMa1ZZZUNaMmR5R1VXc21zNTg0VzF0MUxUMTZqNFUtc0V4eEEzN2tBOTczeWFIUkVkcGtHclJzbkZNQ2xNeTVJUHdrUmhvM3NGMFBTeTFRb0xrRnZocEsxWWNkMHpXZGhHSk55b1JEenY5bEdCaUdJdU5CbGhxTGl3c244T1lhbEQwUWdIQTRNWFltN0NEalhHTnRtQ3RF?oc=5
-  - Michigan Early Signing Day Tracker: Every Player Coming to the Wolverines in 2027 - Sports Illustrated - google_news (9 h ago) https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXA4c3FzSjBFWUpBUUZGcmdNLXlqUE5hM1p2cElNVkRQOWxsMldScHhVTWRNNnFySmFndndNRlhXU0EtUFFzZ2g5QWU2U1ZQVWhBRm5Na3p6QnRMaDdxNW5fU3JKS1JrY05FV2I2U3RDdlJRLXA2QWJGMmdUamctZ2FYQTJlQ0JkVi1iSlprT1gwWEVLRTRJZmV1ZG90Z3ZpeG51R01fdHh6Y0RLU0Uyb3dJd0RVQ0hjMjdnbUlIN2c0b0lSVGc?oc=5
+  - Michigan Early Signing Day Tracker: Every Player Coming to the Wolverines in 2027 - Sports Illustrated - google_news (10 h ago) https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXA4c3FzSjBFWUpBUUZGcmdNLXlqUE5hM1p2cElNVkRQOWxsMldScHhVTWRNNnFySmFndndNRlhXU0EtUFFzZ2g5QWU2U1ZQVWhBRm5Na3p6QnRMaDdxNW5fU3JKS1JrY05FV2I2U3RDdlJRLXA2QWJGMmdUamctZ2FYQTJlQ0JkVi1iSlprT1gwWEVLRTRJZmV1ZG90Z3ZpeG51R01fdHh6Y0RLU0Uyb3dJd0RVQ0hjMjdnbUlIN2c0b0lSVGc?oc=5
   - Michigan football bowl projections: Where will the Wolverines play? - Yahoo Sports (2 d ago) https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjBpajJza1B6YzljNVRPV0NOMUhzRmctM3ZxX2VvbVhEb2ZMbUlyT0cxdmZERzU5dDQxNElfSE1qem45dzdXTXh4NmQ3dE1GbHg5T2pQNUU4OHJwekk1dnlZYzdvSzR6Tjl3Y3h3SVo1UHIyRlBvbF9DNDZJeGxsZFRNVU9fWTZzMGdra21MbEF3STJ6RHJ3SjBpT2txaVR4Rlp5MWE2bW9SUQ?oc=5
   - Michigan Wolverines vs No. 21 Ohio State Buckeyes Highlights | FOX College Football - FOX Sports (4 d ago) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GS3A5UWZ6UEpyVEM2eURmR0dSd0YxX01xZ21rZmdFenFDOUVneGFxd29XN0xFUE5XRF9RVDlUT0dfelZjbkp4YjNuOF9JeUMwZEp1eGs1anZXYVpoRFhBUmJR?oc=5
 
