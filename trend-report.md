@@ -1,6 +1,6 @@
 # Hunt Report - 2026-12-02
 
-Generated: 2026-12-02 20:06 UTC by src/hunter_intelligence.py
+Generated: 2026-12-02 20:10 UTC by src/hunter_intelligence.py
 
 Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 2 · ACTION 2 · HEADLINE 3
 
@@ -95,9 +95,9 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 
 ## Filtered as HEADLINE (3)
 
-- BROWNS - Coaching: Monken's first season: 2 reaction item(s), 2 outlet(s), confidence 48% - not a reaction
-- COWBOYS - Thirty years: the drought joke we own: 1 reaction item(s), 1 outlet(s), confidence 43% - not a reaction
+- BROWNS - Coaching: Monken's first season: 2 reaction item(s), 2 outlet(s), confidence 44% - not a reaction
 - COWBOYS - Texas pride: flag, star and Est. 1841: 2 reaction item(s), 2 outlet(s), confidence 40% - not a reaction
+- COWBOYS - Thirty years: the drought joke we own: 1 reaction item(s), 1 outlet(s), confidence 39% - not a reaction
 
 ## Article ideas (OPPORTUNITY+ only)
 
