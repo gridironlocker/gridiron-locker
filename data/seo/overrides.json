@@ -280,15 +280,63 @@
       "id": "seo-hubquery-20261108b",
       "path": "/cleveland-browns-shirts/",
       "type": "weak_query_ctr_meta"
+    },
+    {
+      "after": {
+        "meta_description": "Choosing Michigan shirts: 17 fan-made Go Blue designs compared - sizing, garment styles, gift picks, Dearborn favorites and honest prices from $23.00."
+      },
+      "at": "2026-12-02T20:05:00Z",
+      "before": {
+        "meta_description": "How to choose from 17 Michigan fan designs: sizing, garment styles, gift picks and price ranges from $23.00."
+      },
+      "id": "seo-dec2weakctr-20261202",
+      "path": "/guides/michigan-wolverines-shirts-buying-guide/",
+      "type": "weak_ctr_description"
+    },
+    {
+      "after": {
+        "meta_description": "Vs Everyone Green Bay Packers Shirt - war on the whole league in fan-made ink. Printed on demand from $24.99, sizes S-3XL, shipped worldwide with tracking."
+      },
+      "at": "2026-12-02T20:05:00Z",
+      "before": {
+        "meta_description": "The Vs Everyone Green Bay Packers Shirt: independent Packers fan apparel, Vs Everyone. Printed on demand, from $24.99, sizes S-3XL."
+      },
+      "id": "seo-dec2weakctr-20261202",
+      "path": "/shop/limited-edition-grb1-1/",
+      "type": "weak_ctr_description"
+    },
+    {
+      "after": {
+        "meta_description": "Cle Dawg Cleveland Browns Shirt: the Dawg Pound name in bold, fan-made letters. Printed on demand at $23.00, sizes S-5XL, shipped worldwide with tracking."
+      },
+      "at": "2026-12-02T20:05:00Z",
+      "before": {
+        "meta_description": "Cle Dawg Cleveland Browns Shirt from Gridiron Locker - unofficial, fan-made Browns football t-shirt with Cle Dawg. Priced at $23.00, sizes S-5XL."
+      },
+      "id": "seo-dec2weakctr-20261202",
+      "path": "/shop/cle-browns-dawg/",
+      "type": "weak_ctr_description"
+    },
+    {
+      "after": {
+        "meta_description": "Gridiron Locker fan gear: fan-made football tees, hoodies and more for Cleveland, Green Bay, Dallas and Michigan fans. 97 original designs, printed on demand."
+      },
+      "at": "2026-12-02T20:30:00Z",
+      "before": {
+        "meta_description": "Gridiron Locker fan gear: fan-made football tees, hoodies and more for Cleveland, Green Bay, Dallas and Michigan fans. 95 original designs, printed on demand."
+      },
+      "id": "seo-countfix-20261202",
+      "path": "/",
+      "type": "stale_fact_fix"
     }
   ],
   "pages": {
     "/": {
-      "change_id": "seo-gsc3m-20261108",
-      "meta_description": "Gridiron Locker fan gear: fan-made football tees, hoodies and more for Cleveland, Green Bay, Dallas and Michigan fans. 95 original designs, printed on demand.",
-      "reason": "3-month GSC export (Filters: Web, Last 3 months): query \"gridiron fan gear\" 32 impr at pos 11 - exact phrase front-loaded; facts kept (95 designs).",
-      "type": "description_too_long",
-      "updated_at": "2026-11-09T00:20:00Z"
+      "change_id": "seo-countfix-20261202",
+      "meta_description": "Gridiron Locker fan gear: fan-made football tees, hoodies and more for Cleveland, Green Bay, Dallas and Michigan fans. 97 original designs, printed on demand.",
+      "reason": "Two hold designs (limited-edition-grb25, limited-edition-grb3) re-listed on Mayzing 2026-12-02 - catalogue 95 -> 97. Same fix as seo-countfix-20261108.",
+      "type": "stale_fact_fix",
+      "updated_at": "2026-12-02T20:30:00Z"
     },
     "/2026-season/": {
       "change_id": "seo-80ad788982",
@@ -338,6 +386,13 @@
       "type": "weak_query_ctr_meta",
       "updated_at": "2026-11-09T00:20:00Z"
     },
+    "/guides/michigan-wolverines-shirts-buying-guide/": {
+      "change_id": "seo-dec2weakctr-20261202",
+      "meta_description": "Choosing Michigan shirts: 17 fan-made Go Blue designs compared - sizing, garment styles, gift picks, Dearborn favorites and honest prices from $23.00.",
+      "reason": "seo_engine audit 2026-12-02: page-1 impressions with 0 clicks and a short/duplicated meta. Copy rebuilt on the research contract; prices and sizes taken from the live listing.",
+      "type": "weak_ctr_description",
+      "updated_at": "2026-12-02T20:05:00Z"
+    },
     "/michigan-wolverines-shirts/": {
       "change_id": "seo-hubquery-20261108",
       "meta_description": "Michigan shirts for Go Blue fans: 17 fan-made Wolverine designs from $23.00 - tees in sizes S-5XL, printed on demand and shipped worldwide with tracking.",
@@ -350,6 +405,13 @@
     "/michigan/joe/": {
       "change_id": "seo-weakctr-20261108",
       "meta_description": "Joe's Michigan locker at Gridiron Locker - the designs he backs, his story and the picks fans order most. Creator-coded orders credit him. Shop the edit."
+    },
+    "/shop/cle-browns-dawg/": {
+      "change_id": "seo-dec2weakctr-20261202",
+      "meta_description": "Cle Dawg Cleveland Browns Shirt: the Dawg Pound name in bold, fan-made letters. Printed on demand at $23.00, sizes S-5XL, shipped worldwide with tracking.",
+      "reason": "seo_engine audit 2026-12-02: page-1 impressions with 0 clicks and a short/duplicated meta. Copy rebuilt on the research contract; prices and sizes taken from the live listing.",
+      "type": "weak_ctr_description",
+      "updated_at": "2026-12-02T20:05:00Z"
     },
     "/shop/dallas-football-vintage-athletic-style-f/": {
       "change_id": "seo-weakctr-20261108",
@@ -371,6 +433,13 @@
       "change_id": "seo-weakctr-20261108",
       "meta_description": "Cleveland Browns Shirt Design - a clean fan-made Browns tee, printed on demand. $23 on Mayzing, sizes S-5XL. Confirm your size on Mayzing before ordering."
     },
+    "/shop/limited-edition-grb1-1/": {
+      "change_id": "seo-dec2weakctr-20261202",
+      "meta_description": "Vs Everyone Green Bay Packers Shirt - war on the whole league in fan-made ink. Printed on demand from $24.99, sizes S-3XL, shipped worldwide with tracking.",
+      "reason": "seo_engine audit 2026-12-02: page-1 impressions with 0 clicks and a short/duplicated meta. Copy rebuilt on the research contract; prices and sizes taken from the live listing.",
+      "type": "weak_ctr_description",
+      "updated_at": "2026-12-02T20:05:00Z"
+    },
     "/shop/limited-edition-grb2/": {
       "change_id": "seo-weakctr-20261108",
       "meta_description": "Make Me Drink Green Bay Packers Shirt for Sunday tailgates - printed on demand. $24.99 on Viralstyle, sizes S-5XL. Style and color chosen at checkout."
@@ -389,5 +458,5 @@
     }
   },
   "schema_version": 1,
-  "updated": "2026-11-09T00:45:00Z"
+  "updated": "2026-12-02T20:30:00Z"
 }

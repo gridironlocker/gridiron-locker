@@ -152,7 +152,10 @@ class SitemapDates(unittest.TestCase):
         # report showed Googlebot burning budget on its parameter pages).
         # 2026-11-09b: 136 -> 137 - /custom-t-shirts/ (custom-design
         # service landing page, Merchant trends "custom t shirts" +2.4%).
-        self.assertEqual(len(self.rows), 137)
+        # 2026-12-02: 137 -> 139 - limited-edition-grb25 and
+        # limited-edition-grb3 re-listed on Mayzing (hold -> live via the
+        # sync workflow; their URLs return as live product pages).
+        self.assertEqual(len(self.rows), 139)
         self.assertEqual(len(self.rows), len(set(self.rows)))
         for url, lastmod in self.rows.items():
             self.assertTrue(url.startswith(build.DOMAIN + "/"), url)

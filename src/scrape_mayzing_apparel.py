@@ -306,6 +306,28 @@ def scrape(dry_run=False):
     if dry_run:
         return by_collection
 
+    # 2026-12-02: a partial crawl must never clobber a fuller capture. When
+    # the Michigan store returned zero rows while Cleveland filled normally
+    # (a storefront hiccup), the wholesale overwrite took this file from 120
+    # priced rows to 28 and broke the garment-swap price cards. Rows this
+    # run actually returned always win; previously captured rows for any
+    # design/category the run did not return are carried over - a slightly
+    # stale real price beats a deleted one. If a design truly leaves the
+    # store, retire it via data/delisted.json instead of relying on this
+    # file to forget it.
+    carried = 0
+    if existing:
+        for ckey, prev_prods in existing.items():
+            tgt = by_collection.setdefault(ckey, {})
+            for slug, groups in prev_prods.items():
+                tgrp = tgt.setdefault(slug, {})
+                for cat_key, rows in groups.items():
+                    if not tgrp.get(cat_key):
+                        tgrp[cat_key] = [dict(r, carried=True) for r in rows]
+                        carried += len(rows)
+    if carried:
+        print("  carried over %d rows the crawl did not return" % carried)
+
     payload = {
         "_doc": (
             "Mayzing storefront garment categories, captured from each store's "
