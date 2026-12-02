@@ -467,7 +467,7 @@ class GeneratedDashboard(unittest.TestCase):
         # plus the section chrome and the five-badge ladder - so the per-card
         # needles are only required when a card actually exists.
         quiet = "Nothing cleared SIGNAL" in self.html
-        needles = ("Opportunities — ranked by confidence", "Filtered as HEADLINE",
+        needles = ("Opportunities - ranked by confidence", "Filtered as HEADLINE",
                    "The ladder")
         if not quiet:
             needles += ('class="evi"', "Commercial match", "Recommended action",

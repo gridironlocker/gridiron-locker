@@ -111,7 +111,7 @@ HOT_MIN = 3          # >= this many mentions in the window = trending
 THROWBACK_MAX = 0    # <= this many mentions = throwback
 
 # Fan Trend Index: 0-100 scale of a tracked name vs the hottest name in the
-# same 10-day headline window. Transparent and evidence-based — not a ranking
+# same 10-day headline window. Transparent and evidence-based - not a ranking
 # we invent. FTI = round(100 * mentions / peak_mentions).
 FTI_FORMULA = "round(100 * entity_mentions / peak_mentions_in_window)"
 
@@ -158,7 +158,7 @@ def enrich(data):
     """Turn raw headlines + mention counts into a Fan Trend Index and player moments.
 
     Safe to call on an already-enriched snapshot (idempotent). Does not fetch
-    anything — it only reshapes the data the daily Google News crawl already
+    anything - it only reshapes the data the daily Google News crawl already
     produced, so the storefront can ship the feature even when feeds are stale.
     """
     if not isinstance(data, dict):
@@ -247,7 +247,7 @@ def write_report(data):
              "| Rank | Name | Collection | Mentions | FTI | Status | Shop |",
              "|---|---|---|---|---|---|---|"]
     for i, r in enumerate(rows, 1):
-        shop = "gap — no design" if r.get("gap") else ("in locker" if r.get("shoppable") else "—")
+        shop = "gap - no design" if r.get("gap") else ("in locker" if r.get("shoppable") else " - ")
         lines.append(
             f"| {i} | {r['name']} | {r.get('collection','')} | {r['mentions']} | "
             f"{r['index']} | {r['status']} | {shop} |")
@@ -260,8 +260,8 @@ def write_report(data):
     else:
         for m in moments[:24]:
             who = ", ".join(m.get("entities") or []) or "locker"
-            src = f" — {m['source']}" if m.get("source") else ""
-            lines.append(f"- **{who}** — [{m['title']}]({m.get('url','')}){src}")
+            src = f" - {m['source']}" if m.get("source") else ""
+            lines.append(f"- **{who}** - [{m['title']}]({m.get('url','')}){src}")
         lines.append("")
 
     for ckey in ORDER:
@@ -286,7 +286,7 @@ def write_report(data):
             lines.append("Live player moments:")
             for h in player_moments[:5]:
                 who = ", ".join(h.get("entities") or [])
-                lines.append(f"- **{who}** — [{h['title']}]({h['url']}) - {h.get('source','')}")
+                lines.append(f"- **{who}** - [{h['title']}]({h['url']}) - {h.get('source','')}")
             lines.append("")
         lines.append("Recent headlines:")
         for h in (c.get("headlines") or [])[:5]:

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#070e1a">
-<title>SEO Engine — Ops Dashboard | Gridiron Locker</title>
+<title>SEO Engine - Ops Dashboard | Gridiron Locker</title>
 <style>
 :root{color-scheme:dark;--ink:#eef5ff;--muted:#93a6c2;--mut2:#c0cfe4;--canvas:#070e1a;
 --canvas2:#0b1526;--panel:#0f1e36;--panel2:#142842;--line:rgba(178,203,238,.13);
@@ -77,15 +77,15 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
 <body>
 <div class="topbar"><div class="topbar-inner">
  <div class="brand"><span class="mark">SEO</span><span>SEO Engine <small>Gridiron Locker · ops / seo · noindex</small></span></div>
- <span class="pill"><span class="dot"></span>Audit 2026-12-02T20:40:48Z</span>
- <span class="pill">Decisions 2026-12-02T20:40:48Z</span>
+ <span class="pill"><span class="dot"></span>Audit 2026-12-02T21:09:37Z</span>
+ <span class="pill">Decisions 2026-12-02T21:09:37Z</span>
  <span class="pill">https://gridironlocker.store</span>
  <span class="pill"><a href="../index.html">← Ops index</a></span>
 </div></div>
 
 <main class="wrap" style="padding:28px 0 10px">
  <h1>SEO Engine <span style="color:var(--green)">Ops Dashboard</span></h1>
- <p class="lead">Controlled-autonomy loop — <span class="kbd">audit → decide → apply → verify → learn</span>. AUTO writes only <code>data/seo/overrides.json</code>; <code>src/build.py</code> materialises into <code>site/</code>. PR / HUMAN are proposal-only and never touch production without operator approval. No fabricated metrics.</p>
+ <p class="lead">Controlled-autonomy loop - <span class="kbd">audit → decide → apply → verify → learn</span>. AUTO writes only <code>data/seo/overrides.json</code>; <code>src/build.py</code> materialises into <code>site/</code>. PR / HUMAN are proposal-only and never touch production without operator approval. No fabricated metrics.</p>
 
  <div class="ops-nav">
   <a href="../scout/index.html">Scout</a>
@@ -113,24 +113,24 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <div class="grid2">
   <div class="card">
    <h2>Audit snapshot</h2>
-   <p class="muted small">From <code>data/seo/last_audit.json</code> @ <span class="mono">2026-12-02T20:40:48Z</span> · domain https://gridironlocker.store · engine seo_engine.audit</p>
+   <p class="muted small">From <code>data/seo/last_audit.json</code> @ <span class="mono">2026-12-02T21:09:37Z</span> · domain https://gridironlocker.store · engine seo_engine.audit</p>
    <p class="small muted">By type: <span class="kbd">weak_ctr_description</span> <span class="muted">2</span> &nbsp; <span class="kbd">weak_ctr_title</span> <span class="muted">1</span> &nbsp;</p>
    <p class="small muted">By severity: <span class="badge s-high">high 0</span> <span class="badge s-medium">medium 3</span> <span class="badge s-low">low 0</span> · GSC rows 57, pages 57 · Page count 629, indexable 139</p>
-   <p class="small">57 row(s) present — engine uses them for &lt;span class=kbd&gt;weak_ctr_title&lt;/span&gt; detection.</p>
+   <p class="small">57 row(s) present - engine uses them for &lt;span class=kbd&gt;weak_ctr_title&lt;/span&gt; detection.</p>
   </div>
   <div class="card">
    <h2>Contract</h2>
    <p class="small" style="margin-top:6px"><b>AUTO</b> writes <code>data/seo/overrides.json</code> fields: <code>title</code> · <code>meta_description</code> · <code>og_title</code> · <code>og_description</code>. Rebuild required before <code>verify</code> can pass. <b>PR</b> proposals land under <code>data/seo/proposals/</code> · <b>HUMAN</b> never auto-applies.</p>
-   <p class="small muted">Still forbidden: fabricated trust signals, thin fan-intent pages at scale, meta-keywords stuffing, player-likeness / team-logo suggestions. <code>site/</code> is never hand-edited — see AGENTS.md §3.3.</p>
+   <p class="small muted">Still forbidden: fabricated trust signals, thin fan-intent pages at scale, meta-keywords stuffing, player-likeness / team-logo suggestions. <code>site/</code> is never hand-edited - see AGENTS.md §3.3.</p>
    <p class="small">Runbook: <code class="kbd">python3 -m seo_engine run</code> (dry-run) · <code class="kbd">python3 -m seo_engine apply --commit</code> then <code class="kbd">python3 src/build.py</code> then <code class="kbd">python3 -m seo_engine verify --record</code></p>
-   <p class="small muted">Generated 2026-12-02T20:40:48Z · <span class="kbd">seo_engine/dashboard.py</span> → <span class="kbd">ops/seo/index.html</span> → <span class="kbd">site/ops/seo/</span></p>
+   <p class="small muted">Generated 2026-12-02T21:09:37Z · <span class="kbd">seo_engine/dashboard.py</span> → <span class="kbd">ops/seo/index.html</span> → <span class="kbd">site/ops/seo/</span></p>
   </div>
  </div>
 
  <section id="audit">
   <div class="card">
    <h2>Audit findings <span class="muted" style="font-weight:600">· 3 total</span></h2>
-   <p class="muted small">Crawl of <code>site/</code> (indexable pages only — redirect stubs & noindex pages excluded). Full list also in <code>data/seo/last_audit.json</code>.</p>
+   <p class="muted small">Crawl of <code>site/</code> (indexable pages only - redirect stubs & noindex pages excluded). Full list also in <code>data/seo/last_audit.json</code>.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Severity</th><th>Type</th><th>Detail</th></tr></thead>
@@ -201,7 +201,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
       &quot;type&quot;: &quot;weak_ctr_description&quot;
     }
   ],
-  &quot;generated_at&quot;: &quot;2026-12-02T20:40:48Z&quot;,
+  &quot;generated_at&quot;: &quot;2026-12-02T21:09:37Z&quot;,
   &quot;gsc_pages&quot;: 57,
   &quot;gsc_rows&quot;: 57,
   &quot;indexable_count&quot;: 139,
@@ -213,7 +213,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <section id="actions">
   <div class="card">
    <h2>AUTO / PR / HUMAN actions <span class="muted" style="font-weight:600">· 3 total</span></h2>
-   <p class="muted small">From <code>data/seo/last_decisions.json</code> @ <span class="mono">2026-12-02T20:40:48Z</span> · AUTO <span class="badge m-auto">2</span> · PR <span class="badge m-pr">0</span> · HUMAN <span class="badge m-human">0</span> · observe 1</p>
+   <p class="muted small">From <code>data/seo/last_decisions.json</code> @ <span class="mono">2026-12-02T21:09:37Z</span> · AUTO <span class="badge m-auto">2</span> · PR <span class="badge m-pr">0</span> · HUMAN <span class="badge m-human">0</span> · observe 1</p>
 
    <h3 style="color:var(--green)">AUTO · ready to apply</h3>
    <p class="small muted">Low-risk metadata/OG trims that <code>apply --commit</code> writes to <code>data/seo/overrides.json</code>. Rebuild to land in live HTML; <code>verify</code> confirms.</p>
@@ -221,14 +221,14 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
    <table>
     <thead><tr><th>Path</th><th>Type</th><th>Score</th><th>Changes</th><th>Detail · reason</th><th>Status</th></tr></thead>
     <tbody>
-     <tr><td><code class="small">/cleveland-browns-shirts/</code></td><td><span class="kbd">weak_ctr_title</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">55.79</td><td class="changes"><span class="muted">—</span></td><td class="small" style="max-width:30ch">GSC: 479 impressions, CTR 0.0%, pos 29.48. Top query: None.<br><span class="muted">No safe auto-fix payload; flagged for observation only.</span></td><td><span class="badge st-observe">observe</span></td></tr><tr><td><code class="small">/collections/</code></td><td><span class="kbd">weak_ctr_description</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">43.12</td><td class="changes"><b>meta_description</b>: All Football Fan Collections: football fan page. Printed after you order, shipped worldwide.</td><td class="small" style="max-width:30ch">GSC: 12 impressions at pos 5.5 with 0 clicks - the snippet is the lever. Top query: None.<br><span class="muted">Search Console shows page-1 impressions with zero clicks — the meta description is the safe lever.</span></td><td><span class="badge st-auto">AUTO · ready</span></td></tr><tr><td><code class="small">/shop/dwag/</code></td><td><span class="kbd">weak_ctr_description</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">43.05</td><td class="changes"><b>meta_description</b>: DAWG Cleveland Browns Shirt: fan-made football design. Printed after you order, shipped worldwide.</td><td class="small" style="max-width:30ch">GSC: 5 impressions at pos 4.6 with 0 clicks - the snippet is the lever. Top query: None.<br><span class="muted">Search Console shows page-1 impressions with zero clicks — the meta description is the safe lever.</span></td><td><span class="badge st-auto">AUTO · ready</span></td></tr>
+     <tr><td><code class="small">/cleveland-browns-shirts/</code></td><td><span class="kbd">weak_ctr_title</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">55.79</td><td class="changes"><span class="muted"> - </span></td><td class="small" style="max-width:30ch">GSC: 479 impressions, CTR 0.0%, pos 29.48. Top query: None.<br><span class="muted">No safe auto-fix payload; flagged for observation only.</span></td><td><span class="badge st-observe">observe</span></td></tr><tr><td><code class="small">/collections/</code></td><td><span class="kbd">weak_ctr_description</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">43.12</td><td class="changes"><b>meta_description</b>: All Football Fan Collections: football fan page. Printed after you order, shipped worldwide.</td><td class="small" style="max-width:30ch">GSC: 12 impressions at pos 5.5 with 0 clicks - the snippet is the lever. Top query: None.<br><span class="muted">Search Console shows page-1 impressions with zero clicks — the meta description is the safe lever.</span></td><td><span class="badge st-auto">AUTO · ready</span></td></tr><tr><td><code class="small">/shop/dwag/</code></td><td><span class="kbd">weak_ctr_description</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">43.05</td><td class="changes"><b>meta_description</b>: DAWG Cleveland Browns Shirt: fan-made football design. Printed after you order, shipped worldwide.</td><td class="small" style="max-width:30ch">GSC: 5 impressions at pos 4.6 with 0 clicks - the snippet is the lever. Top query: None.<br><span class="muted">Search Console shows page-1 impressions with zero clicks — the meta description is the safe lever.</span></td><td><span class="badge st-auto">AUTO · ready</span></td></tr>
     </tbody>
    </table>
    </div>
    
 
    <h3>PR · needs human review</h3>
-   <p class="small muted">Content rewrites, new guides, internal-link clusters, schema enrichment — proposal files under <code>data/seo/proposals/</code>; never auto-merged.</p>
+   <p class="small muted">Content rewrites, new guides, internal-link clusters, schema enrichment - proposal files under <code>data/seo/proposals/</code>; never auto-merged.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Type</th><th>Score</th><th>Changes</th><th>Detail</th><th>Status</th></tr></thead>
@@ -239,7 +239,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
    </div>
 
    <h3>HUMAN · flag only</h3>
-   <p class="small muted">URL changes, deletes, merges, redirect remaps — flagged, never auto-applied.</p>
+   <p class="small muted">URL changes, deletes, merges, redirect remaps - flagged, never auto-applied.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Type</th><th>Score</th><th>Changes</th><th>Detail</th><th>Status</th></tr></thead>
@@ -315,7 +315,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
     }
   ],
   &quot;engine&quot;: &quot;seo_engine.decide&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-02T20:40:48Z&quot;,
+  &quot;generated_at&quot;: &quot;2026-12-02T21:09:37Z&quot;,
   &quot;policy&quot;: {
     &quot;auto&quot;: [
       &quot;description_too_long&quot;,
@@ -349,7 +349,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
       &quot;schema_enrichment&quot;
     ]
   },
-  &quot;source_audit_at&quot;: &quot;2026-12-02T20:40:48Z&quot;,
+  &quot;source_audit_at&quot;: &quot;2026-12-02T21:09:37Z&quot;,
   &quot;summary&quot;: {
     &quot;AUTO&quot;: 2,
     &quot;HUMAN&quot;: 0,
@@ -602,7 +602,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <section id="gsc" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
   <div class="card" style="margin-top:0">
    <h2>GSC export</h2>
-   <p class="small">57 row(s) present — engine uses them for &lt;span class=kbd&gt;weak_ctr_title&lt;/span&gt; detection.</p>
+   <p class="small">57 row(s) present - engine uses them for &lt;span class=kbd&gt;weak_ctr_title&lt;/span&gt; detection.</p>
    <p class="muted small">File: <code>data/seo/gsc_export.json</code> · rows 57</p>
    <pre style="margin-top:8px">{
   &quot;rows&quot;: [
@@ -764,17 +764,17 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
       &quot;query&quot;: &quot;cleveland browns</pre>
    <p class="small muted">Real CTR / impressions are only shown when this file has rows. Without it the engine still audits titles / descriptions / canonical / OG.</p>
   </div>
-  <div class="card" style="margin-top:0"><h2>Page indexing</h2><p class="small">Latest (2026-10-23): <strong>78</strong> indexed / <strong>94</strong> not indexed (from 12 indexed / 132 not indexed on 2026-09-04).</p><table><tr><th>Reason</th><th>Source</th><th>Validation</th><th class="num">Pages</th></tr><tr><td class="small">Alternate page with proper canonical tag</td><td class="small muted">Website</td><td class="small">Started</td><td class="num">17</td></tr><tr><td class="small">Not found (404)</td><td class="small muted">Website</td><td class="small">Started</td><td class="num">2</td></tr><tr><td class="small">Discovered - currently not indexed</td><td class="small muted">Google systems</td><td class="small">Started</td><td class="num">73</td></tr><tr><td class="small">Crawled - currently not indexed</td><td class="small muted">Google systems</td><td class="small">Started</td><td class="num">2</td></tr><tr><td class="small">Duplicate, Google chose different canonical than user</td><td class="small muted">Google systems</td><td class="small">Passed</td><td class="num">0</td></tr></table><p class="small muted">No non-critical issues. File: <code>data/seo/gsc_indexing.json</code> — Search Console "Page indexing" export, copied verbatim by <code>seo_engine.import_gsc</code>.</p></div>
+  <div class="card" style="margin-top:0"><h2>Page indexing</h2><p class="small">Latest (2026-10-23): <strong>78</strong> indexed / <strong>94</strong> not indexed (from 12 indexed / 132 not indexed on 2026-09-04).</p><table><tr><th>Reason</th><th>Source</th><th>Validation</th><th class="num">Pages</th></tr><tr><td class="small">Alternate page with proper canonical tag</td><td class="small muted">Website</td><td class="small">Started</td><td class="num">17</td></tr><tr><td class="small">Not found (404)</td><td class="small muted">Website</td><td class="small">Started</td><td class="num">2</td></tr><tr><td class="small">Discovered - currently not indexed</td><td class="small muted">Google systems</td><td class="small">Started</td><td class="num">73</td></tr><tr><td class="small">Crawled - currently not indexed</td><td class="small muted">Google systems</td><td class="small">Started</td><td class="num">2</td></tr><tr><td class="small">Duplicate, Google chose different canonical than user</td><td class="small muted">Google systems</td><td class="small">Passed</td><td class="num">0</td></tr></table><p class="small muted">No non-critical issues. File: <code>data/seo/gsc_indexing.json</code> - Search Console "Page indexing" export, copied verbatim by <code>seo_engine.import_gsc</code>.</p></div>
   <div class="card" style="margin-top:0">
    <h2>Learning loop</h2>
    <p class="small">Verifications recorded after each <code>apply --commit</code> + rebuild via <code>verify --record</code>. Compounds over time; without real GSC it stays small on purpose. Outcomes are operator-supplied GSC before/after rows keyed by change.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>When</th><th>Overrides</th><th>Pass</th><th>Fail</th><th>Missing</th></tr></thead>
-    <tbody><tr><td colspan="5" class="muted small">No verifications yet — run <code>python3 -m seo_engine verify --record</code> after a rebuild to record pass/fail.</td></tr></tbody>
+    <tbody><tr><td colspan="5" class="muted small">No verifications yet - run <code>python3 -m seo_engine verify --record</code> after a rebuild to record pass/fail.</td></tr></tbody>
    </table>
    </div>
-   <p class="small muted" style="margin-top:10px">Tracked outcomes: 0 · Memory file: <code>data/seo/learning_memory.json</code> · Last updated —</p>
+   <p class="small muted" style="margin-top:10px">Tracked outcomes: 0 · Memory file: <code>data/seo/learning_memory.json</code> · Last updated  - </p>
    <details><summary>Raw learning_memory.json</summary><pre>{
   &quot;schema_version&quot;: 1,
   &quot;last_updated&quot;: null,
@@ -788,7 +788,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <section>
   <div class="card">
    <h2>Content opportunities <span class="muted" style="font-weight:600">· PR-only · 3</span></h2>
-   <p class="muted small">Seed concepts (from radar) + GSC gaps. Producing any page still needs a guide/collective rewrite PR — no thin intent pages. Policy: <em>No mass fan-intent pages. /search/ already consolidates ?q/?t/?g/?st=.; No new product URL for a slug that already has one.; No player-face / surname-on-chest / jersey-number / team-logo suggestions.</em></p>
+   <p class="muted small">Seed concepts (from radar) + GSC gaps. Producing any page still needs a guide/collective rewrite PR - no thin intent pages. Policy: <em>No mass fan-intent pages. /search/ already consolidates ?q/?t/?g/?st=.; No new product URL for a slug that already has one.; No player-face / surname-on-chest / jersey-number / team-logo suggestions.</em></p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Opportunity</th><th>Path</th><th>Hint</th><th>Emerging language</th></tr></thead>
@@ -798,7 +798,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
    <details><summary>Full policy notes + raw opportunities</summary>
     <ul><li class='small'><code class='muted'>No mass fan-intent pages. /search/ already consolidates ?q/?t/?g/?st=.</code></li><li class='small'><code class='muted'>No new product URL for a slug that already has one.</code></li><li class='small'><code class='muted'>No player-face / surname-on-chest / jersey-number / team-logo suggestions.</code></li><li class='small'><code class='muted'>Articles land via src/ guides after approval — never hand-copied into site/.</code></li><li class='small'><code class='muted'>Live catalogue slugs available for product links: 97.</code></li><li class='small'><code class='muted'>Existing guides: [&#x27;/guides/&#x27;, &#x27;/guides/2026-week-1-shirts/&#x27;, &#x27;/guides/cleveland-browns-shirts-buying-guide/&#x27;, &#x27;/guides/dallas-cowboys-gift-ideas/&#x27;, &#x27;/guides/dallas-cowboys-shirts-buying-guide/&#x27;, &#x27;/guides/football-fan-gift-guide-2026/&#x27;, &#x27;/guides/gifts-for-cleveland-browns-fans/&#x27;, &#x27;/guides/green-bay-packers-gift-ideas/&#x27;, &#x27;/guides/green-bay-packers-shirts-buying-guide/&#x27;, &#x27;/guides/michigan-second-act-shirts/&#x27;, &#x27;/guides/michigan-vs-everybody-shirts/&#x27;, &#x27;/guides/michigan-wolverines-gift-ideas/&#x27;, &#x27;/guides/michigan-wolverines-shirts-buying-guide/&#x27;].</code></li></ul>
     <pre>{
-  &quot;generated_at&quot;: &quot;2026-12-02T20:40:48Z&quot;,
+  &quot;generated_at&quot;: &quot;2026-12-02T21:09:37Z&quot;,
   &quot;engine&quot;: &quot;seo_engine.content&quot;,
   &quot;domain&quot;: &quot;https://gridironlocker.store&quot;,
   &quot;opportunity_count&quot;: 3,
@@ -876,16 +876,16 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <section>
   <div class="card" style="border-color:rgba(114,224,186,.28)">
    <h2 style="color:var(--green)">How to run</h2>
-   <p class="small"><code class="kbd">python3 -m seo_engine run</code> — report-only full loop (safe default). Add <code class="kbd">--commit</code> to let AUTO write <code>overrides.json</code>.</p>
+   <p class="small"><code class="kbd">python3 -m seo_engine run</code> - report-only full loop (safe default). Add <code class="kbd">--commit</code> to let AUTO write <code>overrides.json</code>.</p>
    <p class="small"><code class="kbd">python3 -m seo_engine audit --save</code> · <code class="kbd">python3 -m seo_engine decide --save</code> · <code class="kbd">python3 -m seo_engine apply</code> (dry) · <code class="kbd">python3 -m seo_engine apply --commit</code> (writes)</p>
-   <p class="small"><code class="kbd">python3 src/build.py</code> — materialise overrides into HTML · <code class="kbd">python3 -m seo_engine verify --record</code> · <code class="kbd">python3 qa_audit.py</code> must stay <b>TOTAL: 0</b></p>
-   <p class="small muted">Do not hand-edit <code>site/</code> for SEO content — see AGENTS.md §3.3. Overrides go through <code>data/seo/overrides.json</code> + rebuild.</p>
+   <p class="small"><code class="kbd">python3 src/build.py</code> - materialise overrides into HTML · <code class="kbd">python3 -m seo_engine verify --record</code> · <code class="kbd">python3 qa_audit.py</code> must stay <b>TOTAL: 0</b></p>
+   <p class="small muted">Do not hand-edit <code>site/</code> for SEO content - see AGENTS.md §3.3. Overrides go through <code>data/seo/overrides.json</code> + rebuild.</p>
   </div>
  </section>
 </main>
 
 <footer class="foot"><div class="wrap">
-  <span>SEO Engine dashboard · ops/seo · noindex · robots Disallow: /ops/ · <span class="mono">2026-12-02T20:40:48Z</span> · <a href="../index.html">Ops Index</a></span>
+  <span>SEO Engine dashboard · ops/seo · noindex · robots Disallow: /ops/ · <span class="mono">2026-12-02T21:09:37Z</span> · <a href="../index.html">Ops Index</a></span>
   <span class="muted">Audit verdict: <b style="color:var(--orange)">3 finding(s)</b> · AUTO 2 · PR 0 · HUMAN 0 · <a href="https://github.com/gridironlocker/gridiron-locker/blob/main/seo_engine/README.md">README</a></span>
 </div></footer>
 </body>

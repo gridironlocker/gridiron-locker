@@ -319,7 +319,7 @@ def render(build, payload, products, fti_rows, gaps, moments, collections, dead_
 
 <section>
  <h2>Fan Trend Index</h2>
- <p class="muted small">0&ndash;100 share-of-voice vs the hottest name in the window.
+ <p class="muted small">0-100 share-of-voice vs the hottest name in the window.
  Formula: <code>{esc(p["fti_formula"])}</code></p>
  <div class="card">
  <table>

@@ -26,7 +26,7 @@ code{background:rgba(255,255,255,.07);padding:1px 6px;border-radius:5px;font-siz
 <div class="wrap">
 <h1>Creator Program</h1>
 <p>Private. Not indexed, not linked from public nav. Commission terms live here and in
-<code>data/creators.json</code> (single source of truth) &mdash; never on customer-facing pages.</p>
+<code>data/creators.json</code> (single source of truth) - never on customer-facing pages.</p>
 
 <div class="note"><b>One link per creator.</b> Every creator gets a single permanent destination
 (e.g. <a href="https://gridironlocker.store/michigan/joe/">/michigan/joe/</a>). New designs are added to the
@@ -38,7 +38,7 @@ curation without ever changing the link the creator posts from social media.</di
 <tr><th>Creator ID</th><th>Partner</th><th>Collection</th><th>Permanent link</th><th>Commission</th></tr>
 <tr>
   <td><code>JOE</code></td>
-  <td>Joe &mdash; Michigan football creator</td>
+  <td>Joe - Michigan football creator</td>
   <td>Michigan (curation: 14 picks, 4 featured)</td>
   <td><a href="https://gridironlocker.store/michigan/joe/">gridironlocker.store/michigan/joe/</a></td>
   <td><span class="rate">20%</span> of net product sales</td>
@@ -46,15 +46,14 @@ curation without ever changing the link the creator posts from social media.</di
 </table>
 </div>
 
-<h2>Commission basis &mdash; Joe (JOE)</h2>
+<h2>Commission basis - Joe (JOE)</h2>
 <div class="card">
 <p><span class="rate">20%</span> of <b>net product sales</b> generated through Joe's dedicated
 collection/page, excluding: <b>taxes &middot; shipping &middot; refunds &middot; cancellations &middot; chargebacks</b>.</p>
 <p>Reconcile from Viralstyle order data: take the attributed order's product subtotal, subtract the
 excluded items above, and apply 20%. Payment terms: per the signed partnership agreement.</p>
 <div class="note"><b>Customer-facing rule:</b> the page communicates the collaboration
-(&ldquo;Joe &times; Gridiron Locker&rdquo;) and nothing more. The rate is never advertised &mdash;
-the guardrail test <code>test_no_commission_terms_on_customer_page</code> fails the build if
+(&ldquo;Joe &times; Gridiron Locker&rdquo;) and nothing more. The rate is never advertised - the guardrail test <code>the no-commission-terms customer-page test</code> fails the build if
 &ldquo;commission&rdquo;, &ldquo;20%&rdquo; or affiliate wording reaches the public page.</div>
 </div>
 
@@ -69,19 +68,19 @@ the guardrail test <code>test_no_commission_terms_on_customer_page</code> fails 
   <td><code>?creator=JOE</code> on every internal product link from the page</td>
   <td>Every product card and featured tile deep-links to the product page carrying the param.</td></tr>
 <tr><td>3 &middot; Persistent cookie</td>
-  <td><code>gl_creator=JOE</code> (90-day sliding TTL, path=/, SameSite=Lax)</td>
+  <td><code>gl creator=JOE</code> (90-day sliding TTL, path=/, SameSite=Lax)</td>
   <td>Set on first touch of <code>?creator=JOE</code>; refreshed on every subsequent touch.
   Keeps attribution alive across direct visits, search, bookmarks and deep links.</td></tr>
 <tr><td>4 &middot; Checkout tagging</td>
-  <td><code>creator=JOE&amp;utm_source=creator&amp;utm_medium=referral&amp;utm_campaign=creator-JOE</code>
+  <td><code>creator=JOE&amp;utm source=creator&amp;utm medium=referral&amp;utm campaign=creator-JOE</code>
   appended to the Viralstyle hand-off URL at click time</td>
   <td>Applied to <code>a[href*="viralstyle.com"]</code> while the cookie is present, so the
   order URL itself carries the attribution even when the buyer returns days later.</td></tr>
 <tr><td>5 &middot; GA4 events</td>
-  <td><code>creator_attribution_set</code> (cookie written), <code>creator_page_view</code>
-  (on the creator page), <code>creator_session</code> (other pages under the cookie),
-  <code>shop_now_click</code> with a <code>creator</code> dimension</td>
-  <td>Splits attributed vs organic hand-offs; <code>shop_now_click.creator=JOE</code> is the
+  <td><code>creator attribution set</code> (cookie written), <code>creator page view</code>
+  (on the creator page), <code>creator session</code> (other pages under the cookie),
+  <code>shop now click</code> with a <code>creator</code> dimension</td>
+  <td>Splits attributed vs organic hand-offs; <code>shop now click.creator=JOE</code> is the
   funnel metric for commission reporting.</td></tr>
 </table>
 <p>Priority when reconciling: checkout URL param (layer 4) &gt; GA4 event (layer 5) &gt;
@@ -93,10 +92,10 @@ cookie window (layer 3). A missing checkout param still leaves the GA4 trail.</p
 <ul style="color:var(--muted);margin:8px 0;padding-left:20px">
 <li>Add a design to Joe's locker: append the slug to <code>picks</code> (and <code>featured</code>
 for the top row) in <code>data/creators.json</code>, then rebuild. Stale slugs skip silently.</li>
-<li>Add a new creator: new record in <code>creators.json</code> with its own <code>page_slug</code>
+<li>Add a new creator: new record in <code>creators.json</code> with its own <code>page slug</code>
 (e.g. <code>michigan/&lt;name&gt;</code>); the build generates the page, footer link, feed item,
 llms.txt entry and Michigan cross-link automatically.</li>
-<li>Delisting a design: as usual via <code>data/delisted.json</code> &mdash; the curation filter
+<li>Delisting a design: as usual via <code>data/delisted.json</code> - the curation filter
 drops it from the locker on the next build.</li>
 </ul>
 </div>

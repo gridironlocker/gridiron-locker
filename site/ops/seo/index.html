@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#070e1a">
-<title>SEO Engine — Ops Dashboard | Gridiron Locker</title>
+<title>SEO Engine - Ops Dashboard | Gridiron Locker</title>
 <style>
 :root{color-scheme:dark;--ink:#eef5ff;--muted:#93a6c2;--mut2:#c0cfe4;--canvas:#070e1a;
 --canvas2:#0b1526;--panel:#0f1e36;--panel2:#142842;--line:rgba(178,203,238,.13);
@@ -77,15 +77,15 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
 <body>
 <div class="topbar"><div class="topbar-inner">
  <div class="brand"><span class="mark">SEO</span><span>SEO Engine <small>Gridiron Locker · ops / seo · noindex</small></span></div>
- <span class="pill"><span class="dot"></span>Audit 2026-12-02T20:40:48Z</span>
- <span class="pill">Decisions 2026-12-02T20:40:48Z</span>
+ <span class="pill"><span class="dot"></span>Audit 2026-12-02T21:09:37Z</span>
+ <span class="pill">Decisions 2026-12-02T21:09:37Z</span>
  <span class="pill">https://gridironlocker.store</span>
  <span class="pill"><a href="../index.html">← Ops index</a></span>
 </div></div>
 
 <main class="wrap" style="padding:28px 0 10px">
  <h1>SEO Engine <span style="color:var(--green)">Ops Dashboard</span></h1>
- <p class="lead">Controlled-autonomy loop — <span class="kbd">audit → decide → apply → verify → learn</span>. AUTO writes only <code>data/seo/overrides.json</code>; <code>src/build.py</code> materialises into <code>site/</code>. PR / HUMAN are proposal-only and never touch production without operator approval. No fabricated metrics.</p>
+ <p class="lead">Controlled-autonomy loop - <span class="kbd">audit → decide → apply → verify → learn</span>. AUTO writes only <code>data/seo/overrides.json</code>; <code>src/build.py</code> materialises into <code>site/</code>. PR / HUMAN are proposal-only and never touch production without operator approval. No fabricated metrics.</p>
 
  <div class="ops-nav">
   <a href="../scout/index.html">Scout</a>
@@ -113,99 +113,99 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <div class="grid2">
   <div class="card">
    <h2>Audit snapshot</h2>
-   <p class="muted small">From <code>data/seo/last_audit.json</code> @ <span class="mono">2026-12-02T20:40:48Z</span> · domain https://gridironlocker.store · engine seo_engine.audit</p>
-   <p class="small muted">By type: <span class="kbd">weak_ctr_description</span> <span class="muted">2</span> &nbsp; <span class="kbd">weak_ctr_title</span> <span class="muted">1</span> &nbsp;</p>
+   <p class="muted small">From <code>data/seo/last audit.json</code> @ <span class="mono">2026-12-02T21:09:37Z</span> · domain https://gridironlocker.store · engine seo engine.audit</p>
+   <p class="small muted">By type: <span class="kbd">weak ctr description</span> <span class="muted">2</span> &nbsp; <span class="kbd">weak ctr title</span> <span class="muted">1</span> &nbsp;</p>
    <p class="small muted">By severity: <span class="badge s-high">high 0</span> <span class="badge s-medium">medium 3</span> <span class="badge s-low">low 0</span> · GSC rows 57, pages 57 · Page count 629, indexable 139</p>
-   <p class="small">57 row(s) present — engine uses them for &lt;span class=kbd&gt;weak_ctr_title&lt;/span&gt; detection.</p>
+   <p class="small">57 row(s) present - engine uses them for &lt;span class=kbd&gt;weak ctr title&lt;/span&gt; detection.</p>
   </div>
   <div class="card">
    <h2>Contract</h2>
-   <p class="small" style="margin-top:6px"><b>AUTO</b> writes <code>data/seo/overrides.json</code> fields: <code>title</code> · <code>meta_description</code> · <code>og_title</code> · <code>og_description</code>. Rebuild required before <code>verify</code> can pass. <b>PR</b> proposals land under <code>data/seo/proposals/</code> · <b>HUMAN</b> never auto-applies.</p>
-   <p class="small muted">Still forbidden: fabricated trust signals, thin fan-intent pages at scale, meta-keywords stuffing, player-likeness / team-logo suggestions. <code>site/</code> is never hand-edited — see AGENTS.md §3.3.</p>
-   <p class="small">Runbook: <code class="kbd">python3 -m seo_engine run</code> (dry-run) · <code class="kbd">python3 -m seo_engine apply --commit</code> then <code class="kbd">python3 src/build.py</code> then <code class="kbd">python3 -m seo_engine verify --record</code></p>
-   <p class="small muted">Generated 2026-12-02T20:40:48Z · <span class="kbd">seo_engine/dashboard.py</span> → <span class="kbd">ops/seo/index.html</span> → <span class="kbd">site/ops/seo/</span></p>
+   <p class="small" style="margin-top:6px"><b>AUTO</b> writes <code>data/seo/overrides.json</code> fields: <code>title</code> · <code>meta description</code> · <code>og title</code> · <code>og description</code>. Rebuild required before <code>verify</code> can pass. <b>PR</b> proposals land under <code>data/seo/proposals/</code> · <b>HUMAN</b> never auto-applies.</p>
+   <p class="small muted">Still forbidden: fabricated trust signals, thin fan-intent pages at scale, meta-keywords stuffing, player-likeness / team-logo suggestions. <code>site/</code> is never hand-edited - see AGENTS.md §3.3.</p>
+   <p class="small">Runbook: <code class="kbd">python3 -m seo engine run</code> (dry-run) · <code class="kbd">python3 -m seo engine apply --commit</code> then <code class="kbd">python3 src/build.py</code> then <code class="kbd">python3 -m seo engine verify --record</code></p>
+   <p class="small muted">Generated 2026-12-02T21:09:37Z · <span class="kbd">seo engine/dashboard.py</span> → <span class="kbd">ops/seo/index.html</span> → <span class="kbd">site/ops/seo/</span></p>
   </div>
  </div>
 
  <section id="audit">
   <div class="card">
    <h2>Audit findings <span class="muted" style="font-weight:600">· 3 total</span></h2>
-   <p class="muted small">Crawl of <code>site/</code> (indexable pages only — redirect stubs & noindex pages excluded). Full list also in <code>data/seo/last_audit.json</code>.</p>
+   <p class="muted small">Crawl of <code>site/</code> (indexable pages only - redirect stubs & noindex pages excluded). Full list also in <code>data/seo/last audit.json</code>.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Severity</th><th>Type</th><th>Detail</th></tr></thead>
-    <tbody><tr><td><code class="small">/cleveland-browns-shirts/</code></td><td><span class="badge s-medium">medium</span></td><td><span class="kbd">weak_ctr_title</span></td><td class="small" style="max-width:38ch">GSC: 479 impressions, CTR 0.0%, pos 29.48. Top query: None.</td></tr>
-<tr><td><code class="small">/collections/</code></td><td><span class="badge s-medium">medium</span></td><td><span class="kbd">weak_ctr_description</span></td><td class="small" style="max-width:38ch">GSC: 12 impressions at pos 5.5 with 0 clicks - the snippet is the lever. Top query: None.</td></tr>
-<tr><td><code class="small">/shop/dwag/</code></td><td><span class="badge s-medium">medium</span></td><td><span class="kbd">weak_ctr_description</span></td><td class="small" style="max-width:38ch">GSC: 5 impressions at pos 4.6 with 0 clicks - the snippet is the lever. Top query: None.</td></tr></tbody>
+    <tbody><tr><td><code class="small">/cleveland-browns-shirts/</code></td><td><span class="badge s-medium">medium</span></td><td><span class="kbd">weak ctr title</span></td><td class="small" style="max-width:38ch">GSC: 479 impressions, CTR 0.0%, pos 29.48. Top query: None.</td></tr>
+<tr><td><code class="small">/collections/</code></td><td><span class="badge s-medium">medium</span></td><td><span class="kbd">weak ctr description</span></td><td class="small" style="max-width:38ch">GSC: 12 impressions at pos 5.5 with 0 clicks - the snippet is the lever. Top query: None.</td></tr>
+<tr><td><code class="small">/shop/dwag/</code></td><td><span class="badge s-medium">medium</span></td><td><span class="kbd">weak ctr description</span></td><td class="small" style="max-width:38ch">GSC: 5 impressions at pos 4.6 with 0 clicks - the snippet is the lever. Top query: None.</td></tr></tbody>
    </table>
    </div>
    <details><summary>Raw audit JSON (first 40 findings)</summary><pre>{
-  &quot;by_severity&quot;: {
+  &quot;by severity&quot;: {
     &quot;medium&quot;: 3
   },
-  &quot;by_type&quot;: {
-    &quot;weak_ctr_description&quot;: 2,
-    &quot;weak_ctr_title&quot;: 1
+  &quot;by type&quot;: {
+    &quot;weak ctr description&quot;: 2,
+    &quot;weak ctr title&quot;: 1
   },
   &quot;domain&quot;: &quot;https://gridironlocker.store&quot;,
-  &quot;engine&quot;: &quot;seo_engine.audit&quot;,
-  &quot;finding_count&quot;: 3,
+  &quot;engine&quot;: &quot;seo engine.audit&quot;,
+  &quot;finding count&quot;: 3,
   &quot;findings&quot;: [
     {
       &quot;detail&quot;: &quot;GSC: 479 impressions, CTR 0.0%, pos 29.48. Top query: None.&quot;,
       &quot;evidence&quot;: {
         &quot;clicks&quot;: 0.0,
         &quot;ctr&quot;: 0.0,
-        &quot;current_title&quot;: &quot;Cleveland Browns Shirts &amp; Apparel | Gridiron Locker&quot;,
+        &quot;current title&quot;: &quot;Cleveland Browns Shirts &amp; Apparel | Gridiron Locker&quot;,
         &quot;impressions&quot;: 479.0,
         &quot;position&quot;: 29.48,
-        &quot;top_query&quot;: null
+        &quot;top query&quot;: null
       },
       &quot;path&quot;: &quot;/cleveland-browns-shirts/&quot;,
       &quot;severity&quot;: &quot;medium&quot;,
       &quot;suggested&quot;: {},
-      &quot;type&quot;: &quot;weak_ctr_title&quot;
+      &quot;type&quot;: &quot;weak ctr title&quot;
     },
     {
       &quot;detail&quot;: &quot;GSC: 12 impressions at pos 5.5 with 0 clicks - the snippet is the lever. Top query: None.&quot;,
       &quot;evidence&quot;: {
         &quot;clicks&quot;: 0.0,
-        &quot;current_description&quot;: &quot;Shop fan-made football collections: Cleveland Browns, Green Bay Packers, Dallas and Michigan tees &amp; hoodies. Sizes S-5XL, printed on demand.&quot;,
+        &quot;current description&quot;: &quot;Shop fan-made football collections: Cleveland Browns, Green Bay Packers, Dallas and Michigan tees &amp; hoodies. Sizes S-5XL, printed on demand.&quot;,
         &quot;impressions&quot;: 12.0,
         &quot;position&quot;: 5.5,
-        &quot;top_query&quot;: null
+        &quot;top query&quot;: null
       },
       &quot;path&quot;: &quot;/collections/&quot;,
       &quot;severity&quot;: &quot;medium&quot;,
       &quot;suggested&quot;: {
-        &quot;meta_description&quot;: &quot;All Football Fan Collections: football fan page. Printed after you order, shipped worldwide.&quot;,
+        &quot;meta description&quot;: &quot;All Football Fan Collections: football fan page. Printed after you order, shipped worldwide.&quot;,
         &quot;query&quot;: &quot;&quot;
       },
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;detail&quot;: &quot;GSC: 5 impressions at pos 4.6 with 0 clicks - the snippet is the lever. Top query: None.&quot;,
       &quot;evidence&quot;: {
         &quot;clicks&quot;: 0.0,
-        &quot;current_description&quot;: &quot;DAWG Cleveland Browns Shirt from Gridiron Locker - unofficial, fan-made Browns football t-shirt with DAWG. Priced at $23.00, sizes S-5XL.&quot;,
+        &quot;current description&quot;: &quot;DAWG Cleveland Browns Shirt from Gridiron Locker - unofficial, fan-made Browns football t-shirt with DAWG. Priced at $23.00, sizes S-5XL.&quot;,
         &quot;impressions&quot;: 5.0,
         &quot;position&quot;: 4.6,
-        &quot;top_query&quot;: null
+        &quot;top query&quot;: null
       },
       &quot;path&quot;: &quot;/shop/dwag/&quot;,
       &quot;severity&quot;: &quot;medium&quot;,
       &quot;suggested&quot;: {
-        &quot;meta_description&quot;: &quot;DAWG Cleveland Browns Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;,
+        &quot;meta description&quot;: &quot;DAWG Cleveland Browns Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;,
         &quot;query&quot;: &quot;&quot;
       },
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     }
   ],
-  &quot;generated_at&quot;: &quot;2026-12-02T20:40:48Z&quot;,
-  &quot;gsc_pages&quot;: 57,
-  &quot;gsc_rows&quot;: 57,
-  &quot;indexable_count&quot;: 139,
-  &quot;page_count&quot;: 629
+  &quot;generated at&quot;: &quot;2026-12-02T21:09:37Z&quot;,
+  &quot;gsc pages&quot;: 57,
+  &quot;gsc rows&quot;: 57,
+  &quot;indexable count&quot;: 139,
+  &quot;page count&quot;: 629
 }</pre></details>
   </div>
  </section>
@@ -213,7 +213,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <section id="actions">
   <div class="card">
    <h2>AUTO / PR / HUMAN actions <span class="muted" style="font-weight:600">· 3 total</span></h2>
-   <p class="muted small">From <code>data/seo/last_decisions.json</code> @ <span class="mono">2026-12-02T20:40:48Z</span> · AUTO <span class="badge m-auto">2</span> · PR <span class="badge m-pr">0</span> · HUMAN <span class="badge m-human">0</span> · observe 1</p>
+   <p class="muted small">From <code>data/seo/last decisions.json</code> @ <span class="mono">2026-12-02T21:09:37Z</span> · AUTO <span class="badge m-auto">2</span> · PR <span class="badge m-pr">0</span> · HUMAN <span class="badge m-human">0</span> · observe 1</p>
 
    <h3 style="color:var(--green)">AUTO · ready to apply</h3>
    <p class="small muted">Low-risk metadata/OG trims that <code>apply --commit</code> writes to <code>data/seo/overrides.json</code>. Rebuild to land in live HTML; <code>verify</code> confirms.</p>
@@ -221,14 +221,14 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
    <table>
     <thead><tr><th>Path</th><th>Type</th><th>Score</th><th>Changes</th><th>Detail · reason</th><th>Status</th></tr></thead>
     <tbody>
-     <tr><td><code class="small">/cleveland-browns-shirts/</code></td><td><span class="kbd">weak_ctr_title</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">55.79</td><td class="changes"><span class="muted">—</span></td><td class="small" style="max-width:30ch">GSC: 479 impressions, CTR 0.0%, pos 29.48. Top query: None.<br><span class="muted">No safe auto-fix payload; flagged for observation only.</span></td><td><span class="badge st-observe">observe</span></td></tr><tr><td><code class="small">/collections/</code></td><td><span class="kbd">weak_ctr_description</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">43.12</td><td class="changes"><b>meta_description</b>: All Football Fan Collections: football fan page. Printed after you order, shipped worldwide.</td><td class="small" style="max-width:30ch">GSC: 12 impressions at pos 5.5 with 0 clicks - the snippet is the lever. Top query: None.<br><span class="muted">Search Console shows page-1 impressions with zero clicks — the meta description is the safe lever.</span></td><td><span class="badge st-auto">AUTO · ready</span></td></tr><tr><td><code class="small">/shop/dwag/</code></td><td><span class="kbd">weak_ctr_description</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">43.05</td><td class="changes"><b>meta_description</b>: DAWG Cleveland Browns Shirt: fan-made football design. Printed after you order, shipped worldwide.</td><td class="small" style="max-width:30ch">GSC: 5 impressions at pos 4.6 with 0 clicks - the snippet is the lever. Top query: None.<br><span class="muted">Search Console shows page-1 impressions with zero clicks — the meta description is the safe lever.</span></td><td><span class="badge st-auto">AUTO · ready</span></td></tr>
+     <tr><td><code class="small">/cleveland-browns-shirts/</code></td><td><span class="kbd">weak ctr title</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">55.79</td><td class="changes"><span class="muted"> - </span></td><td class="small" style="max-width:30ch">GSC: 479 impressions, CTR 0.0%, pos 29.48. Top query: None.<br><span class="muted">No safe auto-fix payload; flagged for observation only.</span></td><td><span class="badge st-observe">observe</span></td></tr><tr><td><code class="small">/collections/</code></td><td><span class="kbd">weak ctr description</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">43.12</td><td class="changes"><b>meta description</b>: All Football Fan Collections: football fan page. Printed after you order, shipped worldwide.</td><td class="small" style="max-width:30ch">GSC: 12 impressions at pos 5.5 with 0 clicks - the snippet is the lever. Top query: None.<br><span class="muted">Search Console shows page-1 impressions with zero clicks - the meta description is the safe lever.</span></td><td><span class="badge st-auto">AUTO · ready</span></td></tr><tr><td><code class="small">/shop/dwag/</code></td><td><span class="kbd">weak ctr description</span><br><span class="badge s-medium" style="margin-top:4px;display:inline-block">medium</span></td><td class="num">43.05</td><td class="changes"><b>meta description</b>: DAWG Cleveland Browns Shirt: fan-made football design. Printed after you order, shipped worldwide.</td><td class="small" style="max-width:30ch">GSC: 5 impressions at pos 4.6 with 0 clicks - the snippet is the lever. Top query: None.<br><span class="muted">Search Console shows page-1 impressions with zero clicks - the meta description is the safe lever.</span></td><td><span class="badge st-auto">AUTO · ready</span></td></tr>
     </tbody>
    </table>
    </div>
    
 
    <h3>PR · needs human review</h3>
-   <p class="small muted">Content rewrites, new guides, internal-link clusters, schema enrichment — proposal files under <code>data/seo/proposals/</code>; never auto-merged.</p>
+   <p class="small muted">Content rewrites, new guides, internal-link clusters, schema enrichment - proposal files under <code>data/seo/proposals/</code>; never auto-merged.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Type</th><th>Score</th><th>Changes</th><th>Detail</th><th>Status</th></tr></thead>
@@ -239,7 +239,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
    </div>
 
    <h3>HUMAN · flag only</h3>
-   <p class="small muted">URL changes, deletes, merges, redirect remaps — flagged, never auto-applied.</p>
+   <p class="small muted">URL changes, deletes, merges, redirect remaps - flagged, never auto-applied.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Type</th><th>Score</th><th>Changes</th><th>Detail</th><th>Status</th></tr></thead>
@@ -249,7 +249,7 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
    </table>
    </div>
    <details><summary>Raw decisions JSON</summary><pre>{
-  &quot;action_count&quot;: 3,
+  &quot;action count&quot;: 3,
   &quot;actions&quot;: [
     {
       &quot;changes&quot;: {},
@@ -257,10 +257,10 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
       &quot;evidence&quot;: {
         &quot;clicks&quot;: 0.0,
         &quot;ctr&quot;: 0.0,
-        &quot;current_title&quot;: &quot;Cleveland Browns Shirts &amp; Apparel | Gridiron Locker&quot;,
+        &quot;current title&quot;: &quot;Cleveland Browns Shirts &amp; Apparel | Gridiron Locker&quot;,
         &quot;impressions&quot;: 479.0,
         &quot;position&quot;: 29.48,
-        &quot;top_query&quot;: null
+        &quot;top query&quot;: null
       },
       &quot;id&quot;: &quot;seo-5892014f18&quot;,
       &quot;mode&quot;: &quot;AUTO&quot;,
@@ -269,87 +269,87 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
       &quot;score&quot;: 55.79,
       &quot;severity&quot;: &quot;medium&quot;,
       &quot;status&quot;: &quot;observe&quot;,
-      &quot;type&quot;: &quot;weak_ctr_title&quot;
+      &quot;type&quot;: &quot;weak ctr title&quot;
     },
     {
       &quot;changes&quot;: {
-        &quot;meta_description&quot;: &quot;All Football Fan Collections: football fan page. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;All Football Fan Collections: football fan page. Printed after you order, shipped worldwide.&quot;
       },
       &quot;detail&quot;: &quot;GSC: 12 impressions at pos 5.5 with 0 clicks - the snippet is the lever. Top query: None.&quot;,
       &quot;evidence&quot;: {
         &quot;clicks&quot;: 0.0,
-        &quot;current_description&quot;: &quot;Shop fan-made football collections: Cleveland Browns, Green Bay Packers, Dallas and Michigan tees &amp; hoodies. Sizes S-5XL, printed on demand.&quot;,
+        &quot;current description&quot;: &quot;Shop fan-made football collections: Cleveland Browns, Green Bay Packers, Dallas and Michigan tees &amp; hoodies. Sizes S-5XL, printed on demand.&quot;,
         &quot;impressions&quot;: 12.0,
         &quot;position&quot;: 5.5,
-        &quot;top_query&quot;: null
+        &quot;top query&quot;: null
       },
       &quot;id&quot;: &quot;seo-a1c124e804&quot;,
       &quot;mode&quot;: &quot;AUTO&quot;,
       &quot;path&quot;: &quot;/collections/&quot;,
-      &quot;reason&quot;: &quot;Search Console shows page-1 impressions with zero clicks — the meta description is the safe lever.&quot;,
+      &quot;reason&quot;: &quot;Search Console shows page-1 impressions with zero clicks - the meta description is the safe lever.&quot;,
       &quot;score&quot;: 43.12,
       &quot;severity&quot;: &quot;medium&quot;,
-      &quot;status&quot;: &quot;ready_auto&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;status&quot;: &quot;ready auto&quot;,
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;changes&quot;: {
-        &quot;meta_description&quot;: &quot;DAWG Cleveland Browns Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;DAWG Cleveland Browns Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;detail&quot;: &quot;GSC: 5 impressions at pos 4.6 with 0 clicks - the snippet is the lever. Top query: None.&quot;,
       &quot;evidence&quot;: {
         &quot;clicks&quot;: 0.0,
-        &quot;current_description&quot;: &quot;DAWG Cleveland Browns Shirt from Gridiron Locker - unofficial, fan-made Browns football t-shirt with DAWG. Priced at $23.00, sizes S-5XL.&quot;,
+        &quot;current description&quot;: &quot;DAWG Cleveland Browns Shirt from Gridiron Locker - unofficial, fan-made Browns football t-shirt with DAWG. Priced at $23.00, sizes S-5XL.&quot;,
         &quot;impressions&quot;: 5.0,
         &quot;position&quot;: 4.6,
-        &quot;top_query&quot;: null
+        &quot;top query&quot;: null
       },
       &quot;id&quot;: &quot;seo-98e5fd1d29&quot;,
       &quot;mode&quot;: &quot;AUTO&quot;,
       &quot;path&quot;: &quot;/shop/dwag/&quot;,
-      &quot;reason&quot;: &quot;Search Console shows page-1 impressions with zero clicks — the meta description is the safe lever.&quot;,
+      &quot;reason&quot;: &quot;Search Console shows page-1 impressions with zero clicks - the meta description is the safe lever.&quot;,
       &quot;score&quot;: 43.05,
       &quot;severity&quot;: &quot;medium&quot;,
-      &quot;status&quot;: &quot;ready_auto&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;status&quot;: &quot;ready auto&quot;,
+      &quot;type&quot;: &quot;weak ctr description&quot;
     }
   ],
-  &quot;engine&quot;: &quot;seo_engine.decide&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-02T20:40:48Z&quot;,
+  &quot;engine&quot;: &quot;seo engine.decide&quot;,
+  &quot;generated at&quot;: &quot;2026-12-02T21:09:37Z&quot;,
   &quot;policy&quot;: {
     &quot;auto&quot;: [
-      &quot;description_too_long&quot;,
-      &quot;description_too_short&quot;,
-      &quot;duplicate_description&quot;,
-      &quot;duplicate_title&quot;,
-      &quot;missing_canonical&quot;,
-      &quot;missing_description&quot;,
-      &quot;missing_image_alt&quot;,
-      &quot;missing_og_description&quot;,
-      &quot;missing_og_title&quot;,
-      &quot;missing_title&quot;,
-      &quot;title_too_long&quot;,
-      &quot;title_too_short&quot;,
-      &quot;weak_ctr_description&quot;,
-      &quot;weak_ctr_title&quot;
+      &quot;description too long&quot;,
+      &quot;description too short&quot;,
+      &quot;duplicate description&quot;,
+      &quot;duplicate title&quot;,
+      &quot;missing canonical&quot;,
+      &quot;missing description&quot;,
+      &quot;missing image alt&quot;,
+      &quot;missing og description&quot;,
+      &quot;missing og title&quot;,
+      &quot;missing title&quot;,
+      &quot;title too long&quot;,
+      &quot;title too short&quot;,
+      &quot;weak ctr description&quot;,
+      &quot;weak ctr title&quot;
     ],
     &quot;human&quot;: [
-      &quot;collection_restructure&quot;,
-      &quot;page_delete&quot;,
-      &quot;page_merge&quot;,
-      &quot;redirect_remap&quot;,
-      &quot;url_change&quot;
+      &quot;collection restructure&quot;,
+      &quot;page delete&quot;,
+      &quot;page merge&quot;,
+      &quot;redirect remap&quot;,
+      &quot;url change&quot;
     ],
     &quot;note&quot;: &quot;AUTO writes data/seo/overrides.json only. src/build.py must be re-run to emit site/. PR/HUMAN never touch production without operator approval.&quot;,
     &quot;pr&quot;: [
-      &quot;collection_content_rewrite&quot;,
-      &quot;internal_link_cluster&quot;,
-      &quot;new_guide_article&quot;,
-      &quot;product_content_rewrite&quot;,
-      &quot;schema_enrichment&quot;
+      &quot;collection content rewrite&quot;,
+      &quot;internal link cluster&quot;,
+      &quot;new guide article&quot;,
+      &quot;product content rewrite&quot;,
+      &quot;schema enrichment&quot;
     ]
   },
-  &quot;source_audit_at&quot;: &quot;2026-12-02T20:40:48Z&quot;,
+  &quot;source audit at&quot;: &quot;2026-12-02T21:09:37Z&quot;,
   &quot;summary&quot;: {
     &quot;AUTO&quot;: 2,
     &quot;HUMAN&quot;: 0,
@@ -363,184 +363,184 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <section id="overrides">
   <div class="card">
    <h2>Active overrides <span class="muted" style="font-weight:600">· 24 page(s)</span></h2>
-   <p class="muted small">Live file: <code>data/seo/overrides.json</code> (schema v1) · updated 2026-12-02T20:45:00Z · 29 change(s) in history (last: 2026-12-02T20:45:00Z). Keys are URL paths (<code>/shop/slug/</code>, <code>/michigan-wolverines-shirts/</code>). Supported fields: <code>title</code> · <code>meta_description</code> · <code>og_title</code> · <code>og_description</code>.</p>
+   <p class="muted small">Live file: <code>data/seo/overrides.json</code> (schema v1) · updated 2026-12-02T20:45:00Z · 29 change(s) in history (last: 2026-12-02T20:45:00Z). Keys are URL paths (<code>/shop/slug/</code>, <code>/michigan-wolverines-shirts/</code>). Supported fields: <code>title</code> · <code>meta description</code> · <code>og title</code> · <code>og description</code>.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Path</th><th>Fields</th><th>Preview</th></tr></thead>
-    <tbody><tr><td><code class="small">/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>reason</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">meta_description: Gridiron Locker fan gear: fan-made football tees, hoodies and more for Cleveland, Green Bay, Dallas and Michig…<br></td></tr><tr><td><code class="small">/2026-season/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>reason</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">meta_description: 2026 football season hub: Week 1 dates, what changed on each roster, and the fan shirts trending right now for…<br></td></tr><tr><td><code class="small">/about/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>reason</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">meta_description: Gridiron Locker is an independent fan-apparel studio making original football graphics for Cleveland, Green Ba…<br></td></tr><tr><td><code class="small">/cleveland-browns-shirts/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>og_title</b>, <b>reason</b>, <b>title</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">title: Cleveland Browns Shirts &amp; Apparel | Gridiron Locker<br>meta_description: Cleveland football shirts for Browns fans: 33 fan-made designs from $23.00 - Dawg Pound tees in sizes S-5XL, p…<br>og_title: Cleveland Browns Shirts &amp; Apparel | Gridiron Locker<br></td></tr><tr><td><code class="small">/contact/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b></td><td class="changes">meta_description: Questions about an order, a design or a partnership? Contact Gridiron Locker - a real fan-run storefront. Orde…<br></td></tr><tr><td><code class="small">/dallas-cowboys-shirts/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>reason</b>, <b>title</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">title: Dallas Cowboys Shirts &amp; Apparel | Gridiron Locker<br>meta_description: Dallas Cowboys shirts and apparel: 10 fan-made designs from $21.99, vintage and game-day styles. Printed on de…<br></td></tr><tr><td><code class="small">/fan-trend-index/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b></td><td class="changes">meta_description: The Fan Trend Index scores who football fans are actually talking about - 0 to 100 across Cleveland, Green Bay…<br></td></tr><tr><td><code class="small">/green-bay-packers-shirts/</code></td><td class="small"><b>change_id</b>, <b>og_title</b>, <b>reason</b>, <b>title</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">title: Green Bay Packers Shirts | Gridiron Locker<br>og_title: Green Bay Packers Shirts | Gridiron Locker<br></td></tr><tr><td><code class="small">/guides/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b></td><td class="changes">meta_description: Gridiron Locker&#x27;s football fan apparel guides: team shirt buying guides, gift ideas and game-day picks for Cle…<br></td></tr><tr><td><code class="small">/guides/michigan-vs-everybody-shirts/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>reason</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">meta_description: Michigan Vs Everybody shirts: what the phrase means to Michigan fans and the two live designs that carry it - …<br></td></tr><tr><td><code class="small">/guides/michigan-wolverines-shirts-buying-guide/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>reason</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">meta_description: Choosing Michigan shirts: 17 fan-made Go Blue designs compared - sizing, garment styles, gift picks, Dearborn …<br></td></tr><tr><td><code class="small">/michigan-wolverines-shirts/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>og_title</b>, <b>reason</b>, <b>title</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">title: Michigan Shirts: Wolverines Fan Apparel | Gridiron Locker<br>meta_description: Michigan shirts for Go Blue fans: 17 fan-made Wolverine designs from $23.00 - tees in sizes S-5XL, printed on …<br>og_title: Michigan Shirts: Wolverines Fan Apparel | Gridiron Locker<br></td></tr><tr><td><code class="small">/michigan/joe/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b></td><td class="changes">meta_description: Joe&#x27;s Michigan locker at Gridiron Locker - the designs he backs, his story and the picks fans order most. Crea…<br></td></tr><tr><td><code class="small">/shop/cle-browns-dawg/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>reason</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">meta_description: Cle Dawg Cleveland Browns Shirt: the Dawg Pound name in bold, fan-made letters. Printed on demand at $23.00, s…<br></td></tr><tr><td><code class="small">/shop/dallas-football-vintage-athletic-style-f/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b></td><td class="changes">meta_description: 1960 Helmet Vintage Dallas Cowboys Shirt - old-school Cowboys fan tee, printed on demand. $21.99 on Viralstyle…<br></td></tr><tr><td><code class="small">/shop/dallas-football-vintage-style-tee/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b></td><td class="changes">meta_description: Star Lightning Vintage Dallas Cowboys Shirt - retro fan-made tee, printed on demand. $21.99 on Viralstyle, siz…<br></td></tr><tr><td><code class="small">/shop/doomsday-defense-tee/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>reason</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">meta_description: Doomsday Defense Dallas Cowboys Shirt - bold fan-made letters, printed on demand at $21.99. Unofficial Cowboys…<br></td></tr><tr><td><code class="small">/shop/limited-edition-cleveland-football-beware-of-the-dawgs/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b></td><td class="changes">meta_description: Beware Dawgs Cleveland Browns Shirt - the Dawg Pound warning tee, fan-made and printed on demand. $28 on Mayzi…<br></td></tr><tr><td><code class="small">/shop/limited-edition-cleveland-football/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b></td><td class="changes">meta_description: Cleveland Browns Shirt Design - a clean fan-made Browns tee, printed on demand. $23 on Mayzing, sizes S-5XL. C…<br></td></tr><tr><td><code class="small">/shop/limited-edition-grb1-1/</code></td><td class="small"><b>change_id</b>, <b>meta_description</b>, <b>reason</b>, <b>type</b>, <b>updated_at</b></td><td class="changes">meta_description: Vs Everyone Green Bay Packers Shirt - war on the whole league in fan-made ink. Printed on demand from $24.99, …<br></td></tr><tr><td colspan="3" class="muted small">… and 4 more (see raw JSON below)</td></tr></tbody>
+    <tbody><tr><td><code class="small">/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>reason</b>, <b>type</b>, <b>updated at</b></td><td class="changes">meta description: Gridiron Locker fan gear: fan-made football tees, hoodies and more for Cleveland, Green Bay, Dallas and Michig…<br></td></tr><tr><td><code class="small">/2026-season/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>reason</b>, <b>type</b>, <b>updated at</b></td><td class="changes">meta description: 2026 football season hub: Week 1 dates, what changed on each roster, and the fan shirts trending right now for…<br></td></tr><tr><td><code class="small">/about/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>reason</b>, <b>type</b>, <b>updated at</b></td><td class="changes">meta description: Gridiron Locker is an independent fan-apparel studio making original football graphics for Cleveland, Green Ba…<br></td></tr><tr><td><code class="small">/cleveland-browns-shirts/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>og title</b>, <b>reason</b>, <b>title</b>, <b>type</b>, <b>updated at</b></td><td class="changes">title: Cleveland Browns Shirts &amp; Apparel | Gridiron Locker<br>meta description: Cleveland football shirts for Browns fans: 33 fan-made designs from $23.00 - Dawg Pound tees in sizes S-5XL, p…<br>og title: Cleveland Browns Shirts &amp; Apparel | Gridiron Locker<br></td></tr><tr><td><code class="small">/contact/</code></td><td class="small"><b>change id</b>, <b>meta description</b></td><td class="changes">meta description: Questions about an order, a design or a partnership? Contact Gridiron Locker - a real fan-run storefront. Orde…<br></td></tr><tr><td><code class="small">/dallas-cowboys-shirts/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>reason</b>, <b>title</b>, <b>type</b>, <b>updated at</b></td><td class="changes">title: Dallas Cowboys Shirts &amp; Apparel | Gridiron Locker<br>meta description: Dallas Cowboys shirts and apparel: 10 fan-made designs from $21.99, vintage and game-day styles. Printed on de…<br></td></tr><tr><td><code class="small">/fan-trend-index/</code></td><td class="small"><b>change id</b>, <b>meta description</b></td><td class="changes">meta description: The Fan Trend Index scores who football fans are actually talking about - 0 to 100 across Cleveland, Green Bay…<br></td></tr><tr><td><code class="small">/green-bay-packers-shirts/</code></td><td class="small"><b>change id</b>, <b>og title</b>, <b>reason</b>, <b>title</b>, <b>type</b>, <b>updated at</b></td><td class="changes">title: Green Bay Packers Shirts | Gridiron Locker<br>og title: Green Bay Packers Shirts | Gridiron Locker<br></td></tr><tr><td><code class="small">/guides/</code></td><td class="small"><b>change id</b>, <b>meta description</b></td><td class="changes">meta description: Gridiron Locker&#x27;s football fan apparel guides: team shirt buying guides, gift ideas and game-day picks for Cle…<br></td></tr><tr><td><code class="small">/guides/michigan-vs-everybody-shirts/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>reason</b>, <b>type</b>, <b>updated at</b></td><td class="changes">meta description: Michigan Vs Everybody shirts: what the phrase means to Michigan fans and the two live designs that carry it - …<br></td></tr><tr><td><code class="small">/guides/michigan-wolverines-shirts-buying-guide/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>reason</b>, <b>type</b>, <b>updated at</b></td><td class="changes">meta description: Choosing Michigan shirts: 17 fan-made Go Blue designs compared - sizing, garment styles, gift picks, Dearborn …<br></td></tr><tr><td><code class="small">/michigan-wolverines-shirts/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>og title</b>, <b>reason</b>, <b>title</b>, <b>type</b>, <b>updated at</b></td><td class="changes">title: Michigan Shirts: Wolverines Fan Apparel | Gridiron Locker<br>meta description: Michigan shirts for Go Blue fans: 17 fan-made Wolverine designs from $23.00 - tees in sizes S-5XL, printed on …<br>og title: Michigan Shirts: Wolverines Fan Apparel | Gridiron Locker<br></td></tr><tr><td><code class="small">/michigan/joe/</code></td><td class="small"><b>change id</b>, <b>meta description</b></td><td class="changes">meta description: Joe&#x27;s Michigan locker at Gridiron Locker - the designs he backs, his story and the picks fans order most. Crea…<br></td></tr><tr><td><code class="small">/shop/cle-browns-dawg/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>reason</b>, <b>type</b>, <b>updated at</b></td><td class="changes">meta description: Cle Dawg Cleveland Browns Shirt: the Dawg Pound name in bold, fan-made letters. Printed on demand at $23.00, s…<br></td></tr><tr><td><code class="small">/shop/dallas-football-vintage-athletic-style-f/</code></td><td class="small"><b>change id</b>, <b>meta description</b></td><td class="changes">meta description: 1960 Helmet Vintage Dallas Cowboys Shirt - old-school Cowboys fan tee, printed on demand. $21.99 on Viralstyle…<br></td></tr><tr><td><code class="small">/shop/dallas-football-vintage-style-tee/</code></td><td class="small"><b>change id</b>, <b>meta description</b></td><td class="changes">meta description: Star Lightning Vintage Dallas Cowboys Shirt - retro fan-made tee, printed on demand. $21.99 on Viralstyle, siz…<br></td></tr><tr><td><code class="small">/shop/doomsday-defense-tee/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>reason</b>, <b>type</b>, <b>updated at</b></td><td class="changes">meta description: Doomsday Defense Dallas Cowboys Shirt - bold fan-made letters, printed on demand at $21.99. Unofficial Cowboys…<br></td></tr><tr><td><code class="small">/shop/limited-edition-cleveland-football-beware-of-the-dawgs/</code></td><td class="small"><b>change id</b>, <b>meta description</b></td><td class="changes">meta description: Beware Dawgs Cleveland Browns Shirt - the Dawg Pound warning tee, fan-made and printed on demand. $28 on Mayzi…<br></td></tr><tr><td><code class="small">/shop/limited-edition-cleveland-football/</code></td><td class="small"><b>change id</b>, <b>meta description</b></td><td class="changes">meta description: Cleveland Browns Shirt Design - a clean fan-made Browns tee, printed on demand. $23 on Mayzing, sizes S-5XL. C…<br></td></tr><tr><td><code class="small">/shop/limited-edition-grb1-1/</code></td><td class="small"><b>change id</b>, <b>meta description</b>, <b>reason</b>, <b>type</b>, <b>updated at</b></td><td class="changes">meta description: Vs Everyone Green Bay Packers Shirt - war on the whole league in fan-made ink. Printed on demand from $24.99, …<br></td></tr><tr><td colspan="3" class="muted small">… and 4 more (see raw JSON below)</td></tr></tbody>
    </table>
    </div>
    <details><summary>Raw overrides.json</summary><pre>{
-  &quot;contract&quot;: &quot;Page-level SEO overrides consumed by src/build.py. Keys under pages are URL paths (&#x27;/shop/slug/&#x27;, &#x27;/michigan-wolverines-shirts/&#x27;). Supported fields: title, meta_description, og_title, og_description. Never hand-edit site/; change overrides and rebuild.&quot;,
-  &quot;generator&quot;: &quot;seo_engine.apply&quot;,
+  &quot;contract&quot;: &quot;Page-level SEO overrides consumed by src/build.py. Keys under pages are URL paths (&#x27;/shop/slug/&#x27;, &#x27;/michigan-wolverines-shirts/&#x27;). Supported fields: title, meta description, og title, og description. Never hand-edit site/; change overrides and rebuild.&quot;,
+  &quot;generator&quot;: &quot;seo engine.apply&quot;,
   &quot;history&quot;: [
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Fan-made football tees, hoodies and gear across 4 team collections: Cleveland, Green Bay, Dallas and Michigan. 96 original designs, sizes S-5XL, printed...&quot;
+        &quot;meta description&quot;: &quot;Fan-made football tees, hoodies and gear across 4 team collections: Cleveland, Green Bay, Dallas and Michigan. 96 original designs, sizes S-5XL, printed...&quot;
       },
       &quot;at&quot;: &quot;2026-10-26T20:17:46Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-b952d16676&quot;,
       &quot;path&quot;: &quot;/&quot;,
-      &quot;type&quot;: &quot;description_too_long&quot;
+      &quot;type&quot;: &quot;description too long&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;2026 football season hub: Week 1 dates, what changed on each roster, and the fan shirts trending right now for Cleveland, Green Bay, Dallas and Michigan...&quot;
+        &quot;meta description&quot;: &quot;2026 football season hub: Week 1 dates, what changed on each roster, and the fan shirts trending right now for Cleveland, Green Bay, Dallas and Michigan...&quot;
       },
       &quot;at&quot;: &quot;2026-10-26T20:17:46Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-80ad788982&quot;,
       &quot;path&quot;: &quot;/2026-season/&quot;,
-      &quot;type&quot;: &quot;description_too_long&quot;
+      &quot;type&quot;: &quot;description too long&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Gridiron Locker is an independent fan-apparel studio making original football graphics for Cleveland, Green Bay, Dallas and Michigan supporters. Here is...&quot;
+        &quot;meta description&quot;: &quot;Gridiron Locker is an independent fan-apparel studio making original football graphics for Cleveland, Green Bay, Dallas and Michigan supporters. Here is...&quot;
       },
       &quot;at&quot;: &quot;2026-10-26T20:17:46Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-24e7ced964&quot;,
       &quot;path&quot;: &quot;/about/&quot;,
-      &quot;type&quot;: &quot;description_too_long&quot;
+      &quot;type&quot;: &quot;description too long&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Limited Edition Cleveland Football Beware of the Dawgs Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Limited Edition Cleveland Football Beware of the Dawgs Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-1775ef650b&quot;,
       &quot;path&quot;: &quot;/shop/limited-edition-cleveland-football-beware-of-the-dawgs/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;The Packers Make Me Drink Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;The Packers Make Me Drink Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-7af0ee7ab7&quot;,
       &quot;path&quot;: &quot;/shop/limited-edition-grb2/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Dallas Football Star Lightning Vintage Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Dallas Football Star Lightning Vintage Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-352282ae72&quot;,
       &quot;path&quot;: &quot;/shop/dallas-football-vintage-style-tee/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Dallas Football 1960 Helmet Vintage Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Dallas Football 1960 Helmet Vintage Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-87f3056a5e&quot;,
       &quot;path&quot;: &quot;/shop/dallas-football-vintage-athletic-style-f/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Jordan Love 10 Flag Number Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Jordan Love 10 Flag Number Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-1d024b5545&quot;,
       &quot;path&quot;: &quot;/shop/limited-edition-grb36/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Limited Edition Cleveland Football: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Limited Edition Cleveland Football: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-077fc7c537&quot;,
       &quot;path&quot;: &quot;/shop/limited-edition-cleveland-football/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Fan Trend Index: football fan page. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Fan Trend Index: football fan page. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-33575ff17b&quot;,
       &quot;path&quot;: &quot;/fan-trend-index/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Sunday Funday Green Bay Bars Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Sunday Funday Green Bay Bars Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-2ac0d8913d&quot;,
       &quot;path&quot;: &quot;/shop/limited-edition-grb20/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Packers Victory Monday Green Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Packers Victory Monday Green Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-0d94e1e1b7&quot;,
       &quot;path&quot;: &quot;/shop/limited-edition-grb23/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Dawg Life: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Dawg Life: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-01b883bc65&quot;,
       &quot;path&quot;: &quot;/shop/dawg-life/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Doomsday Defense Dallas Football Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
+        &quot;meta description&quot;: &quot;Doomsday Defense Dallas Football Shirt: fan-made football design. Printed after you order, shipped worldwide.&quot;
       },
       &quot;at&quot;: &quot;2026-10-29T21:47:59Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: null
+        &quot;meta description&quot;: null
       },
       &quot;id&quot;: &quot;seo-b0410bb0e6&quot;,
       &quot;path&quot;: &quot;/shop/doomsday-defense-tee/&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
@@ -563,33 +563,33 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
         ]
       },
       &quot;id&quot;: &quot;seo-kwrewrite-20261029&quot;,
-      &quot;note&quot;: &quot;Product meta descriptions now come from the keyword-map generator (src/landing.py + data/seo/product_keywords.json) after the 100% catalogue rewrite; the 11 auto weak_ctr_description overrides carried pre-rewrite copy. Approved description_too_long trims (/, /2026-season/, /about/) kept verbatim.&quot;,
+      &quot;note&quot;: &quot;Product meta descriptions now come from the keyword-map generator (src/landing.py + data/seo/product keywords.json) after the 100% catalogue rewrite; the 11 auto weak ctr description overrides carried pre-rewrite copy. Approved description too long trims (/, /2026-season/, /about/) kept verbatim.&quot;,
       &quot;path&quot;: &quot;*&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description_retired&quot;
+      &quot;type&quot;: &quot;weak ctr description retired&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;&lt;13 weak-CTR copy rewrites; per-path entries in pages[], change_id seo-weakctr-20261108&gt;&quot;
+        &quot;meta description&quot;: &quot;&lt;13 weak-CTR copy rewrites; per-path entries in pages[], change id seo-weakctr-20261108&gt;&quot;
       },
       &quot;at&quot;: &quot;2026-11-08T22:40:00Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: &quot;&lt;generator defaults; GSC 0-click snippets&gt;&quot;
+        &quot;meta description&quot;: &quot;&lt;generator defaults; GSC 0-click snippets&gt;&quot;
       },
       &quot;id&quot;: &quot;seo-weakctr-20261108&quot;,
       &quot;path&quot;: &quot;*&quot;,
-      &quot;type&quot;: &quot;weak_ctr_description&quot;
+      &quot;type&quot;: &quot;weak ctr description&quot;
     },
     {
       &quot;after&quot;: {
-        &quot;meta_description&quot;: &quot;Fan-made football tees, hoodies and gear across 4 team collections: Cleveland, Green Bay, Dallas and Michigan. 95 original designs, sizes S-5XL, printed...&quot;
+        &quot;meta description&quot;: &quot;Fan-made football tees, hoodies and gear across 4 team collections: Cleveland, Green Bay, Dallas and Michigan. 95 original designs, sizes S-5XL, printed...&quot;
       },
       &quot;at&quot;: &quot;2026-11-08T22:40:00Z&quot;,
       &quot;before&quot;: {
-        &quot;meta_description&quot;: &quot;Fan-made football tees, hoodies and gear across 4 team collections: Cleveland, Green Bay, Dallas and Michigan. 96 original designs, sizes S-5XL, printed...&quot;
+        &quot;meta description&quot;: &quot;Fan-made football tees, hoodies and gear across 4 team collections: Cleveland, Green Bay, Dallas and Michigan. 96 original designs, sizes S-5XL, printed...&quot;
       },
       &quot;id&quot;: &quot;seo-countfix-20261108&quot;,
       &quot;path&quot;: &quot;/&quot;,
-      &quot;type&quot;: &quot;stale_fact_fix&quot;
+      &quot;type&quot;: &quot;stale fact fix&quot;
     },
     {
       &quot;after&quot;: {
@@ -602,8 +602,8 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <section id="gsc" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
   <div class="card" style="margin-top:0">
    <h2>GSC export</h2>
-   <p class="small">57 row(s) present — engine uses them for &lt;span class=kbd&gt;weak_ctr_title&lt;/span&gt; detection.</p>
-   <p class="muted small">File: <code>data/seo/gsc_export.json</code> · rows 57</p>
+   <p class="small">57 row(s) present - engine uses them for &lt;span class=kbd&gt;weak ctr title&lt;/span&gt; detection.</p>
+   <p class="muted small">File: <code>data/seo/gsc export.json</code> · rows 57</p>
    <pre style="margin-top:8px">{
   &quot;rows&quot;: [
     {
@@ -649,11 +649,11 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
       &quot;position&quot;: 7.0
     }
   ],
-  &quot;_truncated&quot;: &quot;... +51 rows&quot;,
-  &quot;schema_version&quot;: 1,
+  &quot; truncated&quot;: &quot;... +51 rows&quot;,
+  &quot;schema version&quot;: 1,
   &quot;updated&quot;: &quot;2026-12-02T20:27:48Z&quot;,
-  &quot;source&quot;: &quot;Imported by seo_engine.import_gsc from a Search Console Performance CSV export. rows[] are page-level aggregates (clicks, impressions, ctr as decimal fraction, position). The export&#x27;s &#x27;Top queries&#x27; table has no page attribution, so query-level aggregates live under &#x27;queries&#x27; and are never attached to a page. All numbers are copied verbatim.&quot;,
-  &quot;contract&quot;: &quot;Each row: page (absolute URL), optional query, clicks, impressions, ctr, position. Used by seo_engine.audit for weak-CTR detection and by seo_engine.content for content-gap proposals.&quot;,
+  &quot;source&quot;: &quot;Imported by seo engine.import gsc from a Search Console Performance CSV export. rows[] are page-level aggregates (clicks, impressions, ctr as decimal fraction, position). The export&#x27;s &#x27;Top queries&#x27; table has no page attribution, so query-level aggregates live under &#x27;queries&#x27; and are never attached to a page. All numbers are copied verbatim.&quot;,
+  &quot;contract&quot;: &quot;Each row: page (absolute URL), optional query, clicks, impressions, ctr, position. Used by seo engine.audit for weak-CTR detection and by seo engine.content for content-gap proposals.&quot;,
   &quot;queries&quot;: [
     {
       &quot;query&quot;: &quot;gridiron cap locker&quot;,
@@ -764,20 +764,20 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
       &quot;query&quot;: &quot;cleveland browns</pre>
    <p class="small muted">Real CTR / impressions are only shown when this file has rows. Without it the engine still audits titles / descriptions / canonical / OG.</p>
   </div>
-  <div class="card" style="margin-top:0"><h2>Page indexing</h2><p class="small">Latest (2026-10-23): <strong>78</strong> indexed / <strong>94</strong> not indexed (from 12 indexed / 132 not indexed on 2026-09-04).</p><table><tr><th>Reason</th><th>Source</th><th>Validation</th><th class="num">Pages</th></tr><tr><td class="small">Alternate page with proper canonical tag</td><td class="small muted">Website</td><td class="small">Started</td><td class="num">17</td></tr><tr><td class="small">Not found (404)</td><td class="small muted">Website</td><td class="small">Started</td><td class="num">2</td></tr><tr><td class="small">Discovered - currently not indexed</td><td class="small muted">Google systems</td><td class="small">Started</td><td class="num">73</td></tr><tr><td class="small">Crawled - currently not indexed</td><td class="small muted">Google systems</td><td class="small">Started</td><td class="num">2</td></tr><tr><td class="small">Duplicate, Google chose different canonical than user</td><td class="small muted">Google systems</td><td class="small">Passed</td><td class="num">0</td></tr></table><p class="small muted">No non-critical issues. File: <code>data/seo/gsc_indexing.json</code> — Search Console "Page indexing" export, copied verbatim by <code>seo_engine.import_gsc</code>.</p></div>
+  <div class="card" style="margin-top:0"><h2>Page indexing</h2><p class="small">Latest (2026-10-23): <strong>78</strong> indexed / <strong>94</strong> not indexed (from 12 indexed / 132 not indexed on 2026-09-04).</p><table><tr><th>Reason</th><th>Source</th><th>Validation</th><th class="num">Pages</th></tr><tr><td class="small">Alternate page with proper canonical tag</td><td class="small muted">Website</td><td class="small">Started</td><td class="num">17</td></tr><tr><td class="small">Not found (404)</td><td class="small muted">Website</td><td class="small">Started</td><td class="num">2</td></tr><tr><td class="small">Discovered - currently not indexed</td><td class="small muted">Google systems</td><td class="small">Started</td><td class="num">73</td></tr><tr><td class="small">Crawled - currently not indexed</td><td class="small muted">Google systems</td><td class="small">Started</td><td class="num">2</td></tr><tr><td class="small">Duplicate, Google chose different canonical than user</td><td class="small muted">Google systems</td><td class="small">Passed</td><td class="num">0</td></tr></table><p class="small muted">No non-critical issues. File: <code>data/seo/gsc indexing.json</code> - Search Console "Page indexing" export, copied verbatim by <code>seo engine.import gsc</code>.</p></div>
   <div class="card" style="margin-top:0">
    <h2>Learning loop</h2>
    <p class="small">Verifications recorded after each <code>apply --commit</code> + rebuild via <code>verify --record</code>. Compounds over time; without real GSC it stays small on purpose. Outcomes are operator-supplied GSC before/after rows keyed by change.</p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>When</th><th>Overrides</th><th>Pass</th><th>Fail</th><th>Missing</th></tr></thead>
-    <tbody><tr><td colspan="5" class="muted small">No verifications yet — run <code>python3 -m seo_engine verify --record</code> after a rebuild to record pass/fail.</td></tr></tbody>
+    <tbody><tr><td colspan="5" class="muted small">No verifications yet - run <code>python3 -m seo engine verify --record</code> after a rebuild to record pass/fail.</td></tr></tbody>
    </table>
    </div>
-   <p class="small muted" style="margin-top:10px">Tracked outcomes: 0 · Memory file: <code>data/seo/learning_memory.json</code> · Last updated —</p>
-   <details><summary>Raw learning_memory.json</summary><pre>{
-  &quot;schema_version&quot;: 1,
-  &quot;last_updated&quot;: null,
+   <p class="small muted" style="margin-top:10px">Tracked outcomes: 0 · Memory file: <code>data/seo/learning memory.json</code> · Last updated - </p>
+   <details><summary>Raw learning memory.json</summary><pre>{
+  &quot;schema version&quot;: 1,
+  &quot;last updated&quot;: null,
   &quot;purpose&quot;: &quot;Measured outcomes of SEO Engine changes. Only verification results and operator-supplied GSC before/after rows. Never invent traffic numbers.&quot;,
   &quot;verifications&quot;: [],
   &quot;outcomes&quot;: []
@@ -788,86 +788,86 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <section>
   <div class="card">
    <h2>Content opportunities <span class="muted" style="font-weight:600">· PR-only · 3</span></h2>
-   <p class="muted small">Seed concepts (from radar) + GSC gaps. Producing any page still needs a guide/collective rewrite PR — no thin intent pages. Policy: <em>No mass fan-intent pages. /search/ already consolidates ?q/?t/?g/?st=.; No new product URL for a slug that already has one.; No player-face / surname-on-chest / jersey-number / team-logo suggestions.</em></p>
+   <p class="muted small">Seed concepts (from radar) + GSC gaps. Producing any page still needs a guide/collective rewrite PR - no thin intent pages. Policy: <em>No mass fan-intent pages. /search/ already consolidates ?q/?t/?g/?st=.; No new product URL for a slug that already has one.; No player-face / surname-on-chest / jersey-number / team-logo suggestions.</em></p>
    <div style="overflow:auto">
    <table>
     <thead><tr><th>Opportunity</th><th>Path</th><th>Hint</th><th>Emerging language</th></tr></thead>
-    <tbody><tr><td><span class="badge m-pr">HIGH</span> <span class="kbd" style="margin-left:6px">SECOND ACT</span></td><td><code class="small">/michigan-wolverines-shirts/</code></td><td class="small">Differentiate PDP metadata for Second Act / Year Two angle</td><td class="small muted">second act shirt, bryce underwood second act tee, michigan second act apparel</td></tr><tr><td><span class="badge m-pr">HIGH</span> <span class="kbd" style="margin-left:6px">QB1 BATTLE</span></td><td><code class="small">/cleveland-browns-shirts/</code></td><td class="small">Optimize metadata for QB1 / expiration-date co-search on existing slogan tees</td><td class="small muted">browns qb1 shirt, shedeur sanders browns shirt, let him rip browns shirt</td></tr><tr><td><span class="badge m-pr">MEDIUM</span> <span class="kbd" style="margin-left:6px">NEW ERA — MONKEN</span></td><td><code class="small">/cleveland-browns-shirts/</code></td><td class="small">Monitor only until volume clears WATCH→EMERGING</td><td class="small muted">new era browns shirt, todd monken browns tee, browns new era dawgpound</td></tr></tbody>
+    <tbody><tr><td><span class="badge m-pr">HIGH</span> <span class="kbd" style="margin-left:6px">SECOND ACT</span></td><td><code class="small">/michigan-wolverines-shirts/</code></td><td class="small">Differentiate PDP metadata for Second Act / Year Two angle</td><td class="small muted">second act shirt, bryce underwood second act tee, michigan second act apparel</td></tr><tr><td><span class="badge m-pr">HIGH</span> <span class="kbd" style="margin-left:6px">QB1 BATTLE</span></td><td><code class="small">/cleveland-browns-shirts/</code></td><td class="small">Optimize metadata for QB1 / expiration-date co-search on existing slogan tees</td><td class="small muted">browns qb1 shirt, shedeur sanders browns shirt, let him rip browns shirt</td></tr><tr><td><span class="badge m-pr">MEDIUM</span> <span class="kbd" style="margin-left:6px">NEW ERA - MONKEN</span></td><td><code class="small">/cleveland-browns-shirts/</code></td><td class="small">Monitor only until volume clears WATCH→EMERGING</td><td class="small muted">new era browns shirt, todd monken browns tee, browns new era dawgpound</td></tr></tbody>
    </table>
    </div>
    <details><summary>Full policy notes + raw opportunities</summary>
-    <ul><li class='small'><code class='muted'>No mass fan-intent pages. /search/ already consolidates ?q/?t/?g/?st=.</code></li><li class='small'><code class='muted'>No new product URL for a slug that already has one.</code></li><li class='small'><code class='muted'>No player-face / surname-on-chest / jersey-number / team-logo suggestions.</code></li><li class='small'><code class='muted'>Articles land via src/ guides after approval — never hand-copied into site/.</code></li><li class='small'><code class='muted'>Live catalogue slugs available for product links: 97.</code></li><li class='small'><code class='muted'>Existing guides: [&#x27;/guides/&#x27;, &#x27;/guides/2026-week-1-shirts/&#x27;, &#x27;/guides/cleveland-browns-shirts-buying-guide/&#x27;, &#x27;/guides/dallas-cowboys-gift-ideas/&#x27;, &#x27;/guides/dallas-cowboys-shirts-buying-guide/&#x27;, &#x27;/guides/football-fan-gift-guide-2026/&#x27;, &#x27;/guides/gifts-for-cleveland-browns-fans/&#x27;, &#x27;/guides/green-bay-packers-gift-ideas/&#x27;, &#x27;/guides/green-bay-packers-shirts-buying-guide/&#x27;, &#x27;/guides/michigan-second-act-shirts/&#x27;, &#x27;/guides/michigan-vs-everybody-shirts/&#x27;, &#x27;/guides/michigan-wolverines-gift-ideas/&#x27;, &#x27;/guides/michigan-wolverines-shirts-buying-guide/&#x27;].</code></li></ul>
+    <ul><li class='small'><code class='muted'>No mass fan-intent pages. /search/ already consolidates ?q/?t/?g/?st=.</code></li><li class='small'><code class='muted'>No new product URL for a slug that already has one.</code></li><li class='small'><code class='muted'>No player-face / surname-on-chest / jersey-number / team-logo suggestions.</code></li><li class='small'><code class='muted'>Articles land via src/ guides after approval - never hand-copied into site/.</code></li><li class='small'><code class='muted'>Live catalogue slugs available for product links: 97.</code></li><li class='small'><code class='muted'>Existing guides: [&#x27;/guides/&#x27;, &#x27;/guides/2026-week-1-shirts/&#x27;, &#x27;/guides/cleveland-browns-shirts-buying-guide/&#x27;, &#x27;/guides/dallas-cowboys-gift-ideas/&#x27;, &#x27;/guides/dallas-cowboys-shirts-buying-guide/&#x27;, &#x27;/guides/football-fan-gift-guide-2026/&#x27;, &#x27;/guides/gifts-for-cleveland-browns-fans/&#x27;, &#x27;/guides/green-bay-packers-gift-ideas/&#x27;, &#x27;/guides/green-bay-packers-shirts-buying-guide/&#x27;, &#x27;/guides/michigan-second-act-shirts/&#x27;, &#x27;/guides/michigan-vs-everybody-shirts/&#x27;, &#x27;/guides/michigan-wolverines-gift-ideas/&#x27;, &#x27;/guides/michigan-wolverines-shirts-buying-guide/&#x27;].</code></li></ul>
     <pre>{
-  &quot;generated_at&quot;: &quot;2026-12-02T20:40:48Z&quot;,
-  &quot;engine&quot;: &quot;seo_engine.content&quot;,
+  &quot;generated at&quot;: &quot;2026-12-02T21:09:37Z&quot;,
+  &quot;engine&quot;: &quot;seo engine.content&quot;,
   &quot;domain&quot;: &quot;https://gridironlocker.store&quot;,
-  &quot;opportunity_count&quot;: 3,
+  &quot;opportunity count&quot;: 3,
   &quot;opportunities&quot;: [
     {
-      &quot;kind&quot;: &quot;seed_opportunity&quot;,
+      &quot;kind&quot;: &quot;seed opportunity&quot;,
       &quot;mode&quot;: &quot;PR&quot;,
       &quot;opportunity&quot;: &quot;SECOND ACT&quot;,
       &quot;team&quot;: &quot;michigan&quot;,
       &quot;path&quot;: &quot;/michigan-wolverines-shirts/&quot;,
       &quot;priority&quot;: &quot;HIGH&quot;,
-      &quot;emerging_language&quot;: [
+      &quot;emerging language&quot;: [
         &quot;second act shirt&quot;,
         &quot;bryce underwood second act tee&quot;,
         &quot;michigan second act apparel&quot;
       ],
-      &quot;landing_hint&quot;: &quot;Differentiate PDP metadata for Second Act / Year Two angle&quot;,
-      &quot;content_hint&quot;: &quot;Editorial: &#x27;What fans mean when they say Second Act&#x27; — only if catalogue still carries a matching design&quot;,
+      &quot;landing hint&quot;: &quot;Differentiate PDP metadata for Second Act / Year Two angle&quot;,
+      &quot;content hint&quot;: &quot;Editorial: &#x27;What fans mean when they say Second Act&#x27; - only if catalogue still carries a matching design&quot;,
       &quot;caution&quot;: null,
-      &quot;status&quot;: &quot;proposal_only&quot;,
+      &quot;status&quot;: &quot;proposal only&quot;,
       &quot;reason&quot;: &quot;Seed opportunity from radar SEO module. Requires human review before any page or metadata rewrite.&quot;
     },
     {
-      &quot;kind&quot;: &quot;seed_opportunity&quot;,
+      &quot;kind&quot;: &quot;seed opportunity&quot;,
       &quot;mode&quot;: &quot;PR&quot;,
       &quot;opportunity&quot;: &quot;QB1 BATTLE&quot;,
       &quot;team&quot;: &quot;cleveland-browns&quot;,
       &quot;path&quot;: &quot;/cleveland-browns-shirts/&quot;,
       &quot;priority&quot;: &quot;HIGH&quot;,
-      &quot;emerging_language&quot;: [
+      &quot;emerging language&quot;: [
         &quot;browns qb1 shirt&quot;,
         &quot;shedeur sanders browns shirt&quot;,
         &quot;let him rip browns shirt&quot;
       ],
-      &quot;landing_hint&quot;: &quot;Optimize metadata for QB1 / expiration-date co-search on existing slogan tees&quot;,
-      &quot;content_hint&quot;: &quot;Guide addendum: &#x27;Browns QB1 shirts — what each design says&#x27; (buying-guide extension, not a thin page). Slogan-only; no player-number art.&quot;,
+      &quot;landing hint&quot;: &quot;Optimize metadata for QB1 / expiration-date co-search on existing slogan tees&quot;,
+      &quot;content hint&quot;: &quot;Guide addendum: &#x27;Browns QB1 shirts - what each design says&#x27; (buying-guide extension, not a thin page). Slogan-only; no player-number art.&quot;,
       &quot;caution&quot;: &quot;Avoid player-number designs per house rule (slogan only for QB slot)&quot;,
-      &quot;status&quot;: &quot;proposal_only&quot;,
+      &quot;status&quot;: &quot;proposal only&quot;,
       &quot;reason&quot;: &quot;Seed opportunity from radar SEO module. Requires human review before any page or metadata rewrite.&quot;
     },
     {
-      &quot;kind&quot;: &quot;seed_opportunity&quot;,
+      &quot;kind&quot;: &quot;seed opportunity&quot;,
       &quot;mode&quot;: &quot;PR&quot;,
-      &quot;opportunity&quot;: &quot;NEW ERA — MONKEN&quot;,
+      &quot;opportunity&quot;: &quot;NEW ERA - MONKEN&quot;,
       &quot;team&quot;: &quot;cleveland-browns&quot;,
       &quot;path&quot;: &quot;/cleveland-browns-shirts/&quot;,
       &quot;priority&quot;: &quot;MEDIUM&quot;,
-      &quot;emerging_language&quot;: [
+      &quot;emerging language&quot;: [
         &quot;new era browns shirt&quot;,
         &quot;todd monken browns tee&quot;,
         &quot;browns new era dawgpound&quot;
       ],
-      &quot;landing_hint&quot;: &quot;Monitor only until volume clears WATCH→EMERGING&quot;,
-      &quot;content_hint&quot;: &quot;No separate page until demand threshold clears&quot;,
+      &quot;landing hint&quot;: &quot;Monitor only until volume clears WATCH→EMERGING&quot;,
+      &quot;content hint&quot;: &quot;No separate page until demand threshold clears&quot;,
       &quot;caution&quot;: null,
-      &quot;status&quot;: &quot;proposal_only&quot;,
+      &quot;status&quot;: &quot;proposal only&quot;,
       &quot;reason&quot;: &quot;Seed opportunity from radar SEO module. Requires human review before any page or metadata rewrite.&quot;
     }
   ],
-  &quot;policy_notes&quot;: [
+  &quot;policy notes&quot;: [
     &quot;No mass fan-intent pages. /search/ already consolidates ?q/?t/?g/?st=.&quot;,
     &quot;No new product URL for a slug that already has one.&quot;,
     &quot;No player-face / surname-on-chest / jersey-number / team-logo suggestions.&quot;,
-    &quot;Articles land via src/ guides after approval — never hand-copied into site/.&quot;,
+    &quot;Articles land via src/ guides after approval - never hand-copied into site/.&quot;,
     &quot;Live catalogue slugs available for product links: 97.&quot;,
     &quot;Existing guides: [&#x27;/guides/&#x27;, &#x27;/guides/2026-week-1-shirts/&#x27;, &#x27;/guides/cleveland-browns-shirts-buying-guide/&#x27;, &#x27;/guides/dallas-cowboys-gift-ideas/&#x27;, &#x27;/guides/dallas-cowboys-shirts-buying-guide/&#x27;, &#x27;/guides/football-fan-gift-guide-2026/&#x27;, &#x27;/guides/gifts-for-cleveland-browns-fans/&#x27;, &#x27;/guides/green-bay-packers-gift-ideas/&#x27;, &#x27;/guides/green-bay-packers-shirts-buying-guide/&#x27;, &#x27;/guides/michigan-second-act-shirts/&#x27;, &#x27;/guides/michigan-vs-everybody-shirts/&#x27;, &#x27;/guides/michigan-wolverines-gift-ideas/&#x27;, &#x27;/guides/michigan-wolverines-shirts-buying-guide/&#x27;].&quot;
   ],
-  &quot;catalogue_count&quot;: 97,
-  &quot;guide_count&quot;: 13
+  &quot;catalogue count&quot;: 97,
+  &quot;guide count&quot;: 13
 }</pre>
    </details>
   </div>
@@ -876,16 +876,16 @@ pre{overflow:auto;max-height:420px;font-size:.70rem;color:var(--mut2);white-spac
  <section>
   <div class="card" style="border-color:rgba(114,224,186,.28)">
    <h2 style="color:var(--green)">How to run</h2>
-   <p class="small"><code class="kbd">python3 -m seo_engine run</code> — report-only full loop (safe default). Add <code class="kbd">--commit</code> to let AUTO write <code>overrides.json</code>.</p>
-   <p class="small"><code class="kbd">python3 -m seo_engine audit --save</code> · <code class="kbd">python3 -m seo_engine decide --save</code> · <code class="kbd">python3 -m seo_engine apply</code> (dry) · <code class="kbd">python3 -m seo_engine apply --commit</code> (writes)</p>
-   <p class="small"><code class="kbd">python3 src/build.py</code> — materialise overrides into HTML · <code class="kbd">python3 -m seo_engine verify --record</code> · <code class="kbd">python3 qa_audit.py</code> must stay <b>TOTAL: 0</b></p>
-   <p class="small muted">Do not hand-edit <code>site/</code> for SEO content — see AGENTS.md §3.3. Overrides go through <code>data/seo/overrides.json</code> + rebuild.</p>
+   <p class="small"><code class="kbd">python3 -m seo engine run</code> - report-only full loop (safe default). Add <code class="kbd">--commit</code> to let AUTO write <code>overrides.json</code>.</p>
+   <p class="small"><code class="kbd">python3 -m seo engine audit --save</code> · <code class="kbd">python3 -m seo engine decide --save</code> · <code class="kbd">python3 -m seo engine apply</code> (dry) · <code class="kbd">python3 -m seo engine apply --commit</code> (writes)</p>
+   <p class="small"><code class="kbd">python3 src/build.py</code> - materialise overrides into HTML · <code class="kbd">python3 -m seo engine verify --record</code> · <code class="kbd">python3 qa audit.py</code> must stay <b>TOTAL: 0</b></p>
+   <p class="small muted">Do not hand-edit <code>site/</code> for SEO content - see AGENTS.md §3.3. Overrides go through <code>data/seo/overrides.json</code> + rebuild.</p>
   </div>
  </section>
 </main>
 
 <footer class="foot"><div class="wrap">
-  <span>SEO Engine dashboard · ops/seo · noindex · robots Disallow: /ops/ · <span class="mono">2026-12-02T20:40:48Z</span> · <a href="../index.html">Ops Index</a></span>
+  <span>SEO Engine dashboard · ops/seo · noindex · robots Disallow: /ops/ · <span class="mono">2026-12-02T21:09:37Z</span> · <a href="../index.html">Ops Index</a></span>
   <span class="muted">Audit verdict: <b style="color:var(--orange)">3 finding(s)</b> · AUTO 2 · PR 0 · HUMAN 0 · <a href="https://github.com/gridironlocker/gridiron-locker/blob/main/seo_engine/README.md">README</a></span>
 </div></footer>
 </body>

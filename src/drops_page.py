@@ -175,7 +175,7 @@ def page_drops_html(collections, order, model_lookup):
   <div class="stat"><b>Updated {esc(generated)}</b><span>From real team news</span></div>
 </div>
 
-<h2 style="margin:28px 0 12px">Live Drops &mdash; {esc(generated)}</h2>
+<h2 style="margin:28px 0 12px">Live Drops  -  {esc(generated)}</h2>
 <div class="grid" id="dropsGrid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">
 {cards_html}
 </div>
