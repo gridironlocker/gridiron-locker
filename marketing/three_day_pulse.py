@@ -385,6 +385,20 @@ def main() -> None:
             while copy["hook_template"] in used_hooks and attempts < 6:
                 attempts += 1
                 copy = copy_pack(product, trend, date.isoformat(), len(selected) + attempts, used_angles)
+            if copy["hook_template"] in used_hooks:
+                # The retry window can exhaust with all three templates of the
+                # row's angle already used. Draw the spare from the full set so
+                # a pulse row can never repeat a hook
+                # (test_creative_is_distinct_per_row).
+                spare = [t for pool in HOOK_TEMPLATES.values() for t in pool
+                         if t not in used_hooks]
+                if spare:
+                    template = spare[0]
+                    label = clean(product.get("collection_label"))
+                    line = (f"\u201c{design_line(product)}\u201d on a "
+                            f"{product_line(product)}.")
+                    copy["hook_template"] = template
+                    copy["hook"] = template.format(team=label, line=line)
             used_angles.add(copy["angle"])
             used_hooks.add(copy["hook_template"])
             selected.append({
