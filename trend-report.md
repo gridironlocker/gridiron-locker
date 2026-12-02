@@ -1,18 +1,18 @@
 # Hunt Report - 2026-12-02
 
-Generated: 2026-12-02 22:45 UTC by src/hunter_intelligence.py
+Generated: 2026-12-02 22:49 UTC by src/hunter_intelligence.py
 
-Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 1 · ACTION 2 · HEADLINE 6
+Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 2 · ACTION 2 · HEADLINE 2
 
 Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); x not_configured (Set X_BEARER_TOKEN to use the official X recent-search API.); facebook not_configured (Set META_PAGE_ID and META_PAGE_ACCESS_TOKEN for the official Meta Page feed API.)
 
 ## What to do right now
 
-**Post the Go Blue: The Big House identity angle for Michigan Wolverines on X (@gridironlocker1 first) now with M Vs. Everybody Michigan Wolverines Shirt - 79% confidence, ACTION.**
+**Post the Go Blue: The Big House identity angle for Michigan Wolverines on X (@gridironlocker1 first) now with M Vs. Everybody Michigan Wolverines Shirt - 78% confidence, ACTION.**
 
 - Product: M Vs. Everybody Michigan Wolverines Shirt https://gridironlocker.shop/m-vs-everybody?collectionId=YYMlCmwgKG__&color=GILDAN-NAVY&productId=6aa1e7c8047e2b3b0d59e904
 - Platform: X (@gridironlocker1 first) · Timing: now
-- Confidence: 79% (ACTION) · 🟢 READY
+- Confidence: 78% (ACTION) · 🟢 READY
 - Campaign: M VS EVERYBODY — Go Blue
 - Creative: Big House crowd shot + 'M vs Everybody'. Gifting angle, not gameday angle - it converts outside the season too.
 - Why: The evergreen identity buy - Michigan fans gift Go Blue apparel year round, and it does not depend on a result.
@@ -20,11 +20,11 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 ## Opportunities (SIGNAL and above)
 
 ### 1. Go Blue: The Big House identity - Michigan Wolverines
-- Level: ACTION · Confidence: 79% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Level: ACTION · Confidence: 78% · 🟢 READY (matched design, posting window open, evidence under 12 h)
 - Fan signal: "Michigan football recruiting: TE Christian Hanshaw signs with Wolverines" - Yahoo Sports (1 h ago)
-- Evidence: 6 reaction items (6.0 weighted) · 6 outlets · 1 utility listings excluded · 0 fan posts
-- Phrase velocity: ↑ 200% / 240 min (3 vs 1)
-- Sentiment: pride - 'pride' on 6/6 lexicon hits across 6 item(s)
+- Evidence: 7 reaction items (7.0 weighted) · 6 outlets · 1 utility listings excluded · 0 fan posts
+- Phrase velocity: ↑ 50% / 240 min (3 vs 2)
+- Sentiment: pride - 'pride' on 7/7 lexicon hits across 7 item(s)
 - Game state: result coverage in the last 30 h (1 item(s))
 - Commercial: exact - M Vs. Everybody Michigan Wolverines Shirt $23.00 (sellable) - M VS EVERYBODY — Go Blue
 - Why fans care: The evergreen identity buy - Michigan fans gift Go Blue apparel year round, and it does not depend on a result.
@@ -35,14 +35,14 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
   - Michigan football recruiting: TE Christian Hanshaw signs with Wolverines - Yahoo Sports - google_news (1 h ago) https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzNqU2pTQzZsWG5YQzdvSDdfNnNLQUJ1YUxhRTd2TkRMbnotMm5PMlVfVXF3azg0RzRvQU8zeklEMDhaa2VhYW82a1lKbVVURExERXJWUmFpRXJyaHRGWk9uSVFxN2xoVF9KeURBNHJjTmhGdVplT2FXRmVPSl9NelBpdnlYTER1amVsbkFfUmUzMmlNdkdsdVdBWGxhZDNWN0NOTU9YdmNJR0U?oc=5
   - Michigan football recruiting: Kamden Lopati signs with Wolverines - Miami Herald - google_news (2 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idzhIX0dncFVhME1ZVnJMTG1WbXRqcVplNHg2T1pGTmJPOVBJZDVyY0FKZUk1ZnQwR2plb1E0eE55T3JjMnpvbW5DLWhfWHMtY1dFQWUyWk9XcUlrbm8tejdDbFBJZGs?oc=5
   - Michigan football recruiting: WR Quentin Burrell signs with Wolverines - Centre Daily Times - google_news (4 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwR05IandMVkRCczdsRnIwMm1HYjY5QXRfWEJ3RHQtaXZHYWM5dGNjVGFzejU4aFQxbll4N0NFZjhJSWNQSHIzLWp2MGd1X0wzNkFRWkdjYVVZWFZ3UkRhaVBpMmRnbEk?oc=5
-  - Princeton 4-star Monsanna Torbert signs with Michigan Wolverines - Cincinnati Enquirer - google_news (5 h ago) https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajhFaW1KWDdlN19QQnRyM0pMLU5CY1VQUDdlVl9lNUJPNnNqdHdkdnFrWjBGX1dFc19EcDVlMEF6Z1hSTkFocWZMa1ZZZUNaMmR5R1VXc21zNTg0VzF0MUxUMTZqNFUtc0V4eEEzN2tBOTczeWFIUkVkcGtHclJzbkZNQ2xNeTVJUHdrUmhvM3NGMFBTeTFRb0xrRnZocEsxWWNkMHpXZGhHSk55b1JEenY5bEdCaUdJdU5CbGhxTGl3c244T1lhbEQwUWdIQTRNWFltN0NEalhHTnRtQ3RF?oc=5
+  - Michigan's Trev Alberts Hiring Process Raises More Alarm Bells Regarding Wolverines - Yahoo Sports - google_news (5 h ago) https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3l5NEV0ZURmSG1lRFI5TF9kTE9jbS15WGlvU3pGOFNzZWwweGpGTTYzSVFlNUpCMDg4THpVTlNhbkVvX21JOFRZR0haWlJiUnVacm80QnFwd0w4aXlhZ3hDa2lmeXVZY280NTA3Tlc0cnFSaDNNRmRWUFo0ZmkzMGdYYldVRnd4blc1X3NHczBQREpNSzVFcFczNFhJMWpBOFpr?oc=5
 
 ### 2. Recruiting: the class built around QB19 - Michigan Wolverines
-- Level: ACTION · Confidence: 78% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "Michigan State football transfer portal tracker: U-M game hero leaving" - Detroit Free Press (22 h ago)
-- Evidence: 10 reaction items (10.0 weighted) · 8 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: ↑ 67% / 240 min (5 vs 3)
-- Sentiment: pride - 'pride' on 3/4 lexicon hits across 10 item(s)
+- Level: ACTION · Confidence: 75% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Fan signal: "2027 Michigan Football Recruiting Class: Offensive Superlatives" - Sports Illustrated (49 min ago)
+- Evidence: 11 reaction items (11.0 weighted) · 8 outlets · 0 utility listings excluded · 0 fan posts
+- Phrase velocity: → 0% / 60 min (1 vs 1)
+- Sentiment: pride - 'pride' on 3/5 lexicon hits across 11 item(s)
 - Game state: result coverage in the last 30 h (1 item(s))
 - Commercial: campaign - Second Act QB19 Vintage Michigan Wolverines Shirt $23.00 (sellable) - SECOND ACT — the class behind QB19
 - Why fans care: Michigan fans treat recruiting as programme news. It is the one demand that runs all year, including the weeks with no game.
@@ -50,21 +50,21 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Action: Threads - alternate angle (+20 min)
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
 - Action: Pinterest - keyword pin of the matched design (+2 h)
+  - 2027 Michigan Football Recruiting Class: Offensive Superlatives - Sports Illustrated - google_news (49 min ago) https://news.google.com/rss/articles/CBMirwFBVV95cUxNS3duUlRMdzU3bldGcnVtU1JMb2MyZzVwTmxoVDNTTmNKTWgtdWR6bWdBdEhiMHBYTm9zYXZwQ3VFOC0tMkhXT2ptX3c3WjZRaDhaQmtuNDk2bWg3dTZDRFBfX0VRa1FiYlhmRDh0Y3pLZE9SOFdHLURrQVBGVlUzUzBHWU82eS0zRmRwV0VmQTZURVBUdUVEeVNBZjdDd0VhVmJoZ280MzN1dUliUlV3?oc=5
   - Michigan football recruiting: TE Christian Hanshaw signs with Wolverines - Yahoo Sports - google_news (1 h ago) https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzNqU2pTQzZsWG5YQzdvSDdfNnNLQUJ1YUxhRTd2TkRMbnotMm5PMlVfVXF3azg0RzRvQU8zeklEMDhaa2VhYW82a1lKbVVURExERXJWUmFpRXJyaHRGWk9uSVFxN2xoVF9KeURBNHJjTmhGdVplT2FXRmVPSl9NelBpdnlYTER1amVsbkFfUmUzMmlNdkdsdVdBWGxhZDNWN0NOTU9YdmNJR0U?oc=5
   - Michigan football recruiting: Kamden Lopati signs with Wolverines - Miami Herald - google_news (2 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idzhIX0dncFVhME1ZVnJMTG1WbXRqcVplNHg2T1pGTmJPOVBJZDVyY0FKZUk1ZnQwR2plb1E0eE55T3JjMnpvbW5DLWhfWHMtY1dFQWUyWk9XcUlrbm8tejdDbFBJZGs?oc=5
   - Michigan football has made its first off-the-board addition in the opening hours of early national signing day Wednesday, Dec. 2. See link below ⬇️ 📸 Photo: Isaiah Hole - Facebook - google_news (3 h ago) https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUXRXc2tjcVgxelFNdkxDeWk0amd5WmR0aHFkRXlLZ1p4WmpsS2tadW5vRWZOSnRqc1kwMlVIVGJ1UEFieFpvMXFneWQxSEhocWtVNnVCQ3lNTEZ3TjYxeXJoT3d5bEEzM1ByWWtSbndMdk1iYW02SkNpazl3bFFja2pIUW5oMTJGR2EzbkhxdkNrcTVORXowY0E3cUxsbXVpdjlCNnV3UjZrY1c4VEs3cEktUVRuVXJ6N3JHcUdrTS11Mkk1d003eHlaamNDVmszdVU5Rjc4ODlIQmpTdi1j?oc=5
-  - Michigan football recruiting: WR Quentin Burrell signs with Wolverines - Centre Daily Times - google_news (4 h ago) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwR05IandMVkRCczdsRnIwMm1HYjY5QXRfWEJ3RHQtaXZHYWM5dGNjVGFzejU4aFQxbll4N0NFZjhJSWNQSHIzLWp2MGd1X0wzNkFRWkdjYVVZWFZ3UkRhaVBpMmRnbEk?oc=5
 
 ### 3. QB room: who is QB1 in Cleveland - Cleveland Browns
 - Level: OPPORTUNITY · Confidence: 68% · 🟢 READY (matched design, posting window open, evidence under 12 h)
 - Fan signal: "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract" - CBS Sports (2 h ago)
 - Evidence: 9 reaction items (9.0 weighted) · 8 outlets · 0 utility listings excluded · 0 fan posts
 - Phrase velocity: → 0% / 240 min (1 vs 1)
-- Sentiment: anxious - 'anxious' on 11/15 lexicon hits across 9 item(s)
+- Sentiment: anxious - 'anxious' on 9/14 lexicon hits across 9 item(s)
 - Game state: next game in ~4 day(s)
 - Commercial: campaign - Make Them Know Your Name Cleveland Browns Shirt $23.00 (sellable) - THEY FORGOT WHO I AM — QB1 belief
 - Why fans care: The whole fanbase is arguing one question: who starts. That is a belief argument, and belief is what a QB tee sells.
-- Tracked names: deshaun watson (58 window mentions, FTI 100); shedeur sanders (16 window mentions, FTI 28)
+- Tracked names: deshaun watson (48 window mentions, FTI 100); shedeur sanders (31 window mentions, FTI 65)
 - Action: X (@gridironlocker1 first) - conversation post now (now)
 - Action: Threads - alternate angle (+20 min)
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
@@ -74,14 +74,29 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
   - How Deshaun Watson’s contract dictated the Browns’ exit plan even before the injury - The New York Times - google_news (12 h ago) https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVU4VjQzOUpoWEJhUWd1MkM4U2JWbTI3VkxGZFBuS2xGUno1eUFoRkM3ejVWR21fT1k4OEJIWUFZaDJraEJqNnBtM1RXaVowa1JEai11a2hyeEgtQ1JHNWVtejdxQ2FSV2Jfc3VnUmQxVVItQlNpUzNDbVM2bmZvM2htUHU0NTAxQXJ1cm13UnpQWkg5WW1saXlzMWhuOTZCaFE?oc=5
   - Browns place QB Deshaun Watson on injured reserve - Cleveland Browns - google_news (1 d ago) https://news.google.com/rss/articles/CBMijwFBVV95cUxQRWhfd2N5clBiRl9jZHRyYmVCSGVDbE1Pc0VTRDVrM2I1b3gtcVJRTWpBSUE5cGF3ckdzZ1cwam96clQ4T04wcUI0UDFoNjUwdGdBUndjSV9VTXNwS0hPSHlVeS1lMExqMGdYWk5HVjlVeW04OUpsQ1RMNDFlRXotRXdlMFZpMFEtYTMtUGJXUQ?oc=5
 
-## Filtered as HEADLINE (6)
+### 4. Doomsday memory: defence and the pass rush - Dallas Cowboys
+- Level: OPPORTUNITY · Confidence: 67% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Fan signal: "Jerry Jones Explains Why Dallas Cowboys Cut Ties With Von Miller" - Sports Illustrated (6 h ago)
+- Evidence: 4 reaction items (4.0 weighted) · 4 outlets · 0 utility listings excluded · 0 fan posts
+- Phrase velocity: ↑ 200% / 1440 min (3 vs 1)
+- Sentiment: proud - 'proud' on 2/2 lexicon hits across 4 item(s)
+- Game state: next game in ~4 day(s)
+- Commercial: exact - Doomsday Defense Dallas Cowboys Shirt $21.99 (sellable) - DOOMSDAY DEFENSE
+- Why fans care: Dallas defence talk always drifts to the Doomsday era - the one defensive identity we own a design for.
+- Tracked names: von miller (0 window mentions, FTI 0)
+- Action: X (@gridironlocker1 first) - conversation post now (now)
+- Action: Threads - alternate angle (+20 min)
+- Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
+- Action: Pinterest - keyword pin of the matched design (+2 h)
+  - Jerry Jones Explains Why Dallas Cowboys Cut Ties With Von Miller - Sports Illustrated - google_news (6 h ago) https://news.google.com/rss/articles/CBMilAFBVV95cUxOa3EwZF9rR1AyeXFBcTR2b3lyTEJIR3hKdmUyV3k5OVljelI4Q2F3bDR5SWVSTl90UFY3WThTc1FVRWo4ZFVTemdpOTZ3eEFsQ2lrZGdNaWZUM0FYN2FIRk4xVmN4bGwxOHVueGtMemtNWVpwMlZDc3RKWmRjSVdNVDVKQ1BpOTZQQU1wMnB3andOcFJw?oc=5
+  - Mailbag: How to fix the EDGE in Dallas? - Dallas Cowboys | Official Site of the Dallas Cowboys - google_news (8 h ago) https://news.google.com/rss/articles/CBMihAFBVV95cUxObm42STRIUEtBQU9wWFhsOGR2VGp0WXZLOVBnM2I3ZFJjOThLRkpSb0N4Z3NuNG9QN2tjMVZVc0x4VDhCXzNoa2ZreGhZQzg1RlZFa1lPSzc5a1ZRRHRHRjFEdEVvRFhhVy11TGNON2laTHVPT253Ql91ZXJKdlVrcnpRQlQ?oc=5
+  - Cowboys release Von Miller | 'The NFL Report' - NFL.com - google_news (22 h ago) https://news.google.com/rss/articles/CBMid0FVX3lxTE1GTmxyZ0ZNMXk4U3Fua2w2bXNXdEdxWWlWZEFQaEs2dEM3MEJGQlZiV3lBYm5LRUtPbkVRNU5pNzIzbDRvalpaWXNhLXJKVTlPeVhlRDlLMkNWeVdjdUk3WFVLSnNWQTJZMTV5OFBMMlg4UUJvQTQ0?oc=5
+  - Cowboys waive pass rusher Von Miller, NFL's active sacks leader - ESPN - google_news (1 d ago) https://news.google.com/rss/articles/CBMiowFBVV95cUxOLTQzOENmVGUtam85eGFaNWp0WmdhMC1fUmdYYVRDUVJUcmctWHlrQ0xPQzZaU002dzFleEtGNThNMEFGeFA5cVBDUXMxb2hzNV9qanl0UVlEcGdiZzZNMHB3eTV6OHluakRFTVlEc0NMeEh3eDVEbmtTdmhyQjZGY0J2YWo2NjFLc1dxcExkTWFSUFNnY0V5RWpob3ZVc3cxS1pB?oc=5
 
-- COWBOYS - Doomsday memory: defence and the pass rush: 2 reaction item(s), 1 outlet(s), confidence 52% - not a reaction
+## Filtered as HEADLINE (2)
+
 - COWBOYS - Thirty years: the drought joke we own: 1 reaction item(s), 1 outlet(s), confidence 39% - not a reaction
-- COWBOYS - Texas pride: flag, star and Est. 1841: 1 reaction item(s), 1 outlet(s), confidence 27% - not a reaction
 - PACKERS - Jordan Love era: 10 is the number: 1 reaction item(s), 1 outlet(s), confidence 39% - not a reaction
-- PACKERS - Kraft extension: the front office pays its own: 1 reaction item(s), 1 outlet(s), confidence 26% - not a reaction
-- MICHIGAN - Respond: nothing given, everything earned: 1 reaction item(s), 1 outlet(s), confidence 32% - not a reaction
 
 ## Article ideas (OPPORTUNITY+ only)
 
@@ -105,7 +120,7 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 
 - **[Medium] Michigan Wolverines: what the Go Blue faithful are actually saying about recruiting: the class built around qb19**
   - Where: Michigan football culture (Ann Arbor)
-  - Angle: Fan-demand piece built on the live signal (Michigan State football transfer portal tracker: U-M game hero leaving), not on a headline recap.
+  - Angle: Fan-demand piece built on the live signal (2027 Michigan Football Recruiting Class: Offensive Superlatives), not on a headline recap.
   - Link: https://gridironlocker.shop/second-act-qb19-vintage-football?collectionId=YYMlCmwgKG__&color=GILDAN-HEATHER_SPORT_GREY&productId=6aa1db87f1c6bb96a2648225
   - Image: Second Act QB19 Vintage Michigan Wolverines Shirt mockup next to the moment that started it.
 
