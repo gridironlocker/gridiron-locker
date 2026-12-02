@@ -2056,7 +2056,6 @@ def footer(popup=True, collection=None):
    <div><h2>Brand</h2><a href="/about/">About</a><a class="custom-link" data-placement="footer" href="/custom-t-shirts/">Custom Design</a>
     <a href="/guides/">Buying Guides</a><a href="/2026-season/">2026 Season</a>
     <a href="/funny-football-shirts/">Funny Shirts</a><a href="/vintage-football-shirts/">Vintage Shirts</a>
-    <a href="/football-gifts/">Gifts</a>
     <a href="/fan-trend-index/">Fan Trend Index</a></div>
    <div><h2>Compliance</h2><a href="/trademark-notice/">Trademark Notice</a>
     <a href="/privacy/">Privacy Policy</a>
@@ -6044,9 +6043,8 @@ def page_team_gift_guides():
     tail = ('<h2>More gift help</h2>\n<p>Shopping by budget instead of by team? The '
             '<a href="/guides/football-fan-gift-guide-2026/">2026 football fan gift '
             'guide</a> sorts picks by price. Prefer to browse by vibe? Start with '
-            '<a href="/funny-football-shirts/">Funny Football Shirts</a>, '
-            '<a href="/vintage-football-shirts/">Vintage Football Shirts</a> or the '
-            'full <a href="/football-gifts/">Football Gifts</a> shop page. Other '
+            '<a href="/funny-football-shirts/">Funny Football Shirts</a> or '
+            '<a href="/vintage-football-shirts/">Vintage Football Shirts</a>. Other '
             'teams: '
             + " · ".join(
                 f'<a href="/{g["slug"]}/">{esc(g["team"])} gift guide</a>'
@@ -6458,10 +6456,6 @@ def page_guides():
                     '<a href="/vintage-football-shirts/">Vintage Football Shirts</a></h3>'
                     '<p class="muted" style="margin:0">The shoppable old-school page: heritage '
                     'years, retro athletic type and classic program-cover vibes.</p></div>')
-    gifts_card = ('<div class="panel" style="margin-bottom:14px"><h3>'
-                  '<a href="/football-gifts/">Football Gifts for Fans</a></h3>'
-                  '<p class="muted" style="margin:0">The shoppable gift page: picks '
-                  'sorted by the fan you are buying for, across all four teams.</p></div>')
     team_gift_cards = "".join(
         f'<div class="panel" style="margin-bottom:14px"><h3>'
         f'<a href="/guides/{s}/">{t}</a></h3>'
@@ -6490,7 +6484,7 @@ def page_guides():
                    'the free custom-design service explained, with the request '
                    'form.</p></div>')
     cards = (week1_card + second_act_card + vs_card + gift_card + funny_card
-             + vintage_card + gifts_card + team_gift_cards + custom_card)
+             + vintage_card + team_gift_cards + custom_card)
     for k in ORDER:
         c = COLLECTIONS[k]
         cards += (f'<div class="panel" style="margin-bottom:14px"><h3><a href="/guides/{c["slug"]}-buying-guide/">'
