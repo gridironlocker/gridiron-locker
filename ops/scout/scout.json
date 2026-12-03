@@ -2,25 +2,34 @@
  "generated": "2026-12-03",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 57,
+ "peak_mentions": 32,
  "stats": {
   "products": 97,
   "collections": 4,
   "images": 467,
   "avg_price": 23.83,
   "hot": 0,
-  "throwback": 1,
-  "steady": 96,
+  "throwback": 0,
+  "steady": 97,
   "gaps": 4,
-  "moments": 6,
+  "moments": 8,
   "tracked_names": 18,
   "dead_campaigns": 66
  },
  "fti_rows": [
   {
-   "name": "deshaun watson",
-   "mentions": 57,
+   "name": "shedeur sanders",
+   "mentions": 32,
    "index": 100,
+   "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
+   "name": "deshaun watson",
+   "mentions": 31,
+   "index": 97,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -28,26 +37,17 @@
   },
   {
    "name": "kyle whittingham",
-   "mentions": 28,
-   "index": 49,
+   "mentions": 30,
+   "index": 94,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "michigan"
   },
   {
-   "name": "shedeur sanders",
-   "mentions": 18,
-   "index": 32,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
-  },
-  {
    "name": "micah parsons",
    "mentions": 15,
-   "index": 26,
+   "index": 47,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -56,7 +56,7 @@
   {
    "name": "matt lafleur",
    "mentions": 8,
-   "index": 14,
+   "index": 25,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -65,25 +65,61 @@
   {
    "name": "dak prescott",
    "mentions": 6,
-   "index": 11,
+   "index": 19,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
   },
   {
+   "name": "bryce underwood",
+   "mentions": 4,
+   "index": 12,
+   "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "michigan"
+  },
+  {
+   "name": "ceedee lamb",
+   "mentions": 2,
+   "index": 6,
+   "status": "steady",
+   "gap": false,
+   "shoppable": false,
+   "collection": "dallas-cowboys"
+  },
+  {
+   "name": "myles garrett",
+   "mentions": 2,
+   "index": 6,
+   "status": "steady",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "todd monken",
    "mentions": 2,
-   "index": 4,
+   "index": 6,
    "status": "steady",
    "gap": false,
    "shoppable": false,
    "collection": "cleveland-browns"
   },
   {
+   "name": "denzel ward",
+   "mentions": 1,
+   "index": 3,
+   "status": "steady",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "jordan love",
    "mentions": 1,
-   "index": 2,
+   "index": 3,
    "status": "steady",
    "gap": false,
    "shoppable": true,
@@ -92,38 +128,11 @@
   {
    "name": "josh jacobs",
    "mentions": 1,
-   "index": 2,
+   "index": 3,
    "status": "steady",
    "gap": false,
    "shoppable": false,
    "collection": "green-bay-packers"
-  },
-  {
-   "name": "bryce underwood",
-   "mentions": 0,
-   "index": 0,
-   "status": "quiet",
-   "gap": false,
-   "shoppable": true,
-   "collection": "michigan"
-  },
-  {
-   "name": "ceedee lamb",
-   "mentions": 0,
-   "index": 0,
-   "status": "quiet",
-   "gap": false,
-   "shoppable": false,
-   "collection": "dallas-cowboys"
-  },
-  {
-   "name": "denzel ward",
-   "mentions": 0,
-   "index": 0,
-   "status": "quiet",
-   "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
   },
   {
    "name": "jj mccarthy",
@@ -162,15 +171,6 @@
    "collection": "cleveland-browns"
   },
   {
-   "name": "myles garrett",
-   "mentions": 0,
-   "index": 0,
-   "status": "quiet",
-   "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
-  },
-  {
    "name": "robert tonyan",
    "mentions": 0,
    "index": 0,
@@ -183,8 +183,8 @@
  "gaps": [
   {
    "name": "deshaun watson",
-   "mentions": 57,
-   "index": 100,
+   "mentions": 31,
+   "index": 97,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -192,8 +192,8 @@
   },
   {
    "name": "kyle whittingham",
-   "mentions": 28,
-   "index": 49,
+   "mentions": 30,
+   "index": 94,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -202,7 +202,7 @@
   {
    "name": "matt lafleur",
    "mentions": 8,
-   "index": 14,
+   "index": 25,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -211,7 +211,7 @@
   {
    "name": "dak prescott",
    "mentions": 6,
-   "index": 11,
+   "index": 19,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -228,12 +228,12 @@
    "products": 33,
    "avg_price": 23.3,
    "hot": 0,
-   "throwback": 1,
+   "throwback": 0,
    "gaps": [
     {
      "name": "deshaun watson",
-     "mentions": 57,
-     "index": 100,
+     "mentions": 31,
+     "index": 97,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -244,11 +244,11 @@
     "browns",
     "cleveland",
     "watson",
-    "deshaun",
-    "injury",
     "shedeur",
     "sanders",
-    "vegas"
+    "deshaun",
+    "sunday",
+    "cincinnati"
    ],
    "headline_count": 100,
    "headlines": [
@@ -299,7 +299,7 @@
     {
      "name": "dak prescott",
      "mentions": 6,
-     "index": 11,
+     "index": 19,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -309,12 +309,12 @@
    "top_terms": [
     "cowboys",
     "dallas",
-    "thanksgiving",
-    "loss",
-    "brian",
+    "miller",
     "schottenheimer",
+    "brian",
     "jerry",
-    "jones"
+    "jones",
+    "lose"
    ],
    "headline_count": 100,
    "headlines": [
@@ -325,28 +325,28 @@
      "pub": "Fri, 27 Nov 2026 02:00:19 GMT"
     },
     {
+     "title": "Philadelphia Eagles vs. Dallas Cowboys",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tQmxFTkFqOW5Da09sQjVNNnZEUy1oZjRGUEI3OUctYkpJQVNjWFN5bEhKeWVPQ0VxOVhuWlNGVG50enFqZXlVSHI0R0NYTkxDRGRfMHhzSGY5bFEyNlFlZDVEWmRKVk1SamF2Q0d1RlAxRTl4N1N3?oc=5",
+     "source": "AT&T Stadium",
+     "pub": "Thu, 26 Nov 2026 08:00:00 GMT"
+    },
+    {
      "title": "We Must Always Remain Thankful For The Dallas Cowboys",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DMEJnYWpnR1Z5QVRBdlJ1c1N6R2E5bHUyWHIySmticzNncVpsbGh6UF9MNW13UXJUcHdRTXZ0V3dzMklDTWpTSXdQc3FIS2tmekEyWTlPTmloQ2xib0cwYmg4bHhsNWJEblFuMnFpNTBTZXR4a2c2VjhKVVdPRjQ?oc=5",
      "source": "Defector",
      "pub": "Fri, 27 Nov 2026 15:55:00 GMT"
     },
     {
+     "title": "Cowboys point/counterpoint: Eagles are going to be much more of a test",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWRfNThHUmJJQjU2ZS15MlhmQ3NzWnpiaXNHMFczMm1LOWI1TVg4Q3gyYlZhc0FfY0xLdVBhVmRyaTFuNG4wcnVnMXZMMkw0LTdMb3pHc1AyeXc4UXRUdUR2YVRxVDNCajh3a216RWtmWEFCVUlpNFJNQVZuM3N1OEVDTUFFWm1DdEhvbUNSY1JWOFFTT2VOamQ5cU0xc1ZUUmFTNFBDWURCeE00eWd2ejlQRUdkZ19Qa3BmTkxXbw?oc=5",
+     "source": "Blogging The Boys",
+     "pub": "Tue, 24 Nov 2026 08:00:00 GMT"
+    },
+    {
      "title": "How to watch, stream, and listen | Eagles at Cowboys",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTUdEMTcxTkdTNVlaZUpXM1dUV3JCQmplMklwU0R2aTQ4ODNiWS1sR0dhN0FSd2NfU1N0YXRMMFhkRWhlWGZOVlVrZXJBOXBuZV9kcWVJWXUwblozeUFoVlc0d1ZLWFVycE9BZGNvMG0zSzJRa081WXo1bkk4NjM3UTNFX09xclJaa3BaNEhmWW1rdThLZG1WVFdRWW84ZXZ5bWxPZmFQTkZabjFMSDZvYWVWZFlLLXFqYmtHMmhMd2dyN1FtTEEzbWhFQ2RHdXBaazFwSm5YaEJUV3kyVzFhcVhKdEYxbm1QdGY4WUhn?oc=5",
      "source": "Philadelphia Eagles",
-     "pub": "Tue, 24 Nov 2026 19:06:58 GMT"
-    },
-    {
-     "title": "Spagnola: Just finding impossible ways to lose",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaWR5d0NLb1lub01nRjVCcm9naEVvRTlNN3pGcUxoSFRjUWd5U0E0Y2c3bmRKM1NkVWpIczVDZm1RRmljX2lPVUZGLW5CYmhRcE9BS1prbU56bFhweGtUZ0J2U2w1WmF3VG9HeGFzeExmcU12MlR2bS1WNFNTcGhCTHBlbExWMEE?oc=5",
-     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Fri, 27 Nov 2026 21:35:13 GMT"
-    },
-    {
-     "title": "Gut Feeling: Staff predictions for Cowboys-Eagles on Thanksgiving",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0Y3c0NfS3ktcUlOeGVKenVJbjJoYmhKOEF3clhiLUsyMTREdGdPUUt1Wkx6NjdnejVlYUJwYUFUZ3FFLUtLWHY3UXh1ME1pMlVBOFhIelVVNHY4cm9CYTMwY0Z3OWdVWTRnV0M3UHBXdEJiLU1ST0R4ejduWmV3b3Z4NHVWTHZOdHlhVmd2ampONjNuMXNCUnpVbWZRSGxO?oc=5",
-     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Thu, 26 Nov 2026 03:33:36 GMT"
+     "pub": "Thu, 26 Nov 2026 01:07:20 GMT"
     }
    ],
    "fti_count": 2
@@ -365,7 +365,7 @@
     {
      "name": "matt lafleur",
      "mentions": 8,
-     "index": 14,
+     "index": 25,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -409,10 +409,10 @@
      "pub": "Wed, 25 Nov 2026 22:41:00 GMT"
     },
     {
-     "title": "Packers Get Huge Break But Can They Take Advantage This Time?",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEJrMDVxdHRGNTlZUTVzRnlBOXhlNHpCLUVsaDkzdXJ3cjdNalg5d1FlMkN4NTM1NGl2VDhQaGZYYVlTbzBsb0RMcGZwNEFfdWx6WlRfQ3hMMTVzR1VZOEdhS1dMdDl3eVVVT2JBSF9Jc1dEMU9zX2lQNzVEVmh3VHg5RTB1VXlwWUZvWVBRSzIyVWRNdzFZQ1FWRWU?oc=5",
-     "source": "Sports Illustrated",
-     "pub": "Tue, 01 Dec 2026 21:33:07 GMT"
+     "title": "Green Bay Packers News: Matt LaFleur drawing the wrong kind of attention",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbEpka0g3LTA4OGM4ektBR2ZYRUk3VWw4VnpIZG1vbDNRWFZOOGxtSlB3Qi1taENDaGR6SnZzRWRDajh3WXFCV1plTXBzVE1RYThta2FESlk3cjlzczZXZllyQW9TUXFmNDV5Q0IxV1F3aHM5cFBVaVhGbFRvSTRyYWZLX1o3Z29hZmdqckxZdHM1N1NEVXpQUDJsLUVzcF8wWXI0QzVCQ1FTVVFCRzRZNEFmY0pQdDdDSU9iVWN1LW5naFJ5ZVYtdXloMENBQUhBeDJQYnJB?oc=5",
+     "source": "Acme Packing Company",
+     "pub": "Tue, 01 Dec 2026 19:28:04 GMT"
     }
    ],
    "fti_count": 5
@@ -430,8 +430,8 @@
    "gaps": [
     {
      "name": "kyle whittingham",
-     "mentions": 28,
-     "index": 49,
+     "mentions": 30,
+     "index": 94,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -457,12 +457,6 @@
      "pub": "Fri, 27 Nov 2026 14:00:00 GMT"
     },
     {
-     "title": "Football - Wednesday, December 2 - Signing Day",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45VFFKOE90eFJ0TjZuSFlPTF9TLUhHcElQNWxFNkc1QmYwTkJ2aEd6Tmo0YUUzaHlLN3A4ZkNqbVNmNS1zWFNhczJyNUJoTnJMTmhjWlpabFhmN3pYWGxEalhn?oc=5",
-     "source": "Michigan Football",
-     "pub": "Tue, 01 Dec 2026 20:50:29 GMT"
-    },
-    {
      "title": "Michigan Wolverines vs No. 21 Ohio State Buckeyes Highlights | FOX College Football",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GS3A5UWZ6UEpyVEM2eURmR0dSd0YxX01xZ21rZmdFenFDOUVneGFxd29XN0xFUE5XRF9RVDlUT0dfelZjbkp4YjNuOF9JeUMwZEp1eGs1anZXYVpoRFhBUmJR?oc=5",
      "source": "FOX Sports",
@@ -475,10 +469,16 @@
      "pub": "Sat, 28 Nov 2026 21:05:00 GMT"
     },
     {
-     "title": "Michigan Wolverines Stock Report: 3 Players Rising, 3 Falling After Humiliating Loss to Ohio State",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM1RJRWNtZ09POUdDdFl1Q25VOGZDSzQ1MXRHbjVQUE9WYmJWSU1mOUMtdmNmejB4a0Z4c2xYUERXRndQVXV4T0dRTnFKaGJ3U1dFaUZza3N0NzI3NkVGZVdKakJ6MjFCdUZWbmtNUGdibG5zLUwteVRKdU52ODJTSEtPQTdabUpvNHV1YUNPUmlWbEpnU2NkdjNJTXVkYklkbVZ4a3FWYkJ4cDZVYU1VaV9mTkZJaE5nMWcyblRncm5wY0lMZjdGUTZpNmlYbUd3OEVjXzQ4cjk?oc=5",
+     "title": "What Trev Alberts' News Could Mean for Michigan Football HC Kyle Whittingham",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVU9kdDRGLXZtT2g2ci0teVR4Q0pDWW9wYmNVWkRZdEx1cU5DTDZ1eWNvZnByV21iM1F4OF94cEJ6UUY5THBHRGUwczd1Q29abVBpMFpoY2FWVU95aS1sOEJvdkZhdVlsNGlnRGM0ODhZVl9TcktzaHBwMERUWFVvcDNmcUt0MFlfMzBMR0N6b0l3VjdJTUg1TmVIVk9UWmVhc21HS1I5TVg0TW8zMk9VMDlxdWFrRGRZNy01Rg?oc=5",
      "source": "Sports Illustrated",
-     "pub": "Sun, 29 Nov 2026 21:00:00 GMT"
+     "pub": "Tue, 24 Nov 2026 08:00:00 GMT"
+    },
+    {
+     "title": "Michigan football bowl projections: Where will the Wolverines play?",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjBpajJza1B6YzljNVRPV0NOMUhzRmctM3ZxX2VvbVhEb2ZMbUlyT0cxdmZERzU5dDQxNElfSE1qem45dzdXTXh4NmQ3dE1GbHg5T2pQNUU4OHJwekk1dnlZYzdvSzR6Tjl3Y3h3SVo1UHIyRlBvbF9DNDZJeGxsZFRNVU9fWTZzMGdra21MbEF3STJ6RHJ3SjBpT2txaVR4Rlp5MWE2bW9SUQ?oc=5",
+     "source": "Yahoo Sports",
+     "pub": "Mon, 30 Nov 2026 16:00:42 GMT"
     }
    ],
    "fti_count": 4
@@ -828,10 +828,20 @@
    ]
   },
   {
-   "title": "Deshaun Watson has the Browns thinking playoffs. But how do Cleveland fans feel?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORm5ncTE3YXlMQUNXNHM5UlI5SDBBemU5eW9fYkpXeC1JTWhWbDcxd0tZRU15OXFvdDlROWUzU1hvQWllS1Z4R2ROaHQzZUVGdEpNNFNjS2dkU3NoV3YtSzNJamRrZWdfSGNtR013SHFnZHprNm90R1JkQTRoNk95WThYNTNmQXVtUDJUMnhYTWRHVkRDWDk5SGdieVFqaldDZzA0RjFsN0s?oc=5",
-   "source": "NBC News",
-   "pub": "Sat, 28 Nov 2026 11:13:41 GMT",
+   "title": "It\u2019s Shedeur Sanders\u2019 time to be legendary or ordinary for Cleveland Browns",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXhtTDhqeDJrdDE0eHZicG1OYmhVemlRcElCZWZBVWxYWl9YYUxiSTU0SzIzemUwTXBGOGY4MTFVTjZSTUI1NGg3MFlYbjFjWnNtTUJGNDk3RTgwMTRiNjQ1Smg1VFRQOVlhVVBJZGo2WUVWYVo3dHo5Zm50TmxPVld6TXg0SXdwQjNzNllKUkViV1RfeFhhNmVB?oc=5",
+   "source": "Andscape",
+   "pub": "Tue, 01 Dec 2026 16:48:27 GMT",
+   "collection": "cleveland-browns",
+   "entities": [
+    "shedeur sanders"
+   ]
+  },
+  {
+   "title": "Why Sunday night was the end for Deshaun Watson and the Cleveland Browns - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONnFpM0h0Q0syTWNfeHRGNWZaZUNuaktJTjlfY0phR2ZsVGZpU293a2EtUTVqNUR2NHZZdFczczRBTnBlYy1mZmEzUVQ4REEtbHdveTdUbnBRR18xY2xXRExMSUdMUmU2dFhnRzRqUHNWUTVvcWlwTjRmNENQWWJNZUswX0l2ZnFKNnlkTGNYaFVmejlUeUlqSDZyTjlaYlViVGpCc1c1UDJhejVX?oc=5",
+   "source": "The New York Times",
+   "pub": "Mon, 30 Nov 2026 17:51:43 GMT",
    "collection": "cleveland-browns",
    "entities": [
     "deshaun watson"
@@ -858,10 +868,20 @@
    ]
   },
   {
+   "title": "What Trev Alberts' News Could Mean for Michigan Football HC Kyle Whittingham",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVU9kdDRGLXZtT2g2ci0teVR4Q0pDWW9wYmNVWkRZdEx1cU5DTDZ1eWNvZnByV21iM1F4OF94cEJ6UUY5THBHRGUwczd1Q29abVBpMFpoY2FWVU95aS1sOEJvdkZhdVlsNGlnRGM0ODhZVl9TcktzaHBwMERUWFVvcDNmcUt0MFlfMzBMR0N6b0l3VjdJTUg1TmVIVk9UWmVhc21HS1I5TVg0TW8zMk9VMDlxdWFrRGRZNy01Rg?oc=5",
+   "source": "Sports Illustrated",
+   "pub": "Tue, 24 Nov 2026 08:00:00 GMT",
+   "collection": "michigan",
+   "entities": [
+    "kyle whittingham"
+   ]
+  },
+  {
    "title": "Green Bay Packers News: Matt LaFleur drawing the wrong kind of attention",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbEpka0g3LTA4OGM4ektBR2ZYRUk3VWw4VnpIZG1vbDNRWFZOOGxtSlB3Qi1taENDaGR6SnZzRWRDajh3WXFCV1plTXBzVE1RYThta2FESlk3cjlzczZXZllyQW9TUXFmNDV5Q0IxV1F3aHM5cFBVaVhGbFRvSTRyYWZLX1o3Z29hZmdqckxZdHM1N1NEVXpQUDJsLUVzcF8wWXI0QzVCQ1FTVVFCRzRZNEFmY0pQdDdDSU9iVWN1LW5naFJ5ZVYtdXloMENBQUhBeDJQYnJB?oc=5",
    "source": "Acme Packing Company",
-   "pub": "Wed, 02 Dec 2026 13:47:49 GMT",
+   "pub": "Tue, 01 Dec 2026 19:28:04 GMT",
    "collection": "green-bay-packers",
    "entities": [
     "matt lafleur"
