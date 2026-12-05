@@ -1,121 +1,119 @@
-# Hunt Report - 2026-12-04
+# Hunt Report - 2026-12-05
 
-Generated: 2026-12-04 22:33 UTC by src/hunter_intelligence.py
+Generated: 2026-12-05 15:34 UTC by src/hunter_intelligence.py
 
-Ladder: SIGNAL 2 · TREND 0 · OPPORTUNITY 1 · ACTION 1 · HEADLINE 5
+Ladder: SIGNAL 3 · TREND 0 · OPPORTUNITY 2 · ACTION 0 · HEADLINE 5
 
 Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); x not_configured (Set X_BEARER_TOKEN to use the official X recent-search API.); facebook not_configured (Set META_PAGE_ID and META_PAGE_ACCESS_TOKEN for the official Meta Page feed API.)
 
 ## What to do right now
 
-**Post the Recruiting: the class built around QB19 angle for Michigan Wolverines on X (@gridironlocker1 first) now with Second Act QB19 Vintage Michigan Wolverines Shirt - 78% confidence, ACTION.**
+**Post the QB room: who is QB1 in Cleveland angle for Cleveland Browns on X (@gridironlocker1 first) now with Make Them Know Your Name Cleveland Browns Shirt - 74% confidence, OPPORTUNITY.**
 
-- Product: Second Act QB19 Vintage Michigan Wolverines Shirt https://gridironlocker.shop/second-act-qb19-vintage-football?collectionId=YYMlCmwgKG__&color=GILDAN-HEATHER_SPORT_GREY&productId=6aa1db87f1c6bb96a2648225
+- Product: Make Them Know Your Name Cleveland Browns Shirt https://gridironlocker.shop/make-them-know-your-name?collectionId=P19bpeU2x_Ng&color=GILDAN-DARK_CHOCOLATE&productId=6aa33fa01cdc8689e252dab3
 - Platform: X (@gridironlocker1 first) · Timing: now
-- Confidence: 78% (ACTION) · 🟢 READY
-- Campaign: SECOND ACT — the class behind QB19
-- Creative: Commit/offer news with the QB19 or Legacy design. Frame it as 'what they are building', never as a rumour post.
-- Why: Michigan fans treat recruiting as programme news. It is the one demand that runs all year, including the weeks with no game.
+- Confidence: 74% (OPPORTUNITY) · 🟢 READY
+- Campaign: THEY FORGOT WHO I AM — QB1 belief
+- Creative: Post the belief, not the debate: 'QB1 wears 12' with the Sanders design. Never take a side on Watson - that thread eats the post.
+- Why: The whole fanbase is arguing one question: who starts. That is a belief argument, and belief is what a QB tee sells.
 
 ## Opportunities (SIGNAL and above)
 
-### 1. Recruiting: the class built around QB19 - Michigan Wolverines
-- Level: ACTION · Confidence: 78% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "Michigan WR Andrew Marsh to enter transfer portal" - MLive.com (4 h ago)
-- Evidence: 9 reaction items (9.0 weighted) · 7 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: ↑ 100% / 240 min (2 vs 1)
-- Sentiment: anxious - 'anxious' on 2/3 lexicon hits across 9 item(s)
-- Game state: next game in ~1 day(s)
-- Commercial: campaign - Second Act QB19 Vintage Michigan Wolverines Shirt $23.00 (sellable) - SECOND ACT — the class behind QB19
-- Why fans care: Michigan fans treat recruiting as programme news. It is the one demand that runs all year, including the weeks with no game.
-- Tracked names: kyle whittingham (31 window mentions, FTI 70)
-- Action: X (@gridironlocker1 first) - conversation post now (now)
-- Action: Threads - alternate angle (+20 min)
-- Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
-- Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Michigan Commit Impact: 4-star EDGE Troy Bowens - On3 - google_news (3 h ago) https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmdxQk80U1p3TmxOb3RKd0MtYTl2YTJhRE5TMkx6QTUzdmstbHpsZ1ZWRnhNLVotdEZSZzhiZHA1dFRiS3c5YlFmSHJCTDN2d1Myd1A4NXhwODAtcFpMbzEwQXFzSWoyUUM0bGg3dUtrMUJFVXVoY0llSjZwRUxza1B1R0JRR056Q3ZRenNwVjlRWnlYLTlJWTdhajh1T1U?oc=5
-  - Michigan WR Andrew Marsh to enter transfer portal - MLive.com - google_news (4 h ago) https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUZnMkMyWlpiNXdUbFUxd3hIY19CX0EtZl90bm9EQXp3eVVDNGFpMTUwd3hxS1YyLTB0TjhWRmszaHRBNVVjUDZVd05IME1HdklBVlNNWWhEZ0tHVzRnYUZBMHdQcUtQcGdfWkxpeDNrb0lQTHhCTW82Y0JqNGc5b0ZYZDRSOXFYaUxROUVUeWRxRFAxbWlF0gGrAUFVX3lxTE1qLWU5eV9DWnNvZkpxN1I0ck9Kam1zTW0wS0tWM1JYczJPYlQxLUpqdEV5U3I3Z21KU2hISUNleTl0Y1NENk9EMVZYZkphZ1I4cHZsei1PeUpjenF5RTVjUzM4bEJJYjdMdTFrdzZ4Vy05RXptN2ttdk40VDQ1LTRMa0hwdEl2S1FQVmE3RmF1eEpsN3pIZF9ZVjg4Sk1XcDZjUE42aEY2NlFnMA?oc=5
-  - Michigan Football Could Target Defensive Mastermind to Replace Jay Hill - Yahoo Sports - google_news (7 h ago) https://news.google.com/rss/articles/CBMiqgFBVV95cUxONnBWZmJCM0s1OGY2MGZxUDdfYkcxbWdhUGVNZVpNZFRWcS1BNEpFSlBuU05MS2k3aUpwYy0xQkNHdUUxMU40aW13MV9BNWc4MzJaV2JmQ3poOEZMc3lOS1Z6YTMxV2FGQ09lOTdYUUZRcWFpbW5vMG1FMjZoT0QxTE1yV3Vfd0tXZWRJU05WeE9DeWkwa1oweU9FSnhfZHJ5MGdYVk9vRjk1Zw?oc=5
-  - Michigan Football to address one position in particular through the transfer portal - Maize n Brew - google_news (1 d ago) https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWW80N3hsdmdBdjl3dHd1MU1vT3JFamJhYjBUREhZTUtUdVZBVkNOcWVRemNTd25xVlQ1YnlTd0NJdzRhQTBKTkVndk5VNHlkT1JZS1VmN2taS2ZrR25WUnVhLVdmdXhGUkNxYjZrVEx2LXBKNURyOU1YMU9kalNwT2xjSF9ZVmt5RmltY19aYU1sbjZqaDJzb3hqVXpfc1ozNTdRcU9rUWtUSUIwaVV5bG53SmFVbEo4WHZRcXNDUjI4a2FvSEEwZkxmTkFMd1Ji?oc=5
-
-### 2. QB room: who is QB1 in Cleveland - Cleveland Browns
-- Level: OPPORTUNITY · Confidence: 71% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract" - CBS Sports (2 d ago)
-- Evidence: 8 reaction items (8.0 weighted) · 8 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: → 0% / 240 min (1 vs 1)
-- Sentiment: anxious - 'anxious' on 4/7 lexicon hits across 8 item(s)
-- Game state: result coverage in the last 30 h (1 item(s))
+### 1. QB room: who is QB1 in Cleveland - Cleveland Browns
+- Level: OPPORTUNITY · Confidence: 74% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Fan signal: "New Deshaun Watson updates: 2027 season and potential future with the Browns" - Yahoo Sports (13 min ago)
+- Evidence: 13 reaction items (13.0 weighted) · 10 outlets · 0 utility listings excluded · 0 fan posts
+- Phrase velocity: new - 1 item in last 60 min, none in the window before
+- Sentiment: anxious - 'anxious' on 8/12 lexicon hits across 13 item(s)
+- Game state: result coverage in the last 30 h (3 item(s))
 - Commercial: campaign - Make Them Know Your Name Cleveland Browns Shirt $23.00 (sellable) - THEY FORGOT WHO I AM — QB1 belief
 - Why fans care: The whole fanbase is arguing one question: who starts. That is a belief argument, and belief is what a QB tee sells.
-- Tracked names: deshaun watson (44 window mentions, FTI 100); shedeur sanders (22 window mentions, FTI 50); todd monken (4 window mentions, FTI 9); denzel ward (0 window mentions, FTI 0)
+- Tracked names: deshaun watson (45 window mentions, FTI 100); shedeur sanders (30 window mentions, FTI 67)
 - Action: X (@gridironlocker1 first) - conversation post now (now)
 - Action: Threads - alternate angle (+20 min)
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
 - Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Shedeur Sanders' Confidence 'Growing Daily' Ahead of Start vs. Bengals, Browns' Monken Says - Bleacher Report - google_news (3 h ago) https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWJVa3VBQXlsc3pIT3FJTlpkZm5LcHIyVlh3bkxyQTV0NFJqaGhvUXBuWHpPdmowNkhpaVh3R0xVaE9FN2ttVWtlT0NxWHNEd1ZCZzVyajFfOHoyZ2Y5dE4tZWlwX21EbFNrMUJ1dUFMVXlvazJ1c0Juc3kzaXpzYmluRTh4TFlkNXc4MzJnSFlzbUxNRDZjN1gtVGhLMjc0b3cxR1ZJYzRWd0VwQ3NvMXhlNXc1N3ZvczZ2MFRleVE2bGRCSkE?oc=5
-  - KC Concepcion hints at what Browns offense could become with Shedeur Sanders - Yahoo Sports - google_news (5 h ago) https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3FmODJzUElnamg3S0dUcTgxTV82UXZKd2FaSmx2YVd5bkM5OTdENEI5WWlPSXpKZEw2TENpU1l6RmVYZC02RG84OTJWa1h2YkJPeTYzYUUya2VIT0JHVWE3T2V2VFZoekdkS3JKUXN4andnMlNlLV9DYUN3cTAybkZuV3JwU0Z6MFNOcmVtU1A?oc=5
-  - 6 things I think about Shedeur Sanders taking over as Browns’ QB1: Mary Kay Cabot - Cleveland.com - google_news (12 h ago) https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcEpZU2pESkdyZ2hEWURFQUx2bXMyZlk5THdhM0JKN3RVX2t2OC1XSUVQRTRoXzYtbTN1enNEY3Zsd0RYLVFzSXpCUDZ3RDVUQmtMeEhVMGFWM185NFRZclk2QmJiWUdmeE53WVRNTXVHSWhxUDlSOWR1VGxlWUNMRlh2VnRCWmU0eGpDMDRNNjRJRWttVGNkVkhTaHlFZ0lDSWtlVFdDdzgtSGdIQ0xRXy1wZURmeVVBTWE3YnlfTlF3MUE?oc=5
-  - An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract - CBS Sports (2 d ago) https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3E4MWZWa1dGWjd2OEFzeVNYM1J3MUdyM1hIVlBTZmE4WWFJbl9DS2JyNjNFLXZZV1FrS25ZV1RDa0xQSzVkcnJGWjV2UlhveUJrVF9UdWJTaXlMV0lDX0VsZGZaRlNzSDRSbFRKbjVWWnFaYmFPZnprOVVPSG03N2hZTTdnQXBnNUp4QW9FX1E5Y0doVl9ja0NOTG5nOVFtQ2ZoX3VuUUtaZw?oc=5
+  - New Deshaun Watson updates: 2027 season and potential future with the Browns - Yahoo Sports - google_news (13 min ago) https://news.google.com/rss/articles/CBMikAFBVV95cUxOWjBpODdLZzZWdW1CU05wQk9MY3FmY294S2o5Z3Z1QWxEckJkR0xmTnZDT0VYeUdIS3BiVnVlSnlLRHNDekxHcVRzSGhtNl9iLTFQTFlqbEVWb3VzZmxyLTBnU0x6SkFuVlpOSzk1UkNPMXVNd01HNzZsWWwyRmRNbWNhNHZycHB3S0g2UEl1Nk4?oc=5
+  - NFL Rumors: Browns could plot Shedeur Sanders benching, Cowboys on Pickens return - FanSided - google_news (18 h ago) https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjl2QUQwZC1DMVotQ2RPTEJjQ0dQNmJIdXpqR1FHSEoxXzBXa2NqNUNJVjMtTjREOVdFQzdCQ1B5Y3ZOSE1zVFhodHNEYXlZd2lvSk80c0hUUHRQQXpZX0NoaE5uWno5eW94NHJXRUwyM1F3OXhKMm5veGFDMXpOVFBybGtKMDBnLW85d0NPRlZwbmNPMURzS2tjbE5IWWNIMEpjMHRwWQ?oc=5
+  - How Shedeur Sanders Could Unlock Browns' Offense With One Major Change - 247Sports - google_news (19 h ago) https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlxT3E0dzZUVEZCY2M1Q2thblY4UmZqRW9vbjBVbWZwbk5HdVpFeUt6dnRxRGdoOFpOUmRQX0tyeG9xMlp4aWVTRTVFT2RsYnoxaExHc3VFRFNVLTBWenpGcldIc3dvRnBDWkx1SjZZclFVOS1lTWlYdmlwRWFTS054eEFqSThPRU1pTG56Z0MxNGVFU0JhekZXUk9YbGx1dlRaZ01pcmM5ZW51bHd1MU1Va0RXMFBPNEU4NnVfUzlqSHdU?oc=5
+  - Being forced to play Shedeur Sanders might clear up Browns' biggest issue: Who is their 2027 QB? - Yahoo Sports - google_news (21 h ago) https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM2xwcHFhTWp5a1hPQmNWQUNRNU1tUERQNWVaLU83cmp3T0gzbzVETkNVYzVfOHNCbVB6MzJIVjNxb3Jrb05sVkpQOWtwR0tQXzZ6NlBVSlpsaHQtWFFxby1KaWQxbDEzUDJ0QlFNajdGWlpHRkdUUXNtWmlRdzZ6VXJzWHRRekhsVjVLbzYteUk2Mm1zOEFuZ1p3T0trdXdVNjlLN0xHa19DcFFhdXRSYTVPVEY2am1SbHFtV1Nkd2Q5UWJCTnp6WW0yQnpVeUtQRmhVMnRuYzRHSjh1NEE?oc=5
 
-### 3. Josh Jacobs and the run game - Green Bay Packers
-- Level: SIGNAL · Confidence: 57% · ⚪ WATCH (fans are reacting but nothing on the shelf answers it yet)
-- Fan signal: "Josh Jacobs, Christian Watson, Matthew Golden among 10 questionable Packers" - NBC Sports (1 h ago)
+### 2. Josh Jacobs and the run game - Green Bay Packers
+- Level: OPPORTUNITY · Confidence: 68% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Fan signal: "Green Bay Packers' Josh Jacobs convicted of misdemeanor battery, fined $1,000 - ABC News" - Breaking News, Latest News and Videos (6 h ago)
 - Evidence: 3 reaction items (3.0 weighted) · 3 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: ↓ 50% / 240 min (1 vs 2)
-- Sentiment: optimistic - 'optimistic' on 3/4 lexicon hits across 3 item(s)
-- Game state: result coverage in the last 30 h (1 item(s))
+- Phrase velocity: ↑ 100% / 1440 min (2 vs 1)
+- Sentiment: optimistic - 'optimistic' on 3/3 lexicon hits across 3 item(s)
+- Game state: next game in ~1 day(s)
 - Commercial: exact - Cheesehead Nation Green Bay Packers Shirt $24.99 (sellable) - GO PACK GO — identity over one back
 - Why fans care: Jacobs is the most-mentioned Packer in the window and every mention is about availability - that is a nervous fan, and nervous fans buy identity, not player tees.
-- Tracked names: josh jacobs (2 window mentions, FTI 5)
-  - Josh Jacobs, Christian Watson, Matthew Golden among 10 questionable Packers - NBC Sports - google_news (1 h ago) https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNHRxZ3lSOWc4NndLMjZBWE05WWVZRjU0N193cDJUOG56dVBKTWtBLXgxd2RsMGNmRl9Md2pwZV9kd1hlN0VXeUlpTzFUMlU4VGdTOHlIMWhaNlJhSjFRdnE1RDBZSURxUklKWUNfRkxwU1lMS0lJcnp3R0RLajlyaTRCWlFMZDhORTNuUzhiTExuZUw2SFVuVGRTRG5fM3JfczRDX3UtTlhnMnZQaEFSOC1UUnYwWWRMQWp1WGxDNTFuUmZkWVhYaklTU0ZGNHJL?oc=5
-  - Packers’ Josh Jacobs case takes new turn as newspaper pushes for video release - Yahoo Sports - google_news (7 h ago) https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ05pM25hQXJ6RkRnN3p2RHZ4TWtiLWNuaDIzVnB5NUJjdFRjY2J3R2JBSWlIRGtLZlI5WVJCZ0RySzJ5eTZxdk00T0FsYmxSSVpUamdmSWllOE1fSF9yckhDdFVGekpQN2VqejByU25ocmJpRUs5ejRld2FBSHRzMnFwVGJOSGEtUTJR?oc=5
-  - Josh Jacobs pushing to play, bring juice to Packers’ run game - Green Bay Packers – packers.com - google_news (8 h ago) https://news.google.com/rss/articles/CBMioAFBVV95cUxQVHpWMUs4OXVTRHhfZ0VoZWVFNThueDhoX0VXVWc5M3NkRWNIb2pld3ZyZzhVX1MyUTR3QXBnMWdTRzR4NGNMdXR4akNjdUNERGVVRkJjcXF3QjctQUJ3dm5oczkzOGQ1UURtY2JyNnhKNVRlaDJ3SVo0WGNaZS14QktRSXRBcFZMUl9LSTNwd0ZVajBCck9CdUp5M3ljUTlK?oc=5
+- Tracked names: jordan love (5 window mentions, FTI 11); josh jacobs (2 window mentions, FTI 4)
+- Action: X (@gridironlocker1 first) - conversation post now (now)
+- Action: Threads - alternate angle (+20 min)
+- Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
+- Action: Pinterest - keyword pin of the matched design (+2 h)
+  - Green Bay Packers' Josh Jacobs convicted of misdemeanor battery, fined $1,000 - ABC News - Breaking News, Latest News and Videos - google_news (6 h ago) https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzB6VXVrVTN1OWFmbXRZNEUxSkRkTS1ReWliNlExNTRxNldySzZaMUU2UVo3b0daUDVlR3UtaG0wZlh4NEdOYnRnOUJseGc2MDRRSzlqNWp5R0ROMTgwMXNYbkJpRGE3dkpOcllIaHVYNFI4RkJiMFZ0VHFJMnFOSWJaaVMtZWpmc0FiSk4zZVZWeUt4VHJhZ2xwVnN3aTN6QVJR0gGoAUFVX3lxTE9wdjRtRDI5QWtzd2dTYnJuTVZDcWs2ckMtbk5wUzB2SnltUjlDRHR3eXoyLU9RNmQ0M1JpUHgwUXZkZWJBU0V5WlhwWjF5T3RaT3dvVUZHZGZBOThfWkJTbzc3ZXd0WXlTT0Rab1RVRW5aTloxVC13WnNpYzhEV0dKMkdVbnpiTW14TExRNU5INTh2N1NHMHIxSUxfYnRHelY5dUhydDB3MQ?oc=5
+  - Josh Jacobs, Christian Watson, Matthew Golden among 10 questionable Packers - NBC Sports - google_news (18 h ago) https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNHRxZ3lSOWc4NndLMjZBWE05WWVZRjU0N193cDJUOG56dVBKTWtBLXgxd2RsMGNmRl9Md2pwZV9kd1hlN0VXeUlpTzFUMlU4VGdTOHlIMWhaNlJhSjFRdnE1RDBZSURxUklKWUNfRkxwU1lMS0lJcnp3R0RLajlyaTRCWlFMZDhORTNuUzhiTExuZUw2SFVuVGRTRG5fM3JfczRDX3UtTlhnMnZQaEFSOC1UUnYwWWRMQWp1WGxDNTFuUmZkWVhYaklTU0ZGNHJL?oc=5
+  - Jordan Love must carry Packers, and might need to use his legs to do it | Pete Dougherty - PackersNews.com - google_news (1 d ago) https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeVM3allFTkRLTXlkLXhXZ0kxdnVCQkJWSnVhdnZ1aFRTcGpBSmtNcG1wZzhuSk9KU2VYb2FzZGNVQU5DYWZ6VFBxVTdCMlJBNVlzRmctMFZyOERpd044U3NsV3lyRXBfem9RX0tPWFEzQnowcE9MN2NiQXBzeXdRS0JZdFhpZTZIa3hBNDBhVlE5WVdJYlBkanBFNGxIbnN1SmU3RGJKSUxkS0RSeHFJeXhBd0NGRkJWX0g5a180bThpSmhiV2lodGVrN3hjLXNLVHNQZlRfVWpsVExNOVdLd25WTHFTdXRSUUNPYjNR?oc=5
 
-### 4. Doomsday memory: defence and the pass rush - Dallas Cowboys
+### 3. Go Blue: The Big House identity - Michigan Wolverines
+- Level: SIGNAL · Confidence: 58% · ⚪ WATCH (fans are reacting but nothing on the shelf answers it yet)
+- Fan signal: "Michigan Wolverines Announce Alarming News After Disastrous Ohio State Loss" - Yahoo Sports (2 d ago)
+- Evidence: 4 reaction items (4.0 weighted) · 3 outlets · 1 utility listings excluded · 0 fan posts
+- Phrase velocity: → 0% / 1440 min (1 vs 1)
+- Sentiment: pride - 'pride' on 4/5 lexicon hits across 4 item(s)
+- Game state: result coverage in the last 30 h (1 item(s))
+- Commercial: exact - M Vs. Everybody Michigan Wolverines Shirt $23.00 (sellable) - M VS EVERYBODY — Go Blue
+- Why fans care: The evergreen identity buy - Michigan fans gift Go Blue apparel year round, and it does not depend on a result.
+- Tracked names: kyle whittingham (33 window mentions, FTI 73)
+  - What Kyle Whittingham reportedly told Michigan staff as Wolverines deny practice was canceled - Yahoo Sports - google_news (14 h ago) https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNUpsM3puRFM1cU5rYlJjczZqdjVlaWJ6UU1nbWtYeFFTV1p1b2xaSHRKS2Q3dXRRZWxRUmJhX2c1TS1GeTc0NENXb2xOa1pqX1FGRkJGSV85SEtfcG41WGFxQmZGejU1V3FQU1o2WkpJbnpoaEU3X2xCam1mcVljMjFiMV9Zc1hfOWdveHBzdEtvTFpKdFVpdWNXQUx4REhrNDZrS1NQTWJRb1k?oc=5
+  - Michigan Wolverines Announce Alarming News After Disastrous Ohio State Loss - Yahoo Sports - google_news (2 d ago) https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0cwMWppOUNDRVZKaFUtSW1fakNFUnBjMDd4b2k5RXlEM3FaWTBUYW9mWjJmZldhMjBlZHJMUVpjcVJfd255SER4Y3ZyR1F3TDZ4Z2s5SzFNV1BMeWZJR1hiS0Z3bXFOT09wb3FxeE9VelRxaHJvU0UtYTVFeEpZWVhFbUl4c3RqQjdOeHBfTU1PMDdOQWtBdTNpSmtOdUJNWWlpdXpxU21qczg5?oc=5
+  - Wolverines welcome 25 new recruits as HC Kyle Whittingham builds future of Michigan football - ClickOnDetroit | WDIV Local 4 - google_news (2 d ago) https://news.google.com/rss/articles/CBMi6wFBVV95cUxNekY4SFgxZlg1X1RxZnl3MVk5b1RSWmtUS3dNcUlLdTlkb2Jma0ZHRlF4TWN6NVhUSkExd2kzQkdiYk5sc2ZrUUtXYzBNVEs1QzNPQTJQYzZZSzZDSEcySEUwUlJFbXlROUU5aHNqU05pSVJtVXVvSzR4SkUyajd0RFhKcmhQdy1sM2VEMjY2UkdiMS1RSnZYdUF3bElYLVVOdWtsRlFlU2dQV29vYkFFXzYxZ1Y2dDdVMldQell0eWdaMWNwM2ZrSFZqcTU2czd3SnBUVEJWMjQtamRsUmYxQjF0Z0pMbnN6TjdN?oc=5
+  - Michigan Wolverines vs No. 21 Ohio State Buckeyes Highlights | FOX College Football - FOX Sports (7 d ago) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GS3A5UWZ6UEpyVEM2eURmR0dSd0YxX01xZ21rZmdFenFDOUVneGFxd29XN0xFUE5XRF9RVDlUT0dfelZjbkp4YjNuOF9JeUMwZEp1eGs1anZXYVpoRFhBUmJR?oc=5
+
+### 4. Recruiting: the class built around QB19 - Michigan Wolverines
 - Level: SIGNAL · Confidence: 57% · ⚪ WATCH (fans are reacting but nothing on the shelf answers it yet)
-- Fan signal: "Zero to 100: When Dak faces No. 1 pass defense - Dallas Cowboys | Official Site of the Dallas Cowboys" - google_news (3 h ago)
-- Evidence: 3 reaction items (3.0 weighted) · 3 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: new - 1 item in last 240 min, none in the window before
-- Sentiment: proud - 'proud' on 2/2 lexicon hits across 3 item(s)
-- Game state: next game in ~2 day(s)
+- Fan signal: "Michigan Football Lands Major Recruiting Win Amid Coaching Uncertainty" - Yahoo Sports (17 h ago)
+- Evidence: 5 reaction items (6.0 weighted) · 4 outlets · 1 utility listings excluded · 0 fan posts
+- Phrase velocity: → 0% / 1440 min (1 vs 1)
+- Sentiment: pride - 'pride' on 1/1 lexicon hits across 5 item(s)
+- Game state: result coverage in the last 30 h (1 item(s))
+- Commercial: campaign - Second Act QB19 Vintage Michigan Wolverines Shirt $23.00 (sellable) - SECOND ACT — the class behind QB19
+- Why fans care: Michigan fans treat recruiting as programme news. It is the one demand that runs all year, including the weeks with no game.
+- Tracked names: kyle whittingham (33 window mentions, FTI 73)
+  - Michigan Football Lands Major Recruiting Win Amid Coaching Uncertainty - Yahoo Sports (17 h ago) https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWxXZUNaazF0d0l3MmN4c1pRbkJxS0o4cE9lbTlwNE00eVN0SVhIa2lFNlRTLTI3N3Z6blk0aHd1X3I4eDRxQUNGTGZMZElnM0VFNVRLR3FkMlNYVDktR3o4T0p2LWQyMC1jbVFrSjhNMHp6c2FUdjZhdGRVQTNMUkRpMzd1T0pZVHFNVVdfZFVnNkNIZEtnNGt3Nm5TN29UOFV5YUNGUk91UQ?oc=5
+  - 3 Thoughts on Michigan Football's 2027 Recruiting Class - Sports Illustrated - google_news (2 d ago) https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzNYaHhtdk0xNTdxMmlCTlJOMTBTaGd5RVJ5VmFfbmVsbzY1T2dVRGpDVlB2WVVhRGZBa1MyNjV0SlVSUzg2UmZkNy1xNFlNcUZHU0ZPdFZjdUhObHdab253eG9lYU1Pa0o4VWFHSlhSejVFWkNWdlJhRlJnVlg2WFptVk5ET1U5VFJ0dVA5M1E3UTVBSUxnSW9OS2VnQzgwaUE?oc=5
+  - Wolverines welcome 25 new recruits as HC Kyle Whittingham builds future of Michigan football - ClickOnDetroit | WDIV Local 4 - google_news (2 d ago) https://news.google.com/rss/articles/CBMi6wFBVV95cUxNekY4SFgxZlg1X1RxZnl3MVk5b1RSWmtUS3dNcUlLdTlkb2Jma0ZHRlF4TWN6NVhUSkExd2kzQkdiYk5sc2ZrUUtXYzBNVEs1QzNPQTJQYzZZSzZDSEcySEUwUlJFbXlROUU5aHNqU05pSVJtVXVvSzR4SkUyajd0RFhKcmhQdy1sM2VEMjY2UkdiMS1RSnZYdUF3bElYLVVOdWtsRlFlU2dQV29vYkFFXzYxZ1Y2dDdVMldQell0eWdaMWNwM2ZrSFZqcTU2czd3SnBUVEJWMjQtamRsUmYxQjF0Z0pMbnN6TjdN?oc=5
+  - Michigan Signs 26 Student-Athletes to 2027 Football Recruiting Class - University of Michigan Athletics - google_news (3 d ago) https://news.google.com/rss/articles/CBMipgFBVV95cUxQeWJiN3llSHN5WF9DeHN1Yl9uamhzRDBPLWtySVRFekVySDJGcjV3b1NuZHdBX21tWmNBMDJuN3BkVmV6OUJtNmZqN0ZJaF9UTl9vckRnYVlqQUFtWXgwWm5UOUszYTJvbzE4TE1sSmpnaThZd21GSDlCVF9TTm5VdmdSM1c3QmwyemVaWDhwellBS3RGaURZTkJmOXM5czhoMk1aU1hB?oc=5
+
+### 5. Doomsday memory: defence and the pass rush - Dallas Cowboys
+- Level: SIGNAL · Confidence: 55% · ⚪ WATCH (fans are reacting but nothing on the shelf answers it yet)
+- Fan signal: "Zero to 100: When Dak faces No. 1 pass defense - Dallas Cowboys | Official Site of the Dallas Cowboys" - google_news (20 h ago)
+- Evidence: 4 reaction items (4.0 weighted) · 3 outlets · 0 utility listings excluded · 0 fan posts
+- Phrase velocity: → 0% / 1440 min (1 vs 1)
+- Sentiment: proud - 'proud' on 4/4 lexicon hits across 4 item(s)
+- Game state: next game in ~1 day(s)
 - Commercial: exact - Doomsday Defense Dallas Cowboys Shirt $21.99 (sellable) - DOOMSDAY DEFENSE
 - Why fans care: Dallas defence talk always drifts to the Doomsday era - the one defensive identity we own a design for.
-- Tracked names: dak prescott (6 window mentions, FTI 14); von miller (0 window mentions, FTI 0)
-  - Zero to 100: When Dak faces No. 1 pass defense - Dallas Cowboys | Official Site of the Dallas Cowboys - google_news (3 h ago) https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEgzdFRxOHM0VUdLRm5ld0wya05mek9DZ2tWb0ZQREg4dVlwX3BNMVBVWHMyR3Y1VEVMb3lvWG4zOXJFNnpXc2xDaElFczktX2RPZVkzWWttaktuMGpFODN6NEpmakZiUjZoWnhXTmsteV9xZHJUY196MERELVVDZEFNZ0Uydw?oc=5
-  - The Dallas Cowboys defense has cost Dak Prescott a chance at the NFL's MVP Award - PFF - google_news (1 d ago) https://news.google.com/rss/articles/CBMicEFVX3lxTE5uS3ZNVjctSEJncUl2ZHVqWnMyMnZqOFkydGVBN2FTa3hvM0JDc2RsbnhSbHNQS1ZRNWxzZmp6Q2tRWjJRd1gwODBIY3FWRm1nSzVGZ01sOXJqYm5FZmk5M2hTeFE3Wlc2YlJER2ppaU8?oc=5
-  - Von Miller had a perfect reaction after being cut by Cowboys - Broncos Wire - google_news (3 d ago) https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWVpiSFpKekxfcjh1bkZmR0RTdUM3VkF0U2xMaVUwT3hfcHdqSVB2clBDSHQzaGdoU21BdkNSOEh0aDhNXzBSZ1lPQmJtNGttZWQ0OHpjcU9aUno1cFI4eUxNUWpjS2VmU1BCaEdiMWNhcF9lTWc0R3hTMWM4YjR2a29uZEI1NXVwNVlTTnFSRFBEUXVOWC1NXy1zVS1MMndCZHRYR21NVEhsd19qRkJBRk1ySW1uSVZKUXFXQ216bmdlbno3UkE5TA?oc=5
+- Tracked names: dak prescott (6 window mentions, FTI 13); von miller (0 window mentions, FTI 0)
+  - Zero to 100: When Dak faces No. 1 pass defense - Dallas Cowboys | Official Site of the Dallas Cowboys - google_news (20 h ago) https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEgzdFRxOHM0VUdLRm5ld0wya05mek9DZ2tWb0ZQREg4dVlwX3BNMVBVWHMyR3Y1VEVMb3lvWG4zOXJFNnpXc2xDaElFczktX2RPZVkzWWttaktuMGpFODN6NEpmakZiUjZoWnhXTmsteV9xZHJUY196MERELVVDZEFNZ0Uydw?oc=5
+  - Von Miller Caught Off Guard by Cowboys Release, Details How Dallas Broke the News - Sports Illustrated - google_news (1 d ago) https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUExwUzB3VXpNdHByVXl2OG13eWg3U3QzZ0V2VDlvbG1QNWpQRm9GSFZRTDJPczFzTlA0RTZWZzVXNVZVdVZ2aGtiMkR0VzFQMUhzbmdNclVGUGZPaUx4aWJtVEt4NEN2RXN1T3ZoWTJ1UTRCUDFfY0Z0MGpiemdTQjdqYlBWYU9fSjJ3bW9IbE83X2pmWDBzU3BLVUItNExTVHJ6cDNqMXc?oc=5
+  - The Dallas Cowboys defense has cost Dak Prescott a chance at the NFL's MVP Award - PFF - google_news (2 d ago) https://news.google.com/rss/articles/CBMicEFVX3lxTE5uS3ZNVjctSEJncUl2ZHVqWnMyMnZqOFkydGVBN2FTa3hvM0JDc2RsbnhSbHNQS1ZRNWxzZmp6Q2tRWjJRd1gwODBIY3FWRm1nSzVGZ01sOXJqYm5FZmk5M2hTeFE3Wlc2YlJER2ppaU8?oc=5
+  - Von Miller claimed by NY Giants after being waived by Dallas Cowboys - Big Blue View - google_news (2 d ago) https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDRBUkJmdWNESGhxdFRwVjJVNW92NjA0M3VhdTZ4WWM0LU9Ga01sdjlFcjFMWTBaSWwtckdQMzg2WWxMQ2hiZWRJMjZwb3BQQ0FrUHc5YWdMMFI5cjVEMklRVENWU2JzVGtyRkVvWlF3S3NWM3ZVWGxKVWdxMG9IaE9DaUl4MlZhN2JJU3JzR3lrMUZqSXNkc2s1SzJyQkpROHNsTzB6dlp6cF9oaW56b25lZDZZOXdkd2N5VWhzb3ZtQQ?oc=5
 
 ## Filtered as HEADLINE (5)
 
-- BROWNS - No Fly Zone: the secondary wins the argument: 2 reaction item(s), 2 outlet(s), confidence 50% - not a reaction
-- BROWNS - Coaching: Monken's first season: 1 reaction item(s), 1 outlet(s), confidence 38% - not a reaction
-- PACKERS - Kraft extension: the front office pays its own: 1 reaction item(s), 1 outlet(s), confidence 32% - not a reaction
-- MICHIGAN - Go Blue: The Big House identity: 2 reaction item(s), 2 outlet(s), confidence 40% - not a reaction
-- MICHIGAN - Underwood era: QB19 in Ann Arbor: 1 reaction item(s), 1 outlet(s), confidence 34% - not a reaction
+- BROWNS - Coaching: Monken's first season: 1 reaction item(s), 1 outlet(s), confidence 39% - not a reaction
+- BROWNS - No Fly Zone: the secondary wins the argument: 1 reaction item(s), 1 outlet(s), confidence 37% - not a reaction
+- COWBOYS - Sunday night at the Giants: prime-time opener: 1 reaction item(s), 1 outlet(s), confidence 29% - not a reaction
+- PACKERS - Jordan Love era: 10 is the number: 2 reaction item(s), 2 outlet(s), confidence 51% - not a reaction
+- PACKERS - Kraft extension: the front office pays its own: 1 reaction item(s), 1 outlet(s), confidence 29% - not a reaction
 
 ## Article ideas (OPPORTUNITY+ only)
 
-- **[Medium] Michigan Wolverines: what the Go Blue faithful are actually saying about recruiting: the class built around qb19**
-  - Where: Michigan football culture (Ann Arbor)
-  - Angle: Fan-demand piece built on the live signal (Michigan WR Andrew Marsh to enter transfer portal), not on a headline recap.
-  - Link: https://gridironlocker.shop/second-act-qb19-vintage-football?collectionId=YYMlCmwgKG__&color=GILDAN-HEATHER_SPORT_GREY&productId=6aa1db87f1c6bb96a2648225
-  - Image: Second Act QB19 Vintage Michigan Wolverines Shirt mockup next to the moment that started it.
-
-- **[Quora] Why are Michigan Wolverines fans so focused on recruiting: the class built around qb19 right now?**
-  - Where: Michigan football / college football recruiting
-  - Angle: Answer the question a fan would actually type, then answer it properly.
-  - Link: https://gridironlocker.shop/second-act-qb19-vintage-football?collectionId=YYMlCmwgKG__&color=GILDAN-HEATHER_SPORT_GREY&productId=6aa1db87f1c6bb96a2648225
-  - Image: Simple stat/quote graphic - no product shot.
-
-- **[Reddit] Recruiting: the class built around QB19 - be a fan first in r/MichiganWolverines**
-  - Where: r/MichiganWolverines / r/CFB / r/collegefootball
-  - Angle: Join the existing thread instead of starting a promo post.
-  - Link: profile link only, if asked
-  - Image: None - text comment.
-
 - **[Medium] Cleveland Browns: what the Dawg Pound are actually saying about qb room: who is qb1 in cleveland**
   - Where: NFL fan culture (Dawg Pound / Cleveland sports)
-  - Angle: Fan-demand piece built on the live signal (An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract), not on a headline recap.
+  - Angle: Fan-demand piece built on the live signal (New Deshaun Watson updates: 2027 season and potential future with the Browns), not on a headline recap.
   - Link: https://gridironlocker.shop/make-them-know-your-name?collectionId=P19bpeU2x_Ng&color=GILDAN-DARK_CHOCOLATE&productId=6aa33fa01cdc8689e252dab3
   - Image: Make Them Know Your Name Cleveland Browns Shirt mockup next to the moment that started it.
 
@@ -127,6 +125,24 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 
 - **[Reddit] QB room: who is QB1 in Cleveland - be a fan first in r/Browns**
   - Where: r/Browns / r/DawgPoundByNature / r/nfl
+  - Angle: Join the existing thread instead of starting a promo post.
+  - Link: profile link only, if asked
+  - Image: None - text comment.
+
+- **[Medium] Green Bay Packers: what the Cheesehead Nation are actually saying about josh jacobs and the run game**
+  - Where: Packers fan culture (Cheesehead Nation)
+  - Angle: Fan-demand piece built on the live signal (Green Bay Packers' Josh Jacobs convicted of misdemeanor battery, fined $1,000 - ABC News), not on a headline recap.
+  - Link: https://viralstyle.com/kebystore/limited-edition-grb8
+  - Image: Cheesehead Nation Green Bay Packers Shirt mockup next to the moment that started it.
+
+- **[Quora] Why are Green Bay Packers fans so focused on josh jacobs and the run game right now?**
+  - Where: Green Bay Packers / NFC North
+  - Angle: Answer the question a fan would actually type, then answer it properly.
+  - Link: https://viralstyle.com/kebystore/limited-edition-grb8
+  - Image: Simple stat/quote graphic - no product shot.
+
+- **[Reddit] Josh Jacobs and the run game - be a fan first in r/GreenBayPackers**
+  - Where: r/GreenBayPackers / r/nfl
   - Angle: Join the existing thread instead of starting a promo post.
   - Link: profile link only, if asked
   - Image: None - text comment.
