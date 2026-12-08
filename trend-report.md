@@ -1,111 +1,112 @@
-# Hunt Report - 2026-12-07
+# Hunt Report - 2026-12-08
 
-Generated: 2026-12-07 19:12 UTC by src/hunter_intelligence.py
+Generated: 2026-12-08 04:27 UTC by src/hunter_intelligence.py
 
-Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 3 · ACTION 0 · HEADLINE 5
+Ladder: SIGNAL 0 · TREND 0 · OPPORTUNITY 1 · ACTION 2 · HEADLINE 6
 
 Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); x not_configured (Set X_BEARER_TOKEN to use the official X recent-search API.); facebook not_configured (Set META_PAGE_ID and META_PAGE_ACCESS_TOKEN for the official Meta Page feed API.)
 
 ## What to do right now
 
-**Post the Go Blue: The Big House identity angle for Michigan Wolverines on X (@gridironlocker1 first) now with M Vs. Everybody Michigan Wolverines Shirt - 74% confidence, OPPORTUNITY.**
+**Post the Doomsday memory: defence and the pass rush angle for Dallas Cowboys on X (@gridironlocker1 first) now with Doomsday Defense Dallas Cowboys Shirt - 77% confidence, ACTION.**
 
-- Product: M Vs. Everybody Michigan Wolverines Shirt https://gridironlocker.shop/m-vs-everybody?collectionId=YYMlCmwgKG__&color=GILDAN-NAVY&productId=6aa1e7c8047e2b3b0d59e904
+- Product: Doomsday Defense Dallas Cowboys Shirt https://viralstyle.com/kebystore/doomsday-defense-tee
 - Platform: X (@gridironlocker1 first) · Timing: now
-- Confidence: 74% (OPPORTUNITY) · 🟢 READY
-- Campaign: M VS EVERYBODY — Go Blue
-- Creative: Big House crowd shot + 'M vs Everybody'. Gifting angle, not gameday angle - it converts outside the season too.
-- Why: The evergreen identity buy - Michigan fans gift Go Blue apparel year round, and it does not depend on a result.
+- Confidence: 77% (ACTION) · 🟢 READY
+- Campaign: DOOMSDAY DEFENSE
+- Creative: Pass-rush moment → Doomsday Defense tee. Retro framing beats current-roster framing here; Parsons is not ours to sell.
+- Why: Dallas defence talk always drifts to the Doomsday era - the one defensive identity we own a design for.
 
 ## Opportunities (SIGNAL and above)
 
-### 1. Go Blue: The Big House identity - Michigan Wolverines
-- Level: OPPORTUNITY · Confidence: 74% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "Michigan Wolverines news: Kalen DeBoer watch is on, no bowl game, transfer portal departure" - GBMWolverine (8 h ago)
-- Evidence: 5 reaction items (5.0 weighted) · 5 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: ↑ 100% / 1440 min (2 vs 1)
-- Sentiment: pride - 'pride' on 5/6 lexicon hits across 5 item(s)
+### 1. Doomsday memory: defence and the pass rush - Dallas Cowboys
+- Level: ACTION · Confidence: 77% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Fan signal: "Seahawks vs. Cowboys live updates: Dallas' defense getting embarrassed in Seattle" - CBS Sports (1 h ago)
+- Evidence: 4 reaction items (5.0 weighted) · 4 outlets · 0 utility listings excluded · 0 fan posts
+- Phrase velocity: ↑ 100% / 240 min (2 vs 1)
+- Sentiment: proud - 'proud' on 4/4 lexicon hits across 4 item(s)
+- Game state: result coverage in the last 30 h (1 item(s))
+- Commercial: exact - Doomsday Defense Dallas Cowboys Shirt $21.99 (sellable) - DOOMSDAY DEFENSE
+- Why fans care: Dallas defence talk always drifts to the Doomsday era - the one defensive identity we own a design for.
+- Action: X (@gridironlocker1 first) - conversation post now (now)
+- Action: Threads - alternate angle (+20 min)
+- Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
+- Action: Pinterest - keyword pin of the matched design (+2 h)
+  - Seahawks vs. Cowboys live updates: Dallas' defense getting embarrassed in Seattle - CBS Sports - google_news (1 h ago) https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUVzcnRfOUdHSXJBemhjOVFYMEh6S3E0ZF9XTzdTekJlU2RZbmRRZG5XSzdKcHRaTnhXLTA2bWhTaEk3VVZUT3dYdUZUS19pQjdUdmdOd0t4T1dpY2Y2QVRBVE5YZ1VRRkdaQVJWdW9JZE1RQnhUZkdQSmI3UEJnMmZmTk5VdXl0MW51THE1X0kwNGNu?oc=5
+  - Dallas Cowboys defense makes embarrassing history against Seattle - Blogging The Boys - google_news (2 h ago) https://news.google.com/rss/articles/CBMipAFBVV95cUxObmk3ZmxTVFhQNFNkbml3a2kwRE5ZTGNRaFJ4SmdJOE1McE9ELWlVVVAzZjcyZE51d2ZWcUloVEJHcHYwQTQzeGp3RDN3Mlo3bmJIRG41bHFpSUs4NFVDZFZlM0lvb0hKckhnd19CTEc2dmMyeFpmNWFjZTRrTUtfUDhkalNZU25tQmExel9OZ2pWTlhzVjN5WUhHM1lsOHVpaE90LQ?oc=5
+  - Dallas Cowboys Get Roster Boost on Defense Before Week 13 vs. Seahawks - Sports Illustrated - google_news (7 h ago) https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaE9CZWR6NmE0N1B3b1lDNWtnQzRuR0RCZ1B0VDE0Q0ZFNnlfeHRJTEhmcTQxQXhYZGV0SFlJb19paDdqMDk4dkM3U0pkT2J1cnJ0cG92QjBONWpxcEVNaEUzbWl2enBENDJEX200OE9sM3FlSDQzdE1IRDFQemtEaGtqUUtRM1FXcGtwQklUYXdjNE1Ta2J0OU10QndsUzVUaE5pd0xaWDU?oc=5
+  - Mailbag: Will Porter Jr. shadow Smith-Njigba? - Dallas Cowboys | Official Site of the Dallas Cowboys - google_news (11 h ago) https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0E1Z0Qwb2dtTm1sUUVId2xIUXJObWJPb2pMY3I4ZWhLUkJtZk1XMDRqcmdoZTdndjVuemlWME9kM3N4cXA5Q3d2QTVNb3d0MUt0aU1OdlR5M29mWnBITGJCWl9GVHlQNFpfcTlrUTEtd3ducjdQRHRBTjMxWGZjVzJSWQ?oc=5
+
+### 2. QB room: who is QB1 in Cleveland - Cleveland Browns
+- Level: ACTION · Confidence: 76% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Fan signal: "Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt" - ESPN (2 d ago)
+- Evidence: 9 reaction items (9.0 weighted) · 7 outlets · 0 utility listings excluded · 0 fan posts
+- Phrase velocity: ↑ 100% / 1440 min (4 vs 2)
+- Sentiment: anxious - 'anxious' on 3/7 lexicon hits across 9 item(s)
+- Game state: result coverage in the last 30 h (2 item(s))
+- Commercial: campaign - Make Them Know Your Name Cleveland Browns Shirt $23.00 (sellable) - THEY FORGOT WHO I AM — QB1 belief
+- Why fans care: The whole fanbase is arguing one question: who starts. That is a belief argument, and belief is what a QB tee sells.
+- Tracked names: shedeur sanders (46 window mentions, FTI 100); deshaun watson (37 window mentions, FTI 80)
+- Action: X (@gridironlocker1 first) - conversation post now (now)
+- Action: Threads - alternate angle (+20 min)
+- Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
+- Action: Pinterest - keyword pin of the matched design (+2 h)
+  - Falcons rule out QB Michael Penix Jr. (left shoulder) for Week 14 game vs. Browns - NFL.com - google_news (10 h ago) https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTZWejYzb0ZCX1JVOHdGVjBHaS1KSU5wZllPOUZTdHJJaV9nUzRxeWVDQmlhNE82Ry1oU0xEZmJLWXNRTmV0OGRwT25sM2ZoVm4tYjFPeXRmTDNBOUxEeGY2TEx4WHdnRVlxY0EwRWVUcEhUSWowNTZxTmgxcnpGVG02SUx3bFRpT2ln?oc=5
+  - Shedeur Sanders crushes first test. 5 more to go. - Andscape - google_news (11 h ago) https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGs5bjRCZ1o0a1k3NVhTRm5qakVKUDk2Wnl0LVVDY1N0VGl1NHExdndwR0FhQXFSOGlLeWtSMVZqU1FMakh1UUlTVjJmWlRHUVIxQzJKVTRRQXR5dkpLZU1IQzlrNTMyT1dOajFKMHhudkI3TkVwLWtFMno2NHJxVXg5bEp5cUxZbDRXZjVhLUU3TDJjY0JB?oc=5
+  - Shedeur Sanders keeps God at the top of his mind after Browns pull off divisional victory - Fox News - google_news (16 h ago) https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEFsSTF5LU5ZWnczNVF3UW53NkNtaXpOcEFjX2dHZGNROHlNY1dHaGlkTzJwY2Y3ZGdXaTJnZ3pMMTNYT253VmczVC1QeC1UTkdqWGVRYUZhdVpGUnZYZG9pWXhVS3F1OWJFcDNNQ1JveThlTldncmNxSkNXUWZ0UEhrT05JaERsQjQ4QklIaHhpNUV2Z292YXpPV2otd2hvTmVnaklzMA?oc=5
+  - The Browns’ Shedeur Sanders Era is here and it looks … promising? - The Guardian - google_news (18 h ago) https://news.google.com/rss/articles/CBMiigFBVV95cUxOVlMxSlhDdUdtYWdwZGk1TFhHaExRSVNNNi1RcThEMXhPeUFya2pvM2QwOGRsT0c0cjg2MUZBWER1QVhPSDlRTEJFVlJsTGJnWFl3eURxVlUzNXk2OVJVb1RmU256ZXp5am5TTEpXaUJjcWFKR09Cc2h2TVpOQW5QUHBFSFhBZ0JDMkE?oc=5
+
+### 3. Go Blue: The Big House identity - Michigan Wolverines
+- Level: OPPORTUNITY · Confidence: 71% · 🟢 READY (matched design, posting window open, evidence under 12 h)
+- Fan signal: "Michigan Football Transfer Portal Update: Five Wolverines Expected To Depart" - Yahoo Sports (2 h ago)
+- Evidence: 6 reaction items (6.0 weighted) · 2 outlets · 0 utility listings excluded · 0 fan posts
+- Phrase velocity: ↑ 100% / 240 min (2 vs 1)
+- Sentiment: pride - 'pride' on 6/7 lexicon hits across 6 item(s)
 - Game state: next game in ~5 day(s)
 - Commercial: exact - M Vs. Everybody Michigan Wolverines Shirt $23.00 (sellable) - M VS EVERYBODY — Go Blue
 - Why fans care: The evergreen identity buy - Michigan fans gift Go Blue apparel year round, and it does not depend on a result.
-- Tracked names: kyle whittingham (38 window mentions, FTI 79)
+- Tracked names: kyle whittingham (33 window mentions, FTI 72)
 - Action: X (@gridironlocker1 first) - conversation post now (now)
 - Action: Threads - alternate angle (+20 min)
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
 - Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Michigan football coaching search: Who could be next for Wolverines? - Yahoo Sports - google_news (5 h ago) https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUUydnlsa3Z1N3gzWjhSUzNWVk1DdTFHTFB3RmdCWEdVc1NiUUl6OGJManAxdEE2RUdKcm41SmU3ZF83alVSa0VoOVdFZ3BicFNGT0NTaGNrSVhHakRmMUlMS3FxUEpxTl9hVkVNVlUwSVRYdXR4VVMtSmdCRFViaDJpVk9wb09uM2RaX2dvSFowaGRrNzk1UXppYUJNcnM3Q2FFcVhRRGc?oc=5
-  - Michigan Wolverines news: Kalen DeBoer watch is on, no bowl game, transfer portal departure - GBMWolverine - google_news (8 h ago) https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZKcnNFcHpmM3lNQ3AtOHdhbGVBMWZlSXdRNldPQTZBN1ZWaVQ1UGE5d2UwdG90WkhxbzZhb05uOGxzeUxRaUxTYTgwTWJRU3htRkdaeEdKMGZoUUhGSmJOOC1hTU5VT3JIbnZ4elo0RUFPZVpxajBmZEU1dmF1NHcxYzdTaGpxODMweVVXWmVyQV9QNGlnRFJRaXlNWWFtTjNuUG03V3E1NC1kcEVmYS1uRQ?oc=5
-  - Michigan Football HC Hot Board: 8 Names Wolverines Should Call - Sports Illustrated (1 d ago) https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcERYOFNJcXFZNjVDT3RaclBlSVBZYUh0Y0FBU1BtQWJoQ2Z2MWtJT3oyTmlhQ2JfanJtY0tzZUttWjJIbkFpVU5WMEV3dUpFZTJQNUZpZm1ON1gwWVVReG9KUVQ0UV9hWGNFRG9yUWlPSEtqeTRjYXFyNi1XZHRJUFhrWVZtNGVzeDRmTmc3dngwdW9Tc3UtOGxBaXdnUUFhaHZmZG9tb2pYdw?oc=5
-  - Michigan Wolverines vs No. 21 Ohio State Buckeyes Highlights | FOX College Football - FOX Sports (9 d ago) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GS3A5UWZ6UEpyVEM2eURmR0dSd0YxX01xZ21rZmdFenFDOUVneGFxd29XN0xFUE5XRF9RVDlUT0dfelZjbkp4YjNuOF9JeUMwZEp1eGs1anZXYVpoRFhBUmJR?oc=5
+  - Michigan Football Transfer Portal Update: Five Wolverines Expected To Depart - Yahoo Sports - google_news (2 h ago) https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjJwTFRWTWI2U1pyMmdFb3VjWldQZ204Qm1rcEktYzFEU2pNNzJZLVVOSkhSbDNGR1BfV0tBRktNeERydkZfdzNOTU5jNG1DTzYyQlFnYnFaOEhFSXk3a1UxTk9qdE9mQnNhN2FGV3BORWJpMV9xQzFWZDdwTlF1blNUdnNjaC1QZEtXaU9fWkY5SW9UcG9EMjVJUVJxQWVLTnVKcnJiOA?oc=5
+  - 3 Michigan football coaching candidates after Kalen DeBoer spurns Wolverines - Yahoo Sports - google_news (4 h ago) https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdW4wQmVHY3pHUlEyN2x2R0t6SDd6VXY0UWRUVnZGYU81TFB0bVNKQ19kOW9HMjlaQTh0N183cXZXWHZXa09MREtEeHNzQXpYN0xuaTRLRlFwYXdMcnRrSEZPdXo5YkhwaEljOEdEbS1Bbl95TEZNcjBFTXkzYmhwYkNnVk42S2MwNk1CWlo1b2hSWVVwRDBCczhDdVRtZHpucldlM3VuV1U?oc=5
+  - “Don’t Do It Michigan, Wait for Jake Dickert”: Analyst Advises Wolverines to Stay Away From Kalen DeBoer Amid Kyle Whittingham Replacement Buzz - Yahoo Sports - google_news (6 h ago) https://news.google.com/rss/articles/CBMilAFBVV95cUxNazZjeUJjdFg4QldMcFFhMkpVLXN3emtzZ2ktamJlYkxqSk9XanU5NUlzN1BCd0RmeWJDRWZaTWZPSEdvNVAtVGFsT09oTFpsblhEWk0xeW44UnpOcmNYUlIzNmpvQTBPeEFXVC1xYnVRMTBMTjQtWDhOTFJOTDdPejIxdjlTdDA4MGZ4WFUzbUxZTW5q?oc=5
+  - Michigan football rumors: Wolverines’ next 2 top options if Kalen DeBoer stays at Alabama - Yahoo Sports (1 d ago) https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGc2eU0yMVhpbXZvemVDVFQ0ekZuckNGbjdQQWlFM2ZDT0pVMlZGNHNGQXBwd3M3TjVqWnU4SURNM2lRbXFVSlpmaFB4YkNNQnI0cFkwandEems5andzN3BrajQ4NF9PaVREb1F1R21VRFZQcER0TGtCaERJNXZZNzVxUWlwaElRdXNRZ21rcnJlZHZtWjNwQ0NhYU9NSDRzcGllbllzOEMwZw?oc=5
 
-### 2. QB room: who is QB1 in Cleveland - Cleveland Browns
-- Level: OPPORTUNITY · Confidence: 74% · 🟡 PREP (matched, but the posting window is closed or the evidence is ageing)
-- Fan signal: "Browns score vs. Bengals. Shedeur Sanders helps Cleveland win ‘Battle of Ohio’" - Akron Beacon Journal (22 h ago)
-- Evidence: 6 reaction items (7.0 weighted) · 6 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: ↑ 100% / 1440 min (2 vs 1)
-- Sentiment: proud - 'proud' on 6/10 lexicon hits across 6 item(s)
-- Game state: result coverage in the last 30 h (5 item(s))
-- Commercial: campaign - Make Them Know Your Name Cleveland Browns Shirt $23.00 (sellable) - THEY FORGOT WHO I AM — QB1 belief
-- Why fans care: The whole fanbase is arguing one question: who starts. That is a belief argument, and belief is what a QB tee sells.
-- Tracked names: shedeur sanders (48 window mentions, FTI 100); deshaun watson (35 window mentions, FTI 73)
-- Action: X (@gridironlocker1 first) - conversation post now (now)
-- Action: Threads - alternate angle (+20 min)
-- Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
-- Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Browns score vs. Bengals. Shedeur Sanders helps Cleveland win ‘Battle of Ohio’ - Akron Beacon Journal - google_news (22 h ago) https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQWZlY0JQTmw1cXFPUl9QVEZFdjVWbFJUVGs1YS1mX1N4REl4NW0zNlVMSmJXSHctaEdkTVZ3TTlnc3FCek5TWkNIYlRxRDZnbjNhLXRzbDNaUWJJcW9TVnpGbWZxQTJXMDNIS1B5SlhmbEVwREU1SUpTUkFISzU4MHllUGphaGdYcmc0YU5qMmE2dkF4dVlpWWw4WXpEWWg2NF9LWXlabGVVMGZDeHlmRUlsc1VQNndmVGNPVUhrN2x2VkhJX0hidDJxNXhNZVBzaExBaENGSXAtVUFV?oc=5
-  - Shedeur Sanders helps keep the Cleveland Browns’ playoff hopes alive - NBC News (20 h ago) https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnpBaU15QVlWUVN6UklXclNzR00yUGVad1BOSVNldGZLbVdKU2ZJLVV3TnFhb2FzOWx0Z3RXWmxia2d1YTdSY2ExS0NtNENxQ1AybUM5UHREcmRMRnFDTVQwYU92eXdwanRaVTRZbGp6VDlsX01uczF6a2VyTTlqYjJ1dXp0bUg2VUE0dnhBQ0V1OE1RdmRkb3F1OC1kX2NIWkFn?oc=5
-  - Cleveland Browns Name Shedeur Sanders Starting QB - Yahoo Sports (1 d ago) https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTExUEZoZHFFSTNaZ0p3YjRrblYtOG11amVrQ0pmU3owaUxTZnpvVHF5QWtEaHRTbzg2dW42Q3V4U0dtR3R4TFc2WFF2b2Y2QnF3WEFxQjR0TnpFNXlWenIzLWwyaTA4QUt3bW5mQ2Q2R2h2TUV3cXNFUUs1X2FETUtRRWpsbjdJOEdlMW5Dbmw3ckd3?oc=5
-  - An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract - CBS Sports (5 d ago) https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3E4MWZWa1dGWjd2OEFzeVNYM1J3MUdyM1hIVlBTZmE4WWFJbl9DS2JyNjNFLXZZV1FrS25ZV1RDa0xQSzVkcnJGWjV2UlhveUJrVF9UdWJTaXlMV0lDX0VsZGZaRlNzSDRSbFRKbjVWWnFaYmFPZnprOVVPSG03N2hZTTdnQXBnNUp4QW9FX1E5Y0doVl9ja0NOTG5nOVFtQ2ZoX3VuUUtaZw?oc=5
+## Filtered as HEADLINE (6)
 
-### 3. Recruiting: the class built around QB19 - Michigan Wolverines
-- Level: OPPORTUNITY · Confidence: 62% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "Michigan CB, Ex-Purdue Commit Leaving for Transfer Portal" - Yahoo Sports (55 min ago)
-- Evidence: 4 reaction items (5.0 weighted) · 3 outlets · 0 utility listings excluded · 0 fan posts
-- Phrase velocity: new - 1 item in last 60 min, none in the window before
-- Sentiment: anxious - 'anxious' on 3/4 lexicon hits across 4 item(s)
-- Game state: next game in ~5 day(s)
-- Commercial: campaign - Second Act QB19 Vintage Michigan Wolverines Shirt $23.00 (sellable) - SECOND ACT — the class behind QB19
-- Why fans care: Michigan fans treat recruiting as programme news. It is the one demand that runs all year, including the weeks with no game.
-- Action: X (@gridironlocker1 first) - conversation post now (now)
-- Action: Threads - alternate angle (+20 min)
-- Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
-- Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Michigan Football Lands Major Recruiting Win Amid Coaching Uncertainty - Yahoo Sports (3 d ago) https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWxXZUNaazF0d0l3MmN4c1pRbkJxS0o4cE9lbTlwNE00eVN0SVhIa2lFNlRTLTI3N3Z6blk0aHd1X3I4eDRxQUNGTGZMZElnM0VFNVRLR3FkMlNYVDktR3o4T0p2LWQyMC1jbVFrSjhNMHp6c2FUdjZhdGRVQTNMUkRpMzd1T0pZVHFNVVdfZFVnNkNIZEtnNGt3Nm5TN29UOFV5YUNGUk91UQ?oc=5
-  - Michigan CB, Ex-Purdue Commit Leaving for Transfer Portal - Yahoo Sports - google_news (55 min ago) https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXhUSGR5MnN2cGNodnlwRm5rc3dUel9yQWowaDZHNDc5bmQwWHp3VEtyR3l3T2QzZXlhTzRpa1BoWVVXWnREX3VzYm1UU0xFU0VGUE1PQXlZNFIwUmtZcDFCYXEtSmctTWVsdDd5Vmx4enpSNDFPcXZOcktCMDJDNVZ6MWktb3J1WmhfWWtXNC1BejJlbFVPV3dB?oc=5
-  - Michigan Wolverines news: Kalen DeBoer watch is on, no bowl game, transfer portal departure - GBMWolverine - google_news (8 h ago) https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZKcnNFcHpmM3lNQ3AtOHdhbGVBMWZlSXdRNldPQTZBN1ZWaVQ1UGE5d2UwdG90WkhxbzZhb05uOGxzeUxRaUxTYTgwTWJRU3htRkdaeEdKMGZoUUhGSmJOOC1hTU5VT3JIbnZ4elo0RUFPZVpxajBmZEU1dmF1NHcxYzdTaGpxODMweVVXWmVyQV9QNGlnRFJRaXlNWWFtTjNuUG03V3E1NC1kcEVmYS1uRQ?oc=5
-  - Michigan football transfer portal tracker: Who's coming, going at U-M - Detroit Free Press - google_news (22 h ago) https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3VadmhqTzF3UGthV3V4eUZqUG9TR2JMOUpCSFQxY016dWhlUXB1NHhIZU83UXlvY3J5cHp0eF94NW1QdjQ5T1JoN3M4N1RyUlhrdUdSX2R4WjRZSDVtRG5kMklybHFYZ0Y0SkJublhCRGlSVnlJVFowS0R5eHVhOWNCMVRzWFp0VGl6M2xoYTRWc1ZmbzQ4QkphYlNUUkd6WXZMVEdwTHI1STc1QnluTWdOYnFVSHkwVDZyNGFiUjMxeURna0swaUxiem51M1BMSWtybVE5YTRWRFFE?oc=5
-
-## Filtered as HEADLINE (5)
-
-- COWBOYS - Doomsday memory: defence and the pass rush: 2 reaction item(s), 2 outlet(s), confidence 63% - not a reaction
-- COWBOYS - Sunday night at the Giants: prime-time opener: 1 reaction item(s), 1 outlet(s), confidence 42% - not a reaction
-- PACKERS - Jordan Love era: 10 is the number: 1 reaction item(s), 1 outlet(s), confidence 37% - not a reaction
-- PACKERS - Josh Jacobs and the run game: 1 reaction item(s), 1 outlet(s), confidence 34% - not a reaction
+- BROWNS - Counted out: the prove-them-wrong window: 1 reaction item(s), 1 outlet(s), confidence 34% - not a reaction
+- COWBOYS - Sunday night at the Giants: prime-time opener: 0 reaction item(s), 1 outlet(s), confidence 30% - not a reaction
+- PACKERS - Jordan Love era: 10 is the number: 1 reaction item(s), 1 outlet(s), confidence 32% - not a reaction
 - PACKERS - Kraft extension: the front office pays its own: 1 reaction item(s), 1 outlet(s), confidence 29% - not a reaction
+- MICHIGAN - Respond: nothing given, everything earned: 2 reaction item(s), 2 outlet(s), confidence 46% - not a reaction
+- MICHIGAN - Recruiting: the class built around QB19: 2 reaction item(s), 2 outlet(s), confidence 44% - not a reaction
 
 ## Article ideas (OPPORTUNITY+ only)
 
-- **[Medium] Michigan Wolverines: what the Go Blue faithful are actually saying about go blue: the big house identity**
-  - Where: Michigan football culture (Ann Arbor)
-  - Angle: Fan-demand piece built on the live signal (Michigan Wolverines news: Kalen DeBoer watch is on, no bowl game, transfer portal departure), not on a headline recap.
-  - Link: https://gridironlocker.shop/m-vs-everybody?collectionId=YYMlCmwgKG__&color=GILDAN-NAVY&productId=6aa1e7c8047e2b3b0d59e904
-  - Image: M Vs. Everybody Michigan Wolverines Shirt mockup next to the moment that started it.
+- **[Medium] Dallas Cowboys: what the America's Team faithful are actually saying about doomsday memory: defence and the pass rush**
+  - Where: Cowboys fan culture (Texas football)
+  - Angle: Fan-demand piece built on the live signal (Seahawks vs. Cowboys live updates: Dallas' defense getting embarrassed in Seattle), not on a headline recap.
+  - Link: https://viralstyle.com/kebystore/doomsday-defense-tee
+  - Image: Doomsday Defense Dallas Cowboys Shirt mockup next to the moment that started it.
 
-- **[Quora] Why are Michigan Wolverines fans so focused on go blue: the big house identity right now?**
-  - Where: Michigan football / college football recruiting
+- **[Quora] Why are Dallas Cowboys fans so focused on doomsday memory: defence and the pass rush right now?**
+  - Where: Dallas Cowboys / NFC East
   - Angle: Answer the question a fan would actually type, then answer it properly.
-  - Link: https://gridironlocker.shop/m-vs-everybody?collectionId=YYMlCmwgKG__&color=GILDAN-NAVY&productId=6aa1e7c8047e2b3b0d59e904
+  - Link: https://viralstyle.com/kebystore/doomsday-defense-tee
   - Image: Simple stat/quote graphic - no product shot.
 
-- **[Reddit] Go Blue: The Big House identity - be a fan first in r/MichiganWolverines**
-  - Where: r/MichiganWolverines / r/CFB / r/collegefootball
+- **[Reddit] Doomsday memory: defence and the pass rush - be a fan first in r/cowboys**
+  - Where: r/cowboys / r/Dallas_Cowboys / r/nfl
   - Angle: Join the existing thread instead of starting a promo post.
   - Link: profile link only, if asked
   - Image: None - text comment.
 
 - **[Medium] Cleveland Browns: what the Dawg Pound are actually saying about qb room: who is qb1 in cleveland**
   - Where: NFL fan culture (Dawg Pound / Cleveland sports)
-  - Angle: Fan-demand piece built on the live signal (Browns score vs. Bengals. Shedeur Sanders helps Cleveland win ‘Battle of Ohio’), not on a headline recap.
+  - Angle: Fan-demand piece built on the live signal (Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt), not on a headline recap.
   - Link: https://gridironlocker.shop/make-them-know-your-name?collectionId=P19bpeU2x_Ng&color=GILDAN-DARK_CHOCOLATE&productId=6aa33fa01cdc8689e252dab3
   - Image: Make Them Know Your Name Cleveland Browns Shirt mockup next to the moment that started it.
 
@@ -121,19 +122,19 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
   - Link: profile link only, if asked
   - Image: None - text comment.
 
-- **[Medium] Michigan Wolverines: what the Go Blue faithful are actually saying about recruiting: the class built around qb19**
+- **[Medium] Michigan Wolverines: what the Go Blue faithful are actually saying about go blue: the big house identity**
   - Where: Michigan football culture (Ann Arbor)
-  - Angle: Fan-demand piece built on the live signal (Michigan CB, Ex-Purdue Commit Leaving for Transfer Portal), not on a headline recap.
-  - Link: https://gridironlocker.shop/second-act-qb19-vintage-football?collectionId=YYMlCmwgKG__&color=GILDAN-HEATHER_SPORT_GREY&productId=6aa1db87f1c6bb96a2648225
-  - Image: Second Act QB19 Vintage Michigan Wolverines Shirt mockup next to the moment that started it.
+  - Angle: Fan-demand piece built on the live signal (Michigan Football Transfer Portal Update: Five Wolverines Expected To Depart), not on a headline recap.
+  - Link: https://gridironlocker.shop/m-vs-everybody?collectionId=YYMlCmwgKG__&color=GILDAN-NAVY&productId=6aa1e7c8047e2b3b0d59e904
+  - Image: M Vs. Everybody Michigan Wolverines Shirt mockup next to the moment that started it.
 
-- **[Quora] Why are Michigan Wolverines fans so focused on recruiting: the class built around qb19 right now?**
+- **[Quora] Why are Michigan Wolverines fans so focused on go blue: the big house identity right now?**
   - Where: Michigan football / college football recruiting
   - Angle: Answer the question a fan would actually type, then answer it properly.
-  - Link: https://gridironlocker.shop/second-act-qb19-vintage-football?collectionId=YYMlCmwgKG__&color=GILDAN-HEATHER_SPORT_GREY&productId=6aa1db87f1c6bb96a2648225
+  - Link: https://gridironlocker.shop/m-vs-everybody?collectionId=YYMlCmwgKG__&color=GILDAN-NAVY&productId=6aa1e7c8047e2b3b0d59e904
   - Image: Simple stat/quote graphic - no product shot.
 
-- **[Reddit] Recruiting: the class built around QB19 - be a fan first in r/MichiganWolverines**
+- **[Reddit] Go Blue: The Big House identity - be a fan first in r/MichiganWolverines**
   - Where: r/MichiganWolverines / r/CFB / r/collegefootball
   - Angle: Join the existing thread instead of starting a promo post.
   - Link: profile link only, if asked

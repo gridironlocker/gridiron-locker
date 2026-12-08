@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 48,
+ "peak_mentions": 46,
  "stats": {
   "products": 97,
   "collections": 4,
@@ -19,7 +19,7 @@
  "fti_rows": [
   {
    "name": "shedeur sanders",
-   "mentions": 48,
+   "mentions": 46,
    "index": 100,
    "status": "trending",
    "gap": false,
@@ -27,27 +27,27 @@
    "collection": "cleveland-browns"
   },
   {
-   "name": "kyle whittingham",
-   "mentions": 38,
-   "index": 79,
-   "status": "trending",
-   "gap": true,
-   "shoppable": false,
-   "collection": "michigan"
-  },
-  {
    "name": "deshaun watson",
-   "mentions": 35,
-   "index": 73,
+   "mentions": 37,
+   "index": 80,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "cleveland-browns"
   },
   {
+   "name": "kyle whittingham",
+   "mentions": 33,
+   "index": 72,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "michigan"
+  },
+  {
    "name": "dak prescott",
-   "mentions": 8,
-   "index": 17,
+   "mentions": 6,
+   "index": 13,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -56,16 +56,7 @@
   {
    "name": "jordan love",
    "mentions": 4,
-   "index": 8,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "green-bay-packers"
-  },
-  {
-   "name": "micah parsons",
-   "mentions": 4,
-   "index": 8,
+   "index": 9,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -73,12 +64,30 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 3,
-   "index": 6,
+   "mentions": 4,
+   "index": 9,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "green-bay-packers"
+  },
+  {
+   "name": "micah parsons",
+   "mentions": 4,
+   "index": 9,
+   "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "green-bay-packers"
+  },
+  {
+   "name": "bryce underwood",
+   "mentions": 2,
+   "index": 4,
+   "status": "steady",
+   "gap": false,
+   "shoppable": true,
+   "collection": "michigan"
   },
   {
    "name": "ceedee lamb",
@@ -90,6 +99,15 @@
    "collection": "dallas-cowboys"
   },
   {
+   "name": "todd monken",
+   "mentions": 2,
+   "index": 4,
+   "status": "steady",
+   "gap": false,
+   "shoppable": false,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "denzel ward",
    "mentions": 1,
    "index": 2,
@@ -97,24 +115,6 @@
    "gap": false,
    "shoppable": true,
    "collection": "cleveland-browns"
-  },
-  {
-   "name": "todd monken",
-   "mentions": 1,
-   "index": 2,
-   "status": "steady",
-   "gap": false,
-   "shoppable": false,
-   "collection": "cleveland-browns"
-  },
-  {
-   "name": "bryce underwood",
-   "mentions": 0,
-   "index": 0,
-   "status": "quiet",
-   "gap": false,
-   "shoppable": true,
-   "collection": "michigan"
   },
   {
    "name": "jj mccarthy",
@@ -182,27 +182,27 @@
  ],
  "gaps": [
   {
-   "name": "kyle whittingham",
-   "mentions": 38,
-   "index": 79,
-   "status": "trending",
-   "gap": true,
-   "shoppable": false,
-   "collection": "michigan"
-  },
-  {
    "name": "deshaun watson",
-   "mentions": 35,
-   "index": 73,
+   "mentions": 37,
+   "index": 80,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "cleveland-browns"
   },
   {
+   "name": "kyle whittingham",
+   "mentions": 33,
+   "index": 72,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "michigan"
+  },
+  {
    "name": "dak prescott",
-   "mentions": 8,
-   "index": 17,
+   "mentions": 6,
+   "index": 13,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -210,8 +210,8 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 3,
-   "index": 6,
+   "mentions": 4,
+   "index": 9,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -232,8 +232,8 @@
    "gaps": [
     {
      "name": "deshaun watson",
-     "mentions": 35,
-     "index": 73,
+     "mentions": 37,
+     "index": 80,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -271,16 +271,16 @@
      "pub": "Mon, 07 Dec 2026 17:06:57 GMT"
     },
     {
-     "title": "Cleveland Browns Name Shedeur Sanders Starting QB",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTExUEZoZHFFSTNaZ0p3YjRrblYtOG11amVrQ0pmU3owaUxTZnpvVHF5QWtEaHRTbzg2dW42Q3V4U0dtR3R4TFc2WFF2b2Y2QnF3WEFxQjR0TnpFNXlWenIzLWwyaTA4QUt3bW5mQ2Q2R2h2TUV3cXNFUUs1X2FETUtRRWpsbjdJOEdlMW5Dbmw3ckd3?oc=5",
-     "source": "Yahoo Sports",
-     "pub": "Sun, 06 Dec 2026 15:37:25 GMT"
-    },
-    {
      "title": "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3E4MWZWa1dGWjd2OEFzeVNYM1J3MUdyM1hIVlBTZmE4WWFJbl9DS2JyNjNFLXZZV1FrS25ZV1RDa0xQSzVkcnJGWjV2UlhveUJrVF9UdWJTaXlMV0lDX0VsZGZaRlNzSDRSbFRKbjVWWnFaYmFPZnprOVVPSG03N2hZTTdnQXBnNUp4QW9FX1E5Y0doVl9ja0NOTG5nOVFtQ2ZoX3VuUUtaZw?oc=5",
      "source": "CBS Sports",
      "pub": "Wed, 02 Dec 2026 21:06:00 GMT"
+    },
+    {
+     "title": "Bengals Fall to Browns 27-10 | POSTGAME RECAP, NOTES & QUOTES",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdy1IeHgtbGFqdl9KaHRxZmR4dmRyaTdCMUx1N2p1SHZMQ18yNW1yUGM5SmZKbnNuM0EyV3czU0hJREtVQ2txOXBoaDFIOUU3VkNMcWt2Ymh4Z004dzMzNDI1V0oyTUprLVlyYnBPLXpqdURjQmxzVkZ1RWVtczJveHE2Qk9HTDRhTjlJX1lOb1hHS1N3?oc=5",
+     "source": "Cincinnati Bengals",
+     "pub": "Sun, 06 Dec 2026 23:16:06 GMT"
     }
    ],
    "fti_count": 7
@@ -298,8 +298,8 @@
    "gaps": [
     {
      "name": "dak prescott",
-     "mentions": 8,
-     "index": 17,
+     "mentions": 6,
+     "index": 13,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -309,17 +309,17 @@
    "top_terms": [
     "cowboys",
     "dallas",
-    "miller",
     "seattle",
-    "defensive",
-    "predictions",
-    "injury",
-    "watch"
+    "miller",
+    "watch",
+    "time",
+    "monday",
+    "schottenheimer"
    ],
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Updates: Booker, Lawrence questionable vs. SEA",
+     "title": "Updates: Booker returns to action vs. Seahawks",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xa18zanNFenFQcEhPYjVIeXBrT3Z5cnhHTjFnLXVqZ0phOWlDeThhb2lHVlFzMWYyU29CNV8tSUpNYlNkZjRDNUplekN0RGZHQWp6YURpZmljOUplbWIxN1loQlR5TmM?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
      "pub": "Thu, 03 Dec 2026 14:57:51 GMT"
@@ -328,7 +328,7 @@
      "title": "Picks And Predictions For Week 13 vs. Dallas Cowboys",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaURVTThCQ2VSSm50cTBQeEs3UERxb2FrSTZmVFFFdFFWbTZGbllCNkxXSEVwN3BjMzJicDJKV2dnWWh0Qmt0Q2tlbk1QOUVmcmI0aktjbzh5aEpuM0FKZmplVTdoajVnVDIxbzluUXNIRTVaU2xFQXVpdjg1dUVXUzRzcWJ3elVLUk9fcjVn?oc=5",
      "source": "Seattle Seahawks",
-     "pub": "Fri, 04 Dec 2026 21:56:55 GMT"
+     "pub": "Sun, 06 Dec 2026 21:43:45 GMT"
     },
     {
      "title": "Brian Schottenheimer: Cowboys need to 'keep our eyes forward'",
@@ -364,8 +364,8 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 3,
-     "index": 6,
+     "mentions": 4,
+     "index": 9,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -377,18 +377,18 @@
     "green",
     "orleans",
     "playoff",
-    "watch",
     "injury",
+    "watch",
     "time",
-    "golden"
+    "love"
    ],
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Packers defeat Saints, 33-20",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NSjh1di1zYUJhZ09rbm1GcFF3em9GU21sVmhXNldJRFI2eG8yUjJQYkVXSHFTTU9oNTFqM204NG9xNG1VSU8tczN6alYwa2FwV1lzLXF0WFlZbUo1NXpDY1V0MjhRRUhJS3h5VWlXRm53WUhwcVkyRm9KMFA?oc=5",
+     "title": "Rapid reaction: Packers got the win, but still need to be better",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS0FuSTBnSnRDeHRzMDc5LXNhSkdackZlWlcwM0VxUm9SY3VUdkRjMTdVb0dfX0lhVXpTb09xam1Sa0pZeVlnT2FQTmdTelFKRFpjUzZaQ3dWYnV0Ui1aMGMyR2ZETWpIVE03Z2xIUlZmZUFZaGY2ZFZObEl2WGtVWFB2R1RhakFyS3hqMGNWNTQxY3ZjbDlKZDJiOVQ2TW9hNkRhUQ?oc=5",
      "source": "Green Bay Packers \u2013 packers.com",
-     "pub": "Sun, 06 Dec 2026 21:47:30 GMT"
+     "pub": "Sun, 06 Dec 2026 23:31:31 GMT"
     },
     {
      "title": "Game Recap: Green Bay Packers 33, New Orleans Saints 20 | 2026 NFL Week 13",
@@ -430,8 +430,8 @@
    "gaps": [
     {
      "name": "kyle whittingham",
-     "mentions": 38,
-     "index": 79,
+     "mentions": 33,
+     "index": 72,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -443,10 +443,10 @@
     "football",
     "whittingham",
     "kyle",
-    "ohio",
-    "state",
+    "wolverines",
+    "deboer",
     "coach",
-    "wolverines"
+    "ohio"
    ],
    "headline_count": 100,
    "headlines": [
@@ -457,28 +457,28 @@
      "pub": "Mon, 30 Nov 2026 12:00:00 GMT"
     },
     {
-     "title": "Kalen DeBoer is a top candidate for Michigan coaching job. What other names are in the mix?",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVYxUVFQdkdUTWg5LU4yclR4b3ZnMzVqVGtRdnZsV3ZWUHJQM0owWURJV2kyV0FWS09vMGtvWGhNemRtRWNMSEdMMlA4OUplT0w2emd5aGI2Y2tBRUY3OVhObWRPTzFnYXFVbnduLU01RmgtTC1JaTZrcnJmN29ZT29pbWxBTjQ4d1BCUlpBU1RUZw?oc=5",
-     "source": "The New York Times",
-     "pub": "Mon, 07 Dec 2026 02:01:34 GMT"
-    },
-    {
-     "title": "Michigan Football HC Hot Board: 8 Names Wolverines Should Call",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcERYOFNJcXFZNjVDT3RaclBlSVBZYUh0Y0FBU1BtQWJoQ2Z2MWtJT3oyTmlhQ2JfanJtY0tzZUttWjJIbkFpVU5WMEV3dUpFZTJQNUZpZm1ON1gwWVVReG9KUVQ0UV9hWGNFRG9yUWlPSEtqeTRjYXFyNi1XZHRJUFhrWVZtNGVzeDRmTmc3dngwdW9Tc3UtOGxBaXdnUUFhaHZmZG9tb2pYdw?oc=5",
-     "source": "Sports Illustrated",
-     "pub": "Sun, 06 Dec 2026 15:38:09 GMT"
-    },
-    {
-     "title": "Michigan Wolverines vs No. 21 Ohio State Buckeyes Highlights | FOX College Football",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GS3A5UWZ6UEpyVEM2eURmR0dSd0YxX01xZ21rZmdFenFDOUVneGFxd29XN0xFUE5XRF9RVDlUT0dfelZjbkp4YjNuOF9JeUMwZEp1eGs1anZXYVpoRFhBUmJR?oc=5",
-     "source": "FOX Sports",
-     "pub": "Sat, 28 Nov 2026 21:07:44 GMT"
-    },
-    {
-     "title": "Michigan Football Lands Major Recruiting Win Amid Coaching Uncertainty",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWxXZUNaazF0d0l3MmN4c1pRbkJxS0o4cE9lbTlwNE00eVN0SVhIa2lFNlRTLTI3N3Z6blk0aHd1X3I4eDRxQUNGTGZMZElnM0VFNVRLR3FkMlNYVDktR3o4T0p2LWQyMC1jbVFrSjhNMHp6c2FUdjZhdGRVQTNMUkRpMzd1T0pZVHFNVVdfZFVnNkNIZEtnNGt3Nm5TN29UOFV5YUNGUk91UQ?oc=5",
+     "title": "Michigan football rumors: Wolverines\u2019 next 2 top options if Kalen DeBoer stays at Alabama",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGc2eU0yMVhpbXZvemVDVFQ0ekZuckNGbjdQQWlFM2ZDT0pVMlZGNHNGQXBwd3M3TjVqWnU4SURNM2lRbXFVSlpmaFB4YkNNQnI0cFkwandEems5andzN3BrajQ4NF9PaVREb1F1R21VRFZQcER0TGtCaERJNXZZNzVxUWlwaElRdXNRZ21rcnJlZHZtWjNwQ0NhYU9NSDRzcGllbllzOEMwZw?oc=5",
      "source": "Yahoo Sports",
-     "pub": "Fri, 04 Dec 2026 22:48:28 GMT"
+     "pub": "Sun, 06 Dec 2026 23:35:02 GMT"
+    },
+    {
+     "title": "Michigan releases statement on future of football program, President C. Cybele Raver's first day",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3FEbTczUUhWNy1pY2lLaENKNDRpMXNSSGdRQnREekJDQ1FmbW1lcU1wR1VKQkdjT2NXa2EtYVpxUlpNdXNtNGhtaFNDODl6dXBFWm56aGk3b2VSbFByX0plZHp1N2hyVUNkRThJSmtSOVhuR2Rvc09JRm43anV2ellIeWhQREFUNXMzNUJsNV9wUUh3cWlaQXhyMHk5cTVNY1ZITEhpMXRnVjRnVlVlZ3VzeHQ0Y19ac0lOQVl1ektXdXByRUdVSDlSeWxXdWc1OUdWSHZ5M0dpTWI0?oc=5",
+     "source": "On3",
+     "pub": "Tue, 01 Dec 2026 17:30:13 GMT"
+    },
+    {
+     "title": "Michigan doesn\u2019t need a savior in a new football coach. It needs adult supervision",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFZSTjRlN1RLbGx6UWlVVDl0aXVHLWpmTUQ2dDV6MF9OTXZpSTYzZ1FLSEQ0WjJUNnA4ZjBQVndJMEVnRXRaSDJzMDFZUjZFcWt6NlYtcVpmRXZVLTdlNFNLQzQ1U3hDX2l5MHNYVmlxS0RveExHMUhoa2I5cV9BWno0UzBFODhvbXhLY1VqMXh3YVRCVnhUajhnamNfZlQxNUx0MjdVQTZVS19MTHBva2JR?oc=5",
+     "source": "The New York Times",
+     "pub": "Mon, 07 Dec 2026 11:00:05 GMT"
+    },
+    {
+     "title": "Kalen DeBoer to Michigan Football? One Insider Believes That's the Wolverines' Plan",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTc1MjltZUtTREJUTk1TRkhJZE4yckRtR2cweHNBcGpUVFpLYXZJSkNZRjZqRGxSazNyUHRmNGxmN2pJU3VpeXBieDMzdUFxcnZPOEZlbERudmctc2hJeVBPQkV2VmRVSXk1UHVsWlJDN1E3UUVwN2xlTVRsaUl3RTJQRDBSbDJPc1VyYXk4YTR2R3g3cjNGVnZ3Z2RaZkJvWFpGMWYwRE9MekFFbkNjbmNYcklubVhNQnBPWVJEa1BkM28y?oc=5",
+     "source": "Sports Illustrated",
+     "pub": "Sat, 05 Dec 2026 15:10:01 GMT"
     }
    ],
    "fti_count": 4
@@ -828,16 +828,6 @@
    ]
   },
   {
-   "title": "Cleveland Browns Name Shedeur Sanders Starting QB",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTExUEZoZHFFSTNaZ0p3YjRrblYtOG11amVrQ0pmU3owaUxTZnpvVHF5QWtEaHRTbzg2dW42Q3V4U0dtR3R4TFc2WFF2b2Y2QnF3WEFxQjR0TnpFNXlWenIzLWwyaTA4QUt3bW5mQ2Q2R2h2TUV3cXNFUUs1X2FETUtRRWpsbjdJOEdlMW5Dbmw3ckd3?oc=5",
-   "source": "Yahoo Sports",
-   "pub": "Sun, 06 Dec 2026 15:37:25 GMT",
-   "collection": "cleveland-browns",
-   "entities": [
-    "shedeur sanders"
-   ]
-  },
-  {
    "title": "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3E4MWZWa1dGWjd2OEFzeVNYM1J3MUdyM1hIVlBTZmE4WWFJbl9DS2JyNjNFLXZZV1FrS25ZV1RDa0xQSzVkcnJGWjV2UlhveUJrVF9UdWJTaXlMV0lDX0VsZGZaRlNzSDRSbFRKbjVWWnFaYmFPZnprOVVPSG03N2hZTTdnQXBnNUp4QW9FX1E5Y0doVl9ja0NOTG5nOVFtQ2ZoX3VuUUtaZw?oc=5",
    "source": "CBS Sports",
@@ -858,10 +848,20 @@
    ]
   },
   {
-   "title": "Firing Kyle Whittingham could cost Michigan $50 million in buyouts",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeFZ2YjE2bGhwY1BtRE9VbUtpTTMwRm9QTHhINll3dGlUYVM4LS15T0hXMHZQalRNWG1RbVl3T1pjaEhnSHVFZWNIRHZOOU5GX1ZIeWlaNFRVTlZaQkFDRE5reWV3dWVxQmdhNWRSODFTZDl4ZXJFMXQ2ejlDU2lVd3FtZndlTkw3QU43N2xXQUZ5Snp6ZVlDX0JnZXlYYVNYZ1UwTHhScXU3UC1DRTlTVHpwQ0RvaTZoMEMyTHFyQTdwdkJDdThoakNn0gHeAUFVX3lxTE1qV3FvaFlCVnh0RktFYTd6RkEwV3dib3J1UnNJS3hHYkt1SnFwZHNKcDJEV1o1cUk0eGV0VU5fM1d0RkR1MGxDQlZZeEgzQUNvV0RYTm5wNEhaLXNMeE84NjJVQ2l6TVA3WThKZGxacEpEWDBXbkxiaGFnSGZzQ1h2Rlc0eVlULWNWWG93dUdaMkZZTkxnOHpVSW9LTjFnRVc0VmtpSUZHZVM0dzdLYzhUamlwYzBQak0tOFdtUkFPUi1jX04yc3FleDNfWlFLbGNOcHBJd2xwUXdFRGxGUQ?oc=5",
-   "source": "MLive.com",
-   "pub": "Mon, 30 Nov 2026 16:21:00 GMT",
+   "title": "Can Shedeur Sanders dissuade Browns from adding another QB this offseason?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJiQ0dmZmI4akdxRG03R0t3ZEtGeEZUeHhCenM3cllFcjdCU3B6MFdBb25lNDJJM21JOHkyU2pLS2RYN2F2dUhrcm4zUnhEQjNPM1JHZi1oa1ZmUkM0OEFYZXhoM2IxLUlVV0lad1ptUlJJenNaQkZ1dW5mT2dsdWEyemt4MHFhZDJVeGh6SXNDTFlTR25aaGdORngtTnM?oc=5",
+   "source": "ESPN",
+   "pub": "Mon, 30 Nov 2026 20:56:00 GMT",
+   "collection": "cleveland-browns",
+   "entities": [
+    "shedeur sanders"
+   ]
+  },
+  {
+   "title": "Who are the candidates and roster priorities after Michigan fires Whittingham?",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzg5bElEZ3VPRGFLdGRLTjFia0RBZmpDeXdHeG5CLWxpbDFram5pM0FfTjJ5MXNiTlQ3TWpjc2U5dm1wcHVrNUgtYXR3YTNud2xoTmRYZkstb0F1S29mMGUtZUhnM0RkMVQ5Mm5rd3BYanlWOGk0OTUxRTFHb0lJUURmM3RZNVNfNlhPQ0VrRHBTNzg1LXhSOWlGaE4?oc=5",
+   "source": "ESPN",
+   "pub": "Tue, 08 Dec 2026 00:15:00 GMT",
    "collection": "michigan",
    "entities": [
     "kyle whittingham"
