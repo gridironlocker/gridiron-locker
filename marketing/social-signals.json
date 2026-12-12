@@ -1,12 +1,653 @@
 {
-  "generated_at": "2026-12-12T07:47:56+00:00",
+  "generated_at": "2026-12-12T22:04:56+00:00",
   "window": "current public signals; source-specific lookback",
   "privacy": "Public discovery signals only. No direct messages or private account data are collected.",
   "sources": {
     "google_news": {
-      "status": "error",
-      "items": [],
-      "reason": "HTTP Error 503: Service Unavailable"
+      "status": "connected",
+      "items": [
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Browns elevate 2 on roster, Falcons make QB move for Week 14 matchup - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnQ0dVBWMGRXaTYycEhCQU5kakxnVldzZ3FjS1pfejU2RjQ4ZW9wVF9teERhMWZQVTM3ZDc4SmsyVTNMa0J2WTVoZWpDd0hGcW1ELXozOWFPVkptQmxPTDRXdzdUZWZJV1YzUWgxWFhpQUMwM3VXS29HdC1xWUJmTkowM3RCNGhiYzduMw?oc=5",
+          "published": "Sat, 12 Dec 2026 21:38:34 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "3 Keys to Victory for the Atlanta Falcons Against the Cleveland Browns - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRHFMSS05dmg4ZjVHbWlKZXNJVTlrR2ItTHhHUHBsYm05azFtandwdWlCXzc4cnNUSHptRXY0VDNnS3JNbHBxVmVEejZZbG1SUEpjTU1zQVBEU2kxakxJUTlReHhoS0pxaWlGcy1oS1QySThTWTVja3A5TW9yNF9OSW1KWUEyLUEzMzRQTER3ZFVaTDN3cmF0YXdsNkZoTzRoVGVVamkyYmV3Zw?oc=5",
+          "published": "Sat, 12 Dec 2026 21:29:43 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Falcons activate DE Samson Ebukam off IR, use practice squad elevation on QB Daniel Jones - Atlanta Falcons",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlN4NGFqdUstdmpDNjVHNmFJMUxHc0xNZHJOaHotT3ZhQWZuM0FJcXhmNVdXdVkyMTItQ2l5d253R281MmxQZGc4ZFJnaW9LTFgtcUIybkF2eDA3eHNCaFAwVFpmaGMySEY3bWpjWW14MHB0cEhFNkQ1c013UnBlU1ByR1czRWxPeWJHRDF5UUxINkp0Vjg1NnhqOXJOaUt1ZmxqUktEZE84RzY3OTNRRXNXNElCaVgxcEJHUFBPa0Z1Zw?oc=5",
+          "published": "Sat, 12 Dec 2026 21:04:18 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Browns 2027 mock draft: If Shedeur Sanders is the man, the roster can take a huge jump - Dawgs By Nature",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNjNhbkVXbjNiSXFsZUZ1cEttNFhOdm1rVzZrTnFOTnFDNkNGOFF5cm9TR2cyMjVxcGRYUlNfWkZuaV9XWVpHdUl0emhfSTN4bGs2TjR4cWwyamUza0RQeXhEQk5mVlBLZjh6bjRQSmxCeXFHTXdkMElXelFGcUhhRHZuNFc0T18tNmFKM1MtTkFUS0NBdnJ6Wkgzem1rOHdBRjBaM2NNbjRvdTVJamhCcE9kWVAtLWtSWnhpM2lhb1pBR0d4cDVzYnpaX09vZE1TNDIxN2RCRnRBZEM2T2MzSVdkblZUWkhOb0Nn?oc=5",
+          "published": "Fri, 11 Dec 2026 16:28:37 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Could Shedeur Sanders Change the Browns’ Plans for the 2027 NFL Draft? - 247Sports",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXh5dHZvU0JuVndPV1ltZ1ptTGx3bnVOQlhZYWVNdGZfNzRSc3N4amhSODdtV2hKYjNjanRMQUxCaENmWlFsS1IxRkE3cG54TnVhMU13WmhqN0xNcGdiY2pIR2tSSkxwRTRxQjZWVWV5d2RkQ2ZKazNDTnNPY2NKR1E0a2VsemkwQkpJZ29Xa1BnUGxHY3V5eWpfczJTbVh3aHhQQjBCNnk3NUY3bVptSkVsdFVwTnVzY3c?oc=5",
+          "published": "Fri, 11 Dec 2026 09:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "‘I Need To See More’ — Stephen A. Smith Reveals Where He Stands on Shedeur Sanders’ Long-Term Future As Browns QB - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2JqajlfRWl3VTdYRjIyWmN3T1ptNHFfd2RiZ21RS0h4S0Q1S0k0VTNTWFI5T0FhSjBBZWJmcFFFb2NyQm92eElQaDFEVGFwYWRJb0VUQmFTUmRDQ2dpM3pKMWtfU2M0cjdZQXg3RE4yRmNsS0Vqb3VLeU1fV2pMMFpKekhRSDVGb1BF?oc=5",
+          "published": "Sat, 12 Dec 2026 20:22:53 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Browns elevate LB Krys Barnes and RB Hassan Haskins - Cleveland Browns",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUJSSjFkYmpkNlN3WUh6OU5wR2xaczlHaWEwcmdnM0l0aW9ST0tYVUI0eTVVaTJJYWxJd2MxWkRIdXZnbUUycEJjVS1pZ1QwNWQ2TjRjM2pWQ1JkTmNubmoxM2NzcWJjWTVTdG1DeWYyNUU2U3dsM1Y0b1JlM0dlTFR2cEJtT0xtV21HYlRYYUsyZw?oc=5",
+          "published": "Sat, 12 Dec 2026 21:49:51 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Browns' Hassan Haskins: Called up by Cleveland - CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0tRSEZIX05uMU44bzF6Y3FUdWpxb1hTUnU5U2FJSGU4YTRZZVphTkRyRUdSTWsyM2p4RFBXbV9lbzVBSXluVmMycXE1R1gzZmtuS3dfTmt4bkU4WXZfTjFuTU9Gd0JFdllHbWdPTjRnWXN1SnBhXzJxWjB0YlAxN2duMV84WjNZYmRnNjFQVUh5TGNaTFFsRQ?oc=5",
+          "published": "Sat, 12 Dec 2026 19:36:44 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Browns elevate LB Krys Barnes, RB Hassan Haskins - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkZsOGFWYzUwZDlNSThrT3N3NVQ5OFo1cWw5enVrM1BEUjRjc3VJNlM3LW1xWUNCR0E0ZzlIT1YtMmdpZUptLThWZ3NwMms2eE13TlR5bWRSVC1ITDg1RzJXZVR6c25WLWxfM21UUFRLbFRpRjJfS2U5clhwMFRIdjJwb0JWSUF6OGc?oc=5",
+          "published": "Sat, 12 Dec 2026 20:13:04 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Why Denzel Ward has stayed true to Browns through the upheaval - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbzFmMG5xV1dLakwyQnhhMjN6QkF1Z3MwYmFLTjJDdDhWTVVuNVpRdk5UbEJIZnFNM1dTZTNZazNxNkhLcEZCaGxSVDdWUmNFbXJ3dFl5MkEyVmx4WjFRQm9NRUVybk5nd1ZoWUxEWDFrMDVsQms4bUsyLTZWbzBkQTgxNHZBUmdLaXB1SnEtVU1SaGNvMnlqVnB5N2xWc0o3?oc=5",
+          "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Ward's best season includes a role you might not expect - Cleveland.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWmFwX2pyUS1MSGwwazVyTmpVMUZodEVZOW9UUlRTOWlYaGVFa25tNHRFWVhuM1pJMzM2UmZpRnZRU2JnWTMtQUFyb2FCVlMxVzZsQXFHcGtGcWZZckQwQklzN2xtclQyeHZQMUdhX0U1WmdVTzlwNV9ZVUtfOXhuTkJuNkJWN3dydlEzRGc0eDNLQjlIWHU2QllqLXVaaDlxY3NVeklQLUU4SW9ZUlRwWVNHdW9uT29KU3FZWkZIamw?oc=5",
+          "published": "Sat, 12 Dec 2026 10:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Cleveland Browns Announce CB Denzel Ward as Walter Payton NFL Man of the Year Club Winner Presented by Nationwide - Cleveland Browns",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOGJCdUlXbUdWdUhBNy1ELU1ud2ZhM2pIeEUwdXR4djYwNExucExIeGN4VU4wNEozRkRqN3pTWHVEd0xYVnBLRHRRdmJxYUswXzYycXV3dVRldndvV2JveGJpdzFRd3VVakNzcGZUdTNjTUFUajNnc1g3cnVES3hHdmtya0U1Zk9naW9VejRpeDJsbEw2bTl6T0l4emZJaUtRUTZXWjJ4dGpXMTN0S0lNdTVsQXFXY2E3LWhaZUtWVTBxM3BMZ2NGanhXY1pfMHhENkszRV9TajFHNTViNE9FdzNKRUM?oc=5",
+          "published": "Thu, 10 Dec 2026 15:01:03 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Browns face linebacker void after Schwesinger injury - Cleveland.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFdwbE5jbUxWcjZhSEV3Wk1rMXBpTlRxNnFGUFlDVGFpQ0RGWmh6ZGhuTUJYUUNsWXBpTS0wZDdUVk9IcW41Z2dFVGpoRENhM1ZKQ3FMWGRYaXNBcGpBTkRjWU5hR2QxczVBbERCdkRHUzgxaFJZdGtyYnJOVFdFNEU5Y25GenlUc25rOTJFVFgtaU9JTFFNMlZydFJ2SXJZZjJMU01ha0RnT091UW5ybG1Pbw?oc=5",
+          "published": "Sat, 12 Dec 2026 17:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "UCLA alumnus Carson Schwesinger 'can't be matched' per DE Jared Verse - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRWM0aG5YYTc0ZXRWQTFXRF9yR0hLem1XRXlOTkRNTTZoeEVzdlFpcUNkMjB4RlJJOXp2Qlowd29wXzhXVmhZSDByNFBzRTAxRjJ3bmdUckZQNEI2a0xaeXloTnd2S05kbE5sVjZHNVpPc3FxUWpzOVl4RVQyNG5sUnJ0V1RYd3hQb1NSMUZlZFBsZkk?oc=5",
+          "published": "Sat, 12 Dec 2026 19:28:31 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Cleveland Browns LB ready to take on an expanded role - Dawgs By Nature",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVc5QWcwSVRld0p4UnRPMDRvUXJzeXdrS3pMQmlLYktFRVRXczJiSlFQZVdnSEdjNTBOc19pclNzc1dNQWU0MnktM1A5QjFYdnZITDlPOHRQSWgyM3p0MFhuRnhaMDBwYWhfNEtVd280NVlCS1V1UTRmYWhZSDlzN05LVVQtSlh0YTktZkM5WlFIYmVDWWszU0t5b3FQbV93dEdRcA?oc=5",
+          "published": "Fri, 11 Dec 2026 13:00:51 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "With Quinshon Judkins ruled out, these two Browns backs will hit the Falcons with a one-two punch - Cleveland.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUTdzcGxnbG5nR185VFNZWnBsWFNVRU9FdllyYVI4Z2ZVSW5KYWpJSEFPdV8xbVMzbG9uejdfR0VWeDZuYldOdFlROG1CYnNMRWZyOVd1eVA1LWhfX0R5YUl5UV95ek8yWG04cU04bkFFcTE2akl3QW9xSVZJZjlTdGVaQUxCZWtIbzJLVFlOZU5Ub0lmVUdLWEhxVzVub3gtbTM1X0lGSWpycXpjS0pZU1hvNldVb0ltYnJINlpiY3pnRzkyZFZUSFAtM3QwLWRVSUstcXFMN1d5Zw?oc=5",
+          "published": "Fri, 11 Dec 2026 22:27:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Browns' RB fined about $27K for two infractions vs Bengals - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWNkRFlSSDB3TW1aaHZnS0praDlMRGFJNlJDcnZ4S1Vya0lvR1U5eUJEd3YwR3ZpNHY3SFVndUtleXFiSEdramlNdjVCYzFoSHJob1dJTldYTGx5UElWSUJEYXZXX2J4ZmJrZ3VNWGRXRktLcnloNmhYWnllZmRIakh3?oc=5",
+          "published": "Sat, 12 Dec 2026 21:49:08 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Shedeur Sanders should be Browns' long-term QB; Anthony Richardson vs. Joe Milton III in Traits Bowl - NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzVkQ1ZuZHdmbjM0Z0ZIaW16SjZ0TEw0dUZ3OE5KN3QxaU8wV24wMllkSlAxal9hemJXSVdPUUZjTjBfYjJtS1RxbV9oLTJnaTVzNFJleWUzRUN3UG92VVhySEp1ckpsdzZZMVdobDRMSjNXcXdCNWhiN01wT2NyZkZfZ0Ryb25aWjNleU4wLU1fVTRCb1VVNXZYZmVTdjF1bkxkT3QxVHZkcnoySlpISGllUVR3UU10Q0h2MXNOVQ?oc=5",
+          "published": "Fri, 11 Dec 2026 21:47:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "Daniel Jones Elevated to QB2 for Falcons vs. Browns amid Michael Penix Jr. Injury - Bleacher Report",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkZDVmpTT0lLb2JsTlk3X0RiX3IxaERZdlAxNjJyN2h1dXF5RlF5R1pxa1JIMTVMeXJUREcwY3dscWZ1NkFjdWUyY1VFTUxlYllrWW9uQy10LWhJZkEzeVREUGlVcU5aa2VZMG9ZcndzZS1nQk5nWHRyTkplM3FsWG5zdXdNVGp5SFBUOFhNSHNXV182ZHRYUkcybTRtZ3BCSTlWTUl6ckJBbHBha0pVRXp2YmFTVElw?oc=5",
+          "published": "Sat, 12 Dec 2026 21:20:51 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "cleveland-browns",
+          "text": "With the running game becoming an afterthought, it will be harder for the Bengals to win in the elements - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUlc1eU92RXNXd1B4UHp4c3BYUnF1dU5hZzZxZ0FKRFgtUFE3STMxcjFwUEFYTlVBY253SWZkdmtUTHMzd1VNRl9hQzBLQ1FZZFpfUFp5QnBoV1hpekFBUjNaU0M2OHdteDBHZFJFYk4tTTZCX3NHMmhBZTdQMVdWbnB1X2wzdHNyd050QlAzN0NERWhqbWQ1Y3E0TTB6V0VKWmN0MF9VelJGVUtpbGlYUkJXbkVjNmpaODAzbmJmblZtZzRiXzhmSTBnZ2pXdjZ2dnRfM1VxY1JiU2FuVkp2b1Bydko3VFhhM3VMYVVmYXpNeTJRc0JCcw?oc=5",
+          "published": "Sat, 12 Dec 2026 14:33:55 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers announce roster moves | Dec. 12, 2026 - Green Bay Packers – packers.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xU0xqRmhiYUtzaTdvODNWQmZlUER1UmZFVUFOTEFwT1pfWHZiQmpfOG05LVNHbzZMVjFwYkhpNUJnWlJxVUo1b3JBX1Z3TE9OVGR4ZG9GUDA1NmdPSnRWenhLS29XQm5MNjF3SU0wMHhibUpzWkFmYmx3?oc=5",
+          "published": "Sat, 12 Dec 2026 21:00:52 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "This Group Has Played 23 Snaps Together; They Control Packers’ Playoff Fate - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVVtRktiUGNOeXJPbC10M19zU1loV19LeUpSZnBIR2NFMGJrWnZianhSeVVpWjJZM2JkclQ2bFhabUJqSTdaYk1lMWdsQy1CQk1la1JVQnUzOXZNY0h0UGhGNllsVjNCS2RPek4zNHJ2MWtMeTJlSXJNMEs2Y29JdHVEYVN6Q291dVBXbkJNYW90ZU1DTk0ycVd2aVR5aUlPcUhwSXhrYnpjWnRmRlE?oc=5",
+          "published": "Sat, 12 Dec 2026 13:00:55 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers Roster: Green Bay makes 5 roster moves ahead of SNF - Acme Packing Company",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDExc2twVmdTcWhYLTNiMDJTZ2tSODBzbmdJMElHem13M2U1QlhPclFkWUtIODViSWgwZDZGZTZvSEQ2TzFzVDVmRC05Y0NETDdEOFozSC02TVhsUXVSTklOZzE3Z09CcUViczNBRmJfNi1aSHBVNlBHMVBuMXB3eEkxOE4wMmpQZTZIdW9VSF9xRWxRY1FGcjNHSk5VRVpOUUdRcDRBcFpGTVp0S2NFem5vTXl5bzhSSmpXb2hIOA?oc=5",
+          "published": "Sat, 12 Dec 2026 21:17:08 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers activate Jonathan Ford and Jacob Monk off injured reserve - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYU1FTEo0UlEtUE5OaHpDU3lyZFM5LV90Ym5IM20wOWR6dms1czZ1dVF6UlRoMXZjNDRyZll3TTRxR29GMTg3b2JSS3Jlb1gwU3I2N21sWjhnUldOb2t4S21RQmNYZXNBUVBrZGZSWkNXdThjdF83XzlDWFRSVndVdzItVG9BXy1vU01ybU14SWVFMjg?oc=5",
+          "published": "Sat, 12 Dec 2026 21:40:14 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "The Green Bay Packers might be just what the doctor ordered for ailing Bills - Buffalo Rumblings",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXpsMWhnRnEzY0h6MDIyWjZ5RlhKNGgxWHoyd3JCREg3UFFieEhoU056cVBZUThEZ0JjTkNQajB2bjdFVU43SE13Wkt2enVMQS1XWl8wajRQTC1YYmRuN1JKOHNWZDdEX3RTbjNQOEdSQkY4VHp3ZWVUWVlsclJCQVhRZ2hMTTVzRDlGcDJuYWpaNUFsZFM0REZpcjlwekZqenQ4OG8xSzE0Z1FQb1hmazFaNDFMOUoycEhpTzRwWU9uSVdaOFVz?oc=5",
+          "published": "Fri, 11 Dec 2026 18:30:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSHg1NHpnWWtWcFA0WGxESzcxT0EwcWpWYjB6d203OWRNN2lZNWtjUWg5N2hTdTlrakNIYWc5VzRVVFFXNGQwV0Q0NVp4SjQtWnRGN3lEWjRXNUcxYUFDSTN3bEhRZDNDUEpIM2I3RlZqOUtaSUE5SnRneHlYQUFPRDdORnk1MzE1cjNJNWVVaS1vUmIxU2hhcDVlM2JvcU1q?oc=5",
+          "published": "Sat, 12 Dec 2026 11:40:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Skyy Moore, one other Packers player ruled out; five questionable vs Bills - PackersNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYlZEdjVheC1zdUhaSUdKT0xDUlRGMUdXbUVodHJlOW9GN1RTQ0h5SnBOQ2Fzb2VfR0UxalhDdExYbmVsc2dEOGdSRnZwZjg2VjJRZGJNUFAtYmpxbHlDcS1keFA2SHE4YW9MOHFrMmEtN2JkRFhacFVNaXNBajY4TURLN2ZvbFc5VTZ2aTVEb0tFN0JyZ2hPMThfLW1GNjZ0TTVHbUVTS3Q2ME1sUHhkT1RyZXJReGZIbVNDUWxnTUtBQ0JEZWRaWW5VWQ?oc=5",
+          "published": "Fri, 11 Dec 2026 21:11:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers QB Jordan Love Deserves Pro Bowl Recognition This Season - Cheesehead TV",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjFSRC0yNmd1THI4NjlqUGZnaXF6MmJmZFV2eGhUOVpjbFJjU21wQ01XX2E0VDJlM2dISEhYSWtmQlRWemlQTjgwLTRVQ29QMWZTeE9MUV9CWE9iT0d4bTNISE9WUXlrU05YeGl1TVZITzVJY3U5NkMzN0tEWHA3dnlIV1JBYjNYLTZMU0FpUVVUVnFUMW91MENIb1c3NUU?oc=5",
+          "published": "Sat, 12 Dec 2026 15:36:30 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers Week 14 playoff picture: Updated odds and who to root for - Lombardi Ave",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFFENzlVSkhHRzRSc3E3RHJJS1hHYnJRQm1WS182UnhJbDctaHlYRjhDbm9MenhiajJwVTNhVnJiZGNWSlUyNy1UaVBoVFNyNUhaQlVTanlvYi1DN1NMX1pBdU5FWDRyUTlaNTk1WWh5ZUJGMW5SbWwxWjlSbXZ5blZUREliR0lP?oc=5",
+          "published": "Sat, 12 Dec 2026 14:00:02 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Greg Rousseau out Sunday night against Packers - Audacy",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVJOcWlMc2JwWlM3LW1iejdjSDVYUC03eDdaV2J5bF9aWGxMMHhOYnN1RXpjUnlOYnJHLTl2M0lNT25vc0xvOHhPbGIwTm1vWkRabWFpZjE4ZGl5VlR5YnRvMzNuSjdHUnhTWWRiaXNZbUNtU0R6c29SaFJUbUdILWxR?oc=5",
+          "published": "Sat, 12 Dec 2026 11:24:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers confirm suspicion with one roster move amid a flurry of transactions ahead of Bills showdown - A to Z Sports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZlJUUFg0dm41WkpGZlBybER3eGtJZHpHUUdJN0pIbVRFdGxSbGNKNXNTemE0dERma244bjBPOEJ5eFZYZ01hSktkWGZPakpHZk5PdjdPNENTMlpKOEg5TUJaSmdTdHhLNDVnS0RPM0JRb2xvdXJTLXZNUk5HMjBVbGx5RFpudGl1SjNfRw?oc=5",
+          "published": "Sat, 12 Dec 2026 21:06:51 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers’ Defender Takes Aim at 83-Year-Old Franchise Record - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd0NGN24wOVhMRTBsVWU4T0hoVlY0UmxqaWdvZGtVTHVxdmZQRzhfNE9MeGVWN2RNME5QZ3VEUTdTdjNBTl9ZX1hUZlVJV3lROFN1ZUVpd1lCUHNfM1NKSGZwRHlFRnhJSTZEamN3bnowMHR4QjhfTnBuZzdRRUJTaEptRzJCQ3YzY0E?oc=5",
+          "published": "Sat, 12 Dec 2026 16:31:04 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers-Bills Injury Report | Dec. 10, 2026 - Green Bay Packers – packers.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tRVJMUHMzVHh1UnVHYXh4VTJYWjRJRFlvNlJWWUtibkp4SVA0YXZURHpINS1mTnRmc2NWRC1aTmJUcE5QVjFpUmMtY1hRZkU1VzluQm0yWE91SDAtc2dfdllqWTRZY3pveWl3OTFmRFFIZWNKWGRN?oc=5",
+          "published": "Thu, 10 Dec 2026 21:57:42 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Buffalo Bills vs. Green Bay Packers | Where to watch, stream and listen | SNF Week 14 - Buffalo Bills",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3hpX0V5bkJYV0x2dEVwRnFoVmF2OHF0RmhJTm8xQzFwWGRmQUZmMzNUR251UkEzVy1sZ0dkVE05MW8wVlpXVHdtYVVvZTREN204N2lMcW9yUU9yTFBSY2Rpd0tfMU9nZDV4YXhjbFZuRWI5NVVhNU8xMzNLRWc3T0dDQWx4TjJienBiaU5qV25tVDdXYWR0cUVKUm9iUzdWNHVTNE4tU2M1RmVzZmg5WHNnMA?oc=5",
+          "published": "Fri, 11 Dec 2026 13:03:03 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "5 Bills to watch at Packers - Buffalo Rumblings",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRzVwcWN6QVJkUnQzYnE3NzlZcWdIdldxdDYyMnlqOGZoVUpWd1liMkJaQkVCQU0wMy1MdmhoaWVzNDhoNjF2Z0FhQUozZkJweFV2WTY4UHZOY0xtZzA3NG94UktKVFQ3bkVPNXB2X1FKajg1Xy1FVmtIMHVtQmtybFhWc1Q3akNQeDRybDhTcVlxLXlCdS1GNS1YdXNUV0RTNENvZFk0d2FHUjNRdTNSUmx3?oc=5",
+          "published": "Sat, 12 Dec 2026 17:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "How to watch Buffalo Bills vs Green Bay Packers: TV/live stream info, kickoff time for Sunday - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObzRMeEg1QXRWQkwwX0U2N1BKcDYtdV9MenhuSTBIMUZmTjdEQV9Rb2lMblNVV1hNTUlsWDd5RkswZWxRcS1Yc29rSkJOVnZVM2cyMG1SYWRrUGhqUG9oLXN1ZkNxWV8tbExJMWtmLVJKbEN5Smw2U1NCV1NIS2NjaVFrWTdsZ1ZZUGg1MGFtbDhoVEpTYXpSQ21IZEw3NkhoLVNpM3RZUUpNekpiV1NQZ3hjS0RYUWZvc0M0eVlyOHgwZUlf?oc=5",
+          "published": "Fri, 11 Dec 2026 14:31:16 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Javon Bullard has a selfish (but accurate) solution to Packers' run defense woes - Dairyland Express",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVBtS0lJd0VJNWZQUTVhWDIxYlU1amwzLUhVUmNUUjZvTUMyaGxUYWtlOFhmSHNjY1VMNTN4ZGF5OGl2M3VrQ05NRkw0cjVqZ3VCTDExNnUzSFNhWDE0Z2F2dXRKY2xqMVRIZ1hCa2RCV3FhUUxTZDA1aWhYTHM5Q3ZzV2hkQjVlenlnbFdVdWM4ZDRaakJ6eDlxOW5USVNyQXZWeEhHZ2FkdFFvZ1dBMmh1WXNRU2ZRb3U0?oc=5",
+          "published": "Sat, 12 Dec 2026 18:00:01 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers Star Grew Up In Buffalo Rooting For Bills - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2tfYWxmVGltcFVncDJ1Wmg3c3k5aWRDZ0dBbmNCZFUyNTRlbmhSc2FLRWhQOG1MYzcyb2hqTU9sZlltX2RGMWxaSURhNk96LU1hYk81eFphck9rdGtDa19IVTNvZHJ0RTVDOUM3NFl5SkZFVmlwM1A5M0J6aWZjOGJfeHBwOHowMHRTYy00UQ?oc=5",
+          "published": "Sat, 12 Dec 2026 17:45:23 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Packers list five questionable, rule out two vs. Bills | Week 14 Injury Report - Green Bay Packers – packers.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFdOVnVvM0NfY0hxVi1DaENhMWh0QlFEZHpYZThOMDQzT2JnRzlaM1l4Y2pDZGxMcVE5MnlrMjlPX1pQWC1LZUd5WEVPRU5mREt4aVRna2I4b05RT2llbFc1Y2hYYUdCb2c4ckVTSnBhU3FETFdTa3ZBZ2k4VDduYkxzWTdnYmNwVUZYeERDdjRnN1ZtcFpMYklTR2czSmlISkk2dnp3?oc=5",
+          "published": "Fri, 11 Dec 2026 20:43:53 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "green-bay-packers",
+          "text": "Eight Free Agents, $166 Million, Zero Help as Packers Fight for Playoff Lives - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXFpQ2hoX2o3MEk0U2tjRENOYS1YWGYyRmpsMDUwYXpJUWN0aXkwNU9FU3ZKNnVESVdra2k5Yjd4R2ktbURJd1NBNlpyVDVxbkZEUmNiZ3p6TjhMd1BXX2xPSGpsT0l6eWVlMkVRaTRuZGk5THBYeE9HblhxMTFhalJ6UGR4Yjlkc1RiSG82V2J3Zk1IZ2NnbDZkeEUzOV81eE1SUHB3b0FOSHFJREVz?oc=5",
+          "published": "Sat, 12 Dec 2026 16:00:02 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Cowboys LBs coach Scott Symons leaving to become Virginia Tech DC - Dallas Cowboys | Official Site of the Dallas Cowboys",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0dZWkNpS0czdHE2TGNDS2ZjdHdvOFhZNkZaTHFtbHB5bjdTX2lNT3lJa01oQ2REVWVlUHBQM3hZNEg5NXh1bE9MQ0xJYmxYTjdNdXplcDA1RVpxaVo4eUpWTzg1dGdmWXpzZGI2QkpXZk90Tms3OGxfby0yNHhZNjI5OFlPaU85ZkwyN2JCMjBPczZZVGFPWEpPNjduYWlIWEE?oc=5",
+          "published": "Fri, 11 Dec 2026 18:03:11 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Don’t be surprised if this ex-Cowboy is the next head coach - Blogging The Boys",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSTdZOXVieU91TnNqV2pETzkxMGZ1TFp5cEowYk1RbGU4TExIUmJsZGdFZmtiaVpBeDJkSmZfN1JoVTI1NnJWSk9NcHhvaGI1QmFRY0hkZlZ1RkFTWkl3Nmh4Q2NhYUlMbl9WTUh6ZEItWGJEUjBuTGN5VFFHWF9uQUlla2JJWFJMcFdMMWpvam1OVnFkaVRucDREZzkxdkpJc2o5d0pwQ2Q2VURDTEZtSG1EaTBYUQ?oc=5",
+          "published": "Sat, 12 Dec 2026 16:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Adam Schefter Name Drops Major Dallas Cowboys Coaching Candidates As Best Fits - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVplNFEzWk9FbnFyX3pQaG5mLWJ0d2dTSWpaek90cU1jTU1KNkxySkZ1ZDJtQVBZOVR3TUtrNmlpMGVQcV9OZUxjdEkxemtoVkNFMmlJSFVucGsyTXMzM0QydWduUVdjZzZYZXNENlE3YV95dGI0VU92SUdWbUo2ekdvY29aVFRncXBlTU5RcDF6aDBGUnBlQlJKWW1KWXRtV3BKWlNwdW43UlM2b3lyVg?oc=5",
+          "published": "Thu, 10 Dec 2026 13:59:45 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Adam Schefter reveals who Jerry Jones could hire as next Dallas Cowboys head coach - PennLive.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzIyTl8zb3o2cXM5SGlna3BEZTBQT1RKWm03YXdBUHBtdldFaWpuclpLbGNlOHRKSDBMQWhyeHhrQVFERlRGRG1ud2pxYklWUGNLSGo3SkR4dU9iX2RhTV9KbzZ2eVRsaVV3OFJCa3A1Tm9OR3hETjUtcG4wenc4Y2hNRkdzeXdQbGgxLWg2QnVvT1JXNDdCOG5LSXR5MXdhNHZiNzAxOTcySzBZSUYwN2xucm5zRzB3MGxwWVJrZzZlNTlsUVHSAdoBQVVfeXFMTnhOTlBDSDBvM1hLbDFFTVIzZVNxVllocHNFYWFydFhUVGtydkFMQzRtdExKZlhyRGRZcmh3eklHdnhmY2ZYS05RejJYU2N2YjFWelZGaDFpOWFMYll2ZDl1RThPRDBWVlcwdC1DNmJXcUZ1Y0RnNmFGN3lySXFpWFVHb3oxYXA5TUwzdWJDZWhTQWpXTnl4SzI2NHA2NVNYanhIaGVwRzNqZDZsZ0lGamdVMVh3bW93TWgzVzlJa016Q3NmQmE5WnZkUGh1aXFpWnhQajdRNlpHcFE?oc=5",
+          "published": "Wed, 09 Dec 2026 22:29:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Good chance Schottenheimer returns to the Cowboys - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNC1NdlRtNllULTdrRDlJSEtPWTVTZGM4X2ZqSTc1OXRrdS1OR3pfSFV0Qmg2cS1nZUNucFd1ZzhadkMyeDVhZXlNVGY1XzJ1a1YtMzNiR2J3NjVMUWNmU3VGSVYzWWNoVkkwdjR4TGk0c0hfSFRXR1RKNUw1bWFzWlhzLXM1R0hYU1ZkaWFqVS0tR3liRWFVVGhHVGRnZ3hmRHNaSDRjbUJhalprSklLTkpTN0Q3cGc0WHByY1FDNW83VkpvT1dfcXlVNV84UQ?oc=5",
+          "published": "Sat, 12 Dec 2026 20:07:45 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Dallas Cowboys cheerleaders file trademark for Christmas day uniforms - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0RraE53MGFCa1dVOFBuT1ZuZlFQb2wyR0cyd0IwM3RzVTNxaHFRQlRjc3F0UEJLdUEtSWxBc2tVYm9CTG00NlllbWpKUlZYSUdxcUlwRUxLYWVoY3hWRFpDRWhvbUEzdDE0RzlMR2s2WEZpVllXNlExQmVoNlJXRlRRbjJOSHJWMW9wSEo5aWtOMXFWNExUSkVvZDhiMEpyRmFn?oc=5",
+          "published": "Fri, 11 Dec 2026 21:18:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Dak Prescott COULD BE NEARING END of Dallas Cowboys tenure, Patriots, Vikings RECAP & NFL news - 13newsnow.com",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNHhYQXlFQUkydHZpTDk4Ui1maGxVdjlFYWpoM3JLbTJUaWItTlRoNjZnVTJ4UzZoUUNySkhfVk15MDBiX2ZxUWNOS2M2OVVwS0dUazlSUDZ6bWQ0QzJmZFN2TnFTeTlGaW0yQlZJVXZzSXR4N0JSYXJWaU1hOEd0c3p2WE5OMFZNOGFxY194U09WN3drMDRxdGhjem9LdUxNbDIxWGNaNm9QaEg0T0JoUGlzZmlzUDdVUHNUcWkwREtfeFgyZHJQTmVZUzlPbXVrY05LT0dWV2dLaGlKQXUzVXBlLVdZbHFMak1VVHViUFZPQ2hsY0lvS1JkYVM5MlM0R283MmpaRUFUendRN0luWGJycjIyS1dLdDJLdFpxNFduaGZWU3JiQTB2LXRPazg?oc=5",
+          "published": "Sat, 12 Dec 2026 07:26:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "As Cowboys lose two pieces of coaching staff, the timing says plenty about their season - Dallas News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkt6WDNDT3pQc1psNDZZUzBHV3VkakV4U3RGREk5amhEbDNXMjlPZ0JVSTlOSHZqUVlEa3YwZVI2X2Rwdjlsb013eDYtUFp2LUsyc1YtUTFGZTg2bDhQUENxUFJBalp2QmJvVndpSktFbHM1Z1lHSEZQVERySy1aVWtpbnRmLS1WXzRoYUp2aUhyUFpDSHYwYW5ocWpSR04xZWdQR1J1UUh1WktkM3c?oc=5",
+          "published": "Fri, 11 Dec 2026 21:08:45 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Police Get Involved After Cowboys’ Brian Schottenheimer’s Wife Has Run-In With ‘Abusive Fan’ - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQek9sMWVMZ2NHU1YzQ3hWV2F0WmNldjhDV0UzdmVEX09RUE16QllISWxnOHdRWFBrVEhpbzVJaktVeDBiOGM3OFZ3aHphY3FhaGlfZ25zeHFMMTdyMnh4NzZxTGZuVXlPN04zYnBaMEVnUkdpcWpGRlpCaVlPelV0NzBSREdaRE9YMHFUb2gwR0RjdTI1N2h5S0ducmpMdw?oc=5",
+          "published": "Fri, 11 Dec 2026 16:35:41 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "So Here's A Report On Bill Belichick And The Dallas Cowboys - HuffPost",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWJTLWN0Njl1ZXJNTWRkc3hQaVBGN0Z6OWpnbHFSeW1MZ0hRRlhPQmVvWkZZLTQ5dktqTzhuZHlZS0VHMkM5RXNybFdOS1JGbWZtcmsxMENGRjdua2JXWFJzbHB6U1FHYzBPeDhqOUMtNkVUVWJwRUc1aHd0blFpV2xyYlg3ZnF4RnYxRzh4aXBBaHpEcU9hMFZSQUxJZUsydkVqZ9IBqgFBVV95cUxNa0l5UVZlX2lCTEVTTW9QSl9ZaGtFZjlrY3ZUQl8tOUxEdm1WWWEwVUpkRFJ0YjF3OHQ3OW95Z3pWVnd4dGJqdzJLYU1GSVJkTDQyQU1ZSlFXY1JfTTlrajBlNWFlc181VXI1bG1veU9MRWJLVW1SMFFsVVZ5Nnh2MWE2VG15cmt4ZWNzRmNDNWJLSnhVcWluT0ZSaXllOVlYWEpyOXhwYVlpQQ?oc=5",
+          "published": "Fri, 11 Dec 2026 17:34:37 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "If Cowboys Hire Bill Belichick, Legendary Coach's Ex-Defensive Coordinator Will Now Be Available - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdnE3cDB2NWhJYmtDMV85dFY3LUNMTWktM1pjak5GdS0waW1Zd3dJaUR5RHlIeHlqUDZ0N2pUeDB6OUo4eDFNOExSX0hkTFZHaFo1NmN4S1RzNXdoSEt5ZWtQOUdOallscXVhN3EteDhkV3RhTV90WHVXRjc2Y3R5ZXN1bUE3eFYzWE1PdmtaWERPcll3QnR5MHg1SjlmNDh6N1ZR?oc=5",
+          "published": "Fri, 11 Dec 2026 18:00:12 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "PHOTOS: A Backstage Pass With The Seahawks Dancers - Week 13 vs. Dallas Cowboys - Seattle Seahawks",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkROWjNqWVBwREU0YVJ4ejV4bk9VLVQ3aldSdm4xZ1ZHamxFWmlVY1pqZGVrdWNjZGNvSlN5YmdXUFRRNlN5SHQtMHJsZlY5ZGNPc2ZJRkRvaUZXU0FRT1h3ZDZDc1dMRkxZcm9qOFR2aEd6d2drTWhUYTVZSWl2ZlFlc2xKcVhaYlMwWGs1V1JaOTdCTUc2Nk02eFZpVXQzaUYzZlRyRlhvQjg?oc=5",
+          "published": "Thu, 10 Dec 2026 22:00:50 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Spagnola: Looking back can be little frightening - Dallas Cowboys | Official Site of the Dallas Cowboys",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjBsdk00TVdnMTJybU1xOHZ2MUhxT0g2a0ZzOVJZNThGYWd5UG40eGdxN09oZnE4Nnl3RlJoSkRSTkdGSnVEYUdUckFJMm5wMzZsbnRxT3VWSGFWUGhyMUVUY19lTXhVV3RwODI4aUFfeUxiY0lLLTMtb1RTSGdPUTNrOF9xOXBFVEE?oc=5",
+          "published": "Fri, 11 Dec 2026 19:07:03 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "4 Big Positives Dallas Cowboys Can Take Away From Disappointing 2026 Season - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPemI1Ty1PSGNPRkRHU1VtT21aTDJtMi16UDBmbTdmdzFMYzBGNUtYZmR4UndxSU5GTzNqMHRrZldOb3JIR3NDbnQzR2RMVnBKeXRteFcyRXhNS180c2NwZXVlV3p2cERnYnZwVXI4UzduVlcwcVlhVjh0UUg2bGZ5ZFR1OEkzSE11YjRDMG5iMXloaVBMXzA4RWRfZ2VxM0hldGJCYmx0dE8yZw?oc=5",
+          "published": "Sat, 12 Dec 2026 20:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "‘I Want You To Go Cry’ — Cowboys Legend Blasts Dallas Players for Giving ‘Robotic’ Answers Amid Frustrating 5–8 Season - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWhvLXZ5WWkzWk43a2tHUG5GVjFvRUl5N3BUV3RvQ3MwOUFkZUp4Mlp6R1lUV1M4aHdERmhpNTJjemFBdF9DNHJ3cU1QTzhtbVJRZzMtaGFINk5hTXpjNGJ3eTZ3bGQwTUtza2hDaHdGcFhacV94Q1ktSVF1aFhjX1liOGEtdk1hYktF?oc=5",
+          "published": "Sat, 12 Dec 2026 01:36:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Cowboys top priority should be getting this impact rookie on the field - Cowboys Wire",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR0hQTXFtaUt4VnFYQ1FEVXlhUkh2ZnBzZ2J3TlpsR3lmeTdXcVV5cWg5YTkxVFN4eGpqd3A4MktLNy04NHBZWTVIM0hPRGg4TWJsSmJ4RnBhUWUzZXBjV0UyUmZ2LWI4R3JsSlJpbGlDc1M3cmw5LTl5RnJTM3J2VWp5YzMzRVNGbkpvLVpOWVRHWFE4T1FTVFJ1YnFreWJoOGRNODgwUkdvZjJQaUp0QWJMcWZoMkVEeHR5YzBhbWVRUTFLVF9NZ2p4TlNVWTYwQXY1VmhKU0VjMFJO?oc=5",
+          "published": "Sat, 12 Dec 2026 15:30:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Bye week “how to” guide to fix the 2027 Dallas Cowboys - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3hhN1dlY1JiV3dtMzlEa3VzZWowa0ctekVJanNYSW5OMkpsZHVsRm90VmlCdXZjUFlfQkl1eFdNcUNfMEJDUmN2ZVg2Q0RTMkZnNEFzMmpUZC1MNVJmT3RjV1ZpdkNfMFFURnpSci10VHN1VHItcEY3UHdleE04SU9B?oc=5",
+          "published": "Sat, 12 Dec 2026 18:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Bill Belichick Rumor Removes Key Hurdle For Cowboys to Hire Legendary Head Coach - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdTRoTDBKeW5zclFXZWpiLS02b2pxWW5JQWZzUkxuck0tbjdSUWlqYnFSUzBHS1FmNkZ6S21oWXd4S2pfNWxTdEIyTi1MbHN6ZTNZUmFkZ09EYnYtckhDTXVDRmJYSkRCdFIyR0RJcjlPU3MzdTBSMHhud0k0SXh0NkNPTWVfdldMNDBsb1VqMGs3S0FDSXExR1hCYWR0TXFp?oc=5",
+          "published": "Sat, 12 Dec 2026 14:05:53 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Big Picture: 5 Cowboys bye-week storylines - Dallas Cowboys | Official Site of the Dallas Cowboys",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUMtUFlSNEFpbWd1RzkyeFVwOERwMXFDWGtGRi1IcnF0V3N5NnlEWlppeGhtaHBncEw5N3c3a0hVdjJWaXkxaUp5cnRuekQ4NGNFU0xrRnQ0YzVxa1RPSVR3SkFzQk5oOHRJZ1RwYVdJLVpib2pwZWZtZ1pySGtzZk1B?oc=5",
+          "published": "Thu, 10 Dec 2026 23:46:39 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "dallas-cowboys",
+          "text": "Don’t be surprised if this ex-Cowboy is the next head coach - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVnbTgtbmMxSjRIbE04Y2UtMUU4MWRRR0FtUXV1b2dqaHhhVWtkV1lGVjVBRnlmbzBWSlZRdnotM0xEc2JSSUhKUXVTNUNLMHljdnBtY0pfTDhuN0ZvLXljN1dEbnFSZTBnVFJsVkRiUUx1SDdaNE9qaXo1dzZXcHRxZ3c?oc=5",
+          "published": "Sat, 12 Dec 2026 16:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan makes Jake Dickert hire official; signs six-year contract - The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ3cycTZxQnRJZzhQWTQtZkFSODFTdFBfdGMxZHlkY0Z4cDJ0T1IwVU1IZElhY1dmVk1DOEZLc3luYXlKWkhEVG12d0RjX2xEYlJYbzBldU1DckdHNFNVSW11ekgzZjFaSXhlUUQ3NkJZZ194cE9mcFhtbEdmWWRmSFNhUmVqSVFqaG5CNlZ5SFdZZ2Vkc1EyVFpIODMzTUdIa3Fjb0lULWlZeGtuTzZXSmRfeUdxa3FMZUt2Q1htb1M0ZjRpN1AxZ1hGQm1MdzdHVmVlcVN2LWhrclRXaHFfQzNpUzVCaFNicGFQRldJeWNwQmg2VldMQVdESlI?oc=5",
+          "published": "Fri, 11 Dec 2026 18:13:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Report: Michigan Football an ‘early team to watch’ for Big Ten WR transfer - Maize n Brew",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnEyUlFTVGVXU2VJU3EzZGVJbzhzMjFUWGFETW85dnV2bFo2XzZIQ1llUVpZemlfZm9EN01YY2w0c0hlaVNvX0pZLW5fWXVkdVhRUnN0VGFNTmVzMFBqQzZHcTlFM2szMFJ3Z1NwODdpNGRUWmZpNkh5VWcwQzNNWmozUktaTHV3YW1Od3dYaGZCdWFMQ09hemxFTkxrZHZXczVpRFEyNTJ4U1RTdjAwaS14aw?oc=5",
+          "published": "Sat, 12 Dec 2026 16:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Jake Dickert moving on from Michigan football assistants, strength staff - The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVnllLXZXRHFrNXNMWnRURlA2dUxGa0w4UGVEMWt1LUpsaUJuaWk2cXJsd2kxdTExbUtRSHZ6TENWeEM1LXFaak90Y19QNzF4VThORkt0S1QwUk03NWtNcmotU2lvT1JSei1NWEZHcW03MXo0WVpmOXdobE5SSHFYVDFteW0zR09vbjdFX2FOWmhrREpBTTUwUHBpU1dzTFdiZVMydGVGV1pqeFVHSXpuVW12d2ZRV0dnQ0FkZzBKREpQZDJQVGFyS25sWGcxSnFrNmc5MFhCdGsyZU1oV3FPUmlGYlR1eVlGSEdXNldNVVVrem9iVm1SM2V1VVpYYzNEVUFPakVGZ05CT0RWbXdZ?oc=5",
+          "published": "Sat, 12 Dec 2026 20:02:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan football, Jake Dickert should embrace heel turns together - Detroit Free Press",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTUgyUHNIWlk0Wmk5WDhvYWhCVldMekx5UFlDWXlJZ253YXJLR0NGWGRWb2lPNEljU0VXbUdpeEFneW5HWGJxcU8wb19aQWxiYmhmVjJZYlQ0a2lPZ01ZWGRpUE1UY2xCbmhzbEF1TVBfek1iQlNXTUtEMWJXMEZHQ01VS2ZOLUN3R2FqVFhUbVZDYUlWZXlFZ2g3N25JVmRTbWVxVG9JanZYaF9PUkFCMXNHaGtzUEhpUGhJaFMwQUUyb2dqM2FQOHJZLWpuTnkxN2RfbQ?oc=5",
+          "published": "Sat, 12 Dec 2026 10:05:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan Football Could Benefit the Most From Alabama Hiring Charlie Weis Jr. - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2hKaHFDWldJM3JfWlBXMWEzNnU0VnBvdFRuNUR0bjlEUkQ2QWtpX3RpQlRzQ3p4ME1zSU8wdy13SFFVbGdRMF9vLXIwdkRnS01vYXlKTWJRVEhZTndJMm0wY09XYW1FbHk0UDF5OF83cGNUT2txSGpQa3lVVXBSS3Vla1dhRmpYdDYxTHg0SXlteHROQ1J1aVEtV094RU1ZVGFrM2xlYVlwUi1Bd3FGNklmYjBxSlduVEI5amxn?oc=5",
+          "published": "Sat, 12 Dec 2026 16:54:10 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Jim Harding Out at Michigan Football, Jake Dickert Begins Staff Overhaul - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQazlOX0FWSnpHSVhtYTVlcXY2azk0Q3lBNm05RzVTblJMR0NfUnJiVzZ5dFBHVFM2cjdEUW9oRHptNlp4SmRwNUlCTnA4VDI1cC1pR0JnZjFsTGZQbTdhdWlEcHQ3ejFZSWdkS29KaU8yRng5dzEwYzU1ZktlYlVOdmtjMzBTNGtaeWc0NTJtVWc5blF6ajU5dmtBLUNRQnRkVlE?oc=5",
+          "published": "Sat, 12 Dec 2026 13:32:28 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Tom Brady's Passionate Message To Michigan Football - FOX Sports",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOV9teXpva0w5TUNaWlpfbE1QdXZ0Y2JGenl6S0M4aHVlT3ByeEF5cHFGZFc4N3Y2Z2RERDZMazNENXd5dlVvZ3VqZVgxTUlSdGxTd1o1em8wckVMSUloYVRQZ3g5OENmaFpCR1VwdUViQUR4V1FfVkpVSDdvNGZqQW44cU1GNDdVUHA0WjBNVkhISFliZURCR3NCSW4zcnfSAZ8BQVVfeXFMT1NmWFJyUkpNTDYyWXRxLWxzdkVMN253NFlHd2x2TDFiaXNVSUpNQkVuT0E3T1NybENLS19QMmowU3M4RFZocEk0amlSbHljQllHaE9WaVcwSTB2bjZOUUNpdVpTX204bHQ0Y0NmNDI3TFNQSktCanBDYk5GbXNYNHZ2SVBhLTZFQkt1VkNuRVJZS1AxZjBhWFptcGpYX2pB?oc=5",
+          "published": "Thu, 10 Dec 2026 21:22:04 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan’s Dickert Already Cutting Ties With Coach: Report - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnVMUmdzRHhPTG9QR1BIT0ZWWUpjWFZIZ2VfXzdfdF9zejc0VmZSNElwQ2ZhTG1pZzFYbDFHR1IyaGxBTG1QMnBaUFMyY1RDb0VObVJQcHUxT1pYU3NselVjSkdhWHpyQVlXNm1UbXY2SF9fZTZWQzBPMUhySF9tWGJQSEMwVmN5b3VFeFFqUDRaNHNUWnI5ZDVDUkFxS0NqYkl3YUJ3?oc=5",
+          "published": "Sat, 12 Dec 2026 16:43:25 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Jake Dickert Issues Statement After Being Named Michigan Football's New Head Coach - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQUNCc3kwNHBwMFhXbTROZE1lNmtRajl1aS1CdS1ENC1DZ0pkU3lMUE5rVEhJSi1mbjBPcGFGWW94N0hnSmpVZGVLaUptX1dvT3Q0bWZiZnlRVXp0SHNna0NkMWtrWGdES281SVZIdXVfT0Z6d3FnaUtYNjFkSTgxaF9laDQwWXNWWkNKd19HNFZlVVk5OXdPeDdjeFg5WkJsS2lnaDI3WVc2NEVFRmVsR3BUUkhuV2NKV1VnVVR4UmpkS29CUHc?oc=5",
+          "published": "Fri, 11 Dec 2026 14:17:34 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan legend Tom Brady says Wolverines football must regain fear factor - Detroit Free Press",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZE0xUDU4RjRhZ1VIMjdCZ2p5R3FOc3Z0TG8ta2lnaFFvc3FnT3FTRUVUN0JNRWNVeXdORlVVXzVZUFUzRTN0c3dTQnl3OEtOR0NlVTdEU0NDOWxmdG9vTUh5cUl5UlcyU0szTjdSX3dqMGpVdW9wb2hpREE4YUF0cWE2UG1yQVJmaXdfc0pCR05BZG1QQUpTYURSVjJpRElzMTRTMTRGdUR0dFFVYkx0TUZzTG9UQ0RXTlEyUWR3aFd1NGZWbTRGZTdPMk9La1VSUGc?oc=5",
+          "published": "Fri, 11 Dec 2026 18:30:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan Coaching Rumors: Wolverines Hiring Jake Dickert - FOX Sports",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTljY19BVmNlY01QMUxmcnp1QXVmNENkSkVoUXpoeEJYQkh5dUQtVkpqTFdMdkE2RnRfTndpMWdiTzY3Z28tOHdVb3ktaW1fWEY1aGNoODlhMmllT3VRM3Nod0kzdS0zSjVpd3RGMXlJS293NEM4UVZFVEtkN1hDSWVQOEJZSC1jZnFra1REU2RrSGdsRjUwTFFJUl94TzFkYkc3ZTRGempEV0FydFJv0gGvAUFVX3lxTFA3YzJNUFVwNGZMWE1NTGs1RDlEZjI4RVRmd0t2ckVwRmN2Zl9jQzc1M3M3S0NIaFN0aEx1Snc4cS1jekplS1d1SFRBOFZlNW16V3o0ejh0MnNMdlZSRXN5VjBicFBrelBJcWxfa05ZQWI1MjlQM2YwZ3l6eVBaX2FZQUlweHNqbVlLZm42dGU0bmk0cU9oMHNVNFZuWVpkNWI2RFAtbzlESnJkSDZGSFE?oc=5",
+          "published": "Fri, 11 Dec 2026 17:06:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan football rumors: Jake Dickert not expected to retain long-time Kyle Whittingham assistant - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUpGUTI3ZndscUFNYVJXUTU2anVnaXdmckNSNXdYQnM0Nzl3TkhJYmc2UnhyQUpIWmVvRTNnQnhZY0tuRkpsaXpPVkdiVGlDMnhYUXpiX21zd1NIVkhuOGc2Q3JzSlQ3UG1CWi14bDhxbzdjY0E4QnFGb1A2dXhqTFRGRWhHbmpJblBOUVp0Y1BPT3FLSFF5M3JLMzZpT1dWM3lSTkN3?oc=5",
+          "published": "Sat, 12 Dec 2026 08:07:29 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "The World is Asking Jake Dickert, Michigan Football to Play Decent in an Indecent Time - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd2RKSllVT0tVU0ZuRGx6YTNqM1JvT2IydThqQzVVUTVYVzBWb0hRelNpT1Y4b0pSYWMwYTlTRmcwd0ZlRHJGZ2kyZFhYMFVLMWpVYUpkWTZsdm9BWmZ4eUpXa3VBV2ZFR1lDVkVYalAyVTk0UWpVbUlvTnJhMkJrcm9lODM4Q1lJZG01eWNhOUFPSnJhX1o0Q0haclRscjVRdVU3ZGpKazJZcDlrLUZPQVl2aHo2UGdTSVVIRG5LalZXcjlaYlRpLXp3?oc=5",
+          "published": "Fri, 11 Dec 2026 20:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan Wolverines football makes Jake Dickert hiring official - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVhWSk0xcFFPLUk1NFRWUTdkT0F3T21rb2RzdDhDc0h3dHB0S2FUM01LYWZxYk84dkFLWXBjaG1rQlBENWY0Mk45ZTFlTjlvdW8yX2RZOWFxa0xhUnVPZEJ2SkVRNE9WMTFTREVLczRHcUdMVnhMblZTaFJHRDh3a01DNDZVZWI1Y183cnNqMEVaaDNfc2NPMkpHOWlWWmhpb1pyMHRWY1g?oc=5",
+          "published": "Fri, 11 Dec 2026 16:50:13 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan coaching change creates portal intrigue for USC at QB - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM29XQmFvZC1rR0pZcXV6MTBtUF9KWWtMNlJrNU16N3p1ZXdrNWIzZUM3ZVhlMllaaXhQNFdNRXdwaXVCUHRocGszRkUxOTZGbXVLSjZPc1F5enc2THhEZHlkQmE3UGFjcjhNVHlPdFhhOURaLWJIeDg5QlI3ZDdiWjVFemlXNlVMSWZuRmtCd25ma2RUaUJYR252Tkp6TGp4NHhyb3BpdFA?oc=5",
+          "published": "Sat, 12 Dec 2026 14:03:19 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan interim AD attacks Wake Forest’s Jake Dickert decision with tone deaf post - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTzJWZ3g3SFZialViTjUzcjFtcjhDTV95YkxURWVPX3JvQkhId2FnOXc0VmtmQ21RbXM1TlZtSm9mOUJJRk1xODRraG9LM3VhZ1ptY0JvTGtrVnBmSFIwQTJmRGxobklfVVlqVkhwQndZSWdwTGMtN29JbVJIbWFnZ2ZQM0JCVS1nX0t6V1VTbGV5ZDd6cmJtQTd3ay1zNXM?oc=5",
+          "published": "Fri, 11 Dec 2026 19:29:52 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Jake Dickert Already Moving On From Michigan Coordinator Jason Beck - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMnk0cjNZYzVkS0Q0c0hBSkYtV0MzUUpwUXhOWG1OSXl6R2JFWmIySlliMUJ3OF83bnRuS1c3T3d2M1FmbGVEVFZueU9HWk1fejEtS2tNR2x1ckhUbENUUTRfMC0xVzEzLWZGR3FFWFZMWEVmYVU4bzQwejkxLVoxOWd0cEJ6bTRZR3NJdEwxbFRwRFdzMzUyTVphNFpVekNUY0lZNw?oc=5",
+          "published": "Sat, 12 Dec 2026 17:35:48 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "New Details Emerge in Michigan Wolverines Pursuit of Jake Dickert - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVVya3VNOU8xdVFQRTF3ejZIdGhfdEtzMHdBRWVLLWpkeGxCSHVBT0dRWG9oN2FBM0lpYjc1WXlYRzdpdWg2d2Q0R1lZcVMtOGxzTVBpbWVEcG9ZTXlXMUJIUUc0LUZBbTEwVE9yM0RDb25TWG9NTS1rcDdWTDhjRWphek5jdzU3Z0xJTUNRRlM5ME1wRl80R2JsV3BNVUIwTXVVZmNyTFRzTXEx?oc=5",
+          "published": "Thu, 10 Dec 2026 03:43:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan Football Signees Speak on New Head Coach Jake Dickert: 'He's a Great Coach' - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaTFoSGs2UVY3ckh5dE1Dd3REOHkxNTNlTm5oT0tnSXljT19EMnlCOFlkVndlMDMyVWQ5NHRDYjBxNU1VeUw3elJubllkY0dZZnltcTgtZ0dxTTR4ejJhSGUtSlRXWWE2QlFfTlo0cjVueWNhUThuMGw4aGlzMVgtUERhX0dCLVlHVkl1NUhYZVliRUJUT3FPdGxqTzZ0UnlTdkdfd3QxSkVjUy1IOWZZZ0t5Y2RMZXVLckxhVnZEeEpCTWc?oc=5",
+          "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "google_news",
+          "team": "michigan",
+          "text": "Michigan Football Has Reportedly Offered Jake Dickert Head Coaching Job - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWVLSFI3YWdiR2NvTW5HblVsNGZtWFpZM0NCTFhETnN1M3hhRURmOF94OHN6M29BQkF5dVZOZFJQV1d5em1oc3NIeVFSdF85QjU5ZU16TUpiNGhlUGZUV3FaU1VMNUVHWVBmRW9MaU91M2laeURTc1cxMUl5RzBrT0JldkJucGhmLUVfajUzMWRPc0xJUkVTNDRVT0swRzdUb2NydW9HWDgxZ1FQdHJ5TmNLWEdvU3M?oc=5",
+          "published": "Thu, 10 Dec 2026 19:12:14 GMT",
+          "metrics": {}
+        }
+      ],
+      "reason": null
     },
     "reddit": {
       "status": "error",
@@ -50,257 +691,257 @@
         {
           "source": "repository_trend_snapshot",
           "team": "cleveland-browns",
-          "text": "A closer look at Denzel Ward's season with the Cleveland Browns should have us asking a question that only comes around once a decade",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fa-closer-look-at-denzel-wards-season-with-the-cleveland-browns-should-have-us-asking-a-question-that-only-comes-around-once-a-decade%2far-AA2jlMZs&c=11880674090816917129&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 06:43:50 GMT",
+          "text": "Browns place LB Carson Schwesinger on injured reserve, sign TE Zaire Mitchell-Paden to active roster",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlg4dzAzdWVpS2M0NkRoLVpXNTB0WkY0VEJvVFUyd1VzZDNVZ0pSVnV5Y193aEVod0ZwdGIzVm5JUUZVWUxGc25BYWdoWEduR3FMaTgwcWlyMmFTZnVqRVRJNUIzQzYtMmw4YUZ4eTg2eTQwcG5jcWlLUGNCNU9jdGwyRUxTcnZyazFxN08wVHFCeEFT?oc=5",
+          "published": "Tue, 08 Dec 2026 19:47:13 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "cleveland-browns",
-          "text": "Falcons reveal uniforms for Week 14 game vs. Cleveland Browns",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fthefalconswire.usatoday.com%2fstory%2fsports%2fnfl%2ffalcons%2f2026%2f12%2f11%2ffalcons-browns-uniforms%2f93183125007%2f&c=6784325846904254947&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "text": "Shedeur Sanders helps keep the Cleveland Browns’ playoff hopes alive",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnpBaU15QVlWUVN6UklXclNzR00yUGVad1BOSVNldGZLbVdKU2ZJLVV3TnFhb2FzOWx0Z3RXWmxia2d1YTdSY2ExS0NtNENxQ1AybUM5UHREcmRMRnFDTVQwYU92eXdwanRaVTRZbGp6VDlsX01uczF6a2VyTTlqYjJ1dXp0bUg2VUE0dnhBQ0V1OE1RdmRkb3F1OC1kX2NIWkFn?oc=5",
+          "published": "Sun, 06 Dec 2026 23:16:21 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "cleveland-browns",
-          "text": "Cleveland Browns DC Makes Bold Statement on Andy Dalton Before Falcons Game",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fheavy.com%2fsports%2fnfl%2fcleveland-browns%2fdc-bold-statement-andy-dalton%2f&c=15676874543390516001&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 02:07:00 GMT",
+          "text": "Where to watch Atlanta Falcons vs. Cleveland Browns",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWlQcU9Sb21yOFBzMURSVkd5VFlXTE5SQVFTb2RTNzBFRTZzdDIzdkxDZ0gzbHRQVXRqbnphVlBROUlva256OEJteVFtQUZoNnpseFg2Z3RTMk1peVJWTTlScHFtQ0xiOElsMmgyYXY1djlOZFhtbi1aamdTMVIzbkZvU2FncUNZMWhpU0x3ckN5MTJ0Y25IUUEyVzM?oc=5",
+          "published": "Thu, 10 Dec 2026 16:09:19 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "cleveland-browns",
-          "text": "Cleveland Browns respond to NFL announcement for QB Shedeur Sanders",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.msn.com%2fen-us%2fsports%2ffootball%2fcleveland-browns-respond-to-nfl-announcement-for-qb-shedeur-sanders%2far-AA2jdkVs&c=7411582828214377733&mkt=en-us",
-          "published": "Wed, 09 Dec 2026 10:05:10 GMT",
+          "text": "Cleveland Browns LB ready to take on an expanded role",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjc3bXU0LWU0QTlZalRDTllwX203ZUZ5QTVIV1NodUhra1l0NFVMMkkzWGtWbUZHUXNyb28tcWVJQ1pWdXpOU1VuYk1RMWxoaEZTWVhzdU5QOE41Wm5rQXhScXN3TkZDdmpRdHB1cGVjVHNUcmU1NkdfdUYzY2RLWW5aYWc0UnlWT2ZPallmOHo?oc=5",
+          "published": "Fri, 11 Dec 2026 13:00:51 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "cleveland-browns",
-          "text": "Can Shedeur Sanders build on his momentum in Kevin Stefanski’s return to Cleveland?",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.nytimes.com%2fathletic%2f7851234%2f2026%2f12%2f10%2fbrowns-shedeur-sanders-falcons-kevin-stefanski%2f&c=5924671638178064753&mkt=en-us",
-          "published": "Thu, 10 Dec 2026 03:05:00 GMT",
+          "text": "Bengals Fall to Browns 27-10 | POSTGAME RECAP, NOTES & QUOTES",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdy1IeHgtbGFqdl9KaHRxZmR4dmRyaTdCMUx1N2p1SHZMQ18yNW1yUGM5SmZKbnNuM0EyV3czU0hJREtVQ2txOXBoaDFIOUU3VkNMcWt2Ymh4Z004dzMzNDI1V0oyTUprLVlyYnBPLXpqdURjQmxzVkZ1RWVtczJveHE2Qk9HTDRhTjlJX1lOb1hHS1N3?oc=5",
+          "published": "Sun, 06 Dec 2026 23:16:06 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "cleveland-browns",
-          "text": "Falcons vs. Browns Score Prediction for NFL Week 14 (Can Cleveland Cover at Home?)",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.si.com%2fbetting%2ffalcons-vs-browns-score-prediction-for-nfl-week-14-can-cleveland-cover-at-home-01m9bs41v66b&c=12120813571362895018&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 04:00:00 GMT",
+          "text": "The Browns’ Shedeur Sanders Era is here and it looks … promising?",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVlMxSlhDdUdtYWdwZGk1TFhHaExRSVNNNi1RcThEMXhPeUFya2pvM2QwOGRsT0c0cjg2MUZBWER1QVhPSDlRTEJFVlJsTGJnWFl3eURxVlUzNXk2OVJVb1RmU256ZXp5am5TTEpXaUJjcWFKR09Cc2h2TVpOQW5QUHBFSFhBZ0JDMkE?oc=5",
+          "published": "Mon, 07 Dec 2026 10:01:00 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "cleveland-browns",
-          "text": "Browns score vs. Bengals. Shedeur Sanders helps Cleveland win ‘Battle of Ohio’",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fsports%2fpro%2fbrowns%2f2026%2f12%2f06%2fbrowns-score-updates-bengals-week-13-odds-weather-tv-channel--live%2f93050696007%2f&c=15572345539030072443&mkt=en-us",
-          "published": "Sun, 06 Dec 2026 13:36:00 GMT",
+          "text": "Cleveland Browns news: Five games left to define the season",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenFrYnp0S3BIeEZvdUNiRXJ0MTkyNjVyN0Y4VW9oSGRzSnpsMWl6c0M1cmVXWEJsS2h1dFlrRVV4TFRVVnVNeE8tamQzdVVkN1hCWnd2eWZpUzZyUUpucWlHdkd1eE5VQ1g5V0VLdzBTNE90cmRXZkxTRU5rTDRkOWNTSW5jTlhJd2dwMzBhSmthUXNVRDl6bEF0WVlTVWRXZ3FPNk9JZDNpY3ZQaGdiR3BmMHdEMXNhdFl5R1BkZTQxZw?oc=5",
+          "published": "Wed, 09 Dec 2026 16:33:44 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "cleveland-browns",
-          "text": "Cleveland Browns QB Shedeur Sanders Channels His Dad During Play vs Bengals",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.newsweek.com%2fsports%2fnfl%2fcleveland-browns-qb-shedeur-sanders-channels-his-dad-during-play-vs-bengals-12798497&c=2684099593893164149&mkt=en-us",
-          "published": "Sun, 06 Dec 2026 17:01:00 GMT",
+          "text": "Browns 27, Bengals 10 | Final Score, Stats & Game Recap",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQell5Y1JqYlNVUlcxXzQ0OHdsMzlVcThiWHhXOWhGTEIwTWxjZDFXY0dVczQ2YjFfa3dzQUVGRFhRNGZvc2hEVDZYVGRvbFNYT1RSOUc3anNRQVpqNTItVTBvMU1DZW5YX2s3T0VuU3RTM2ZtMVlPUTUwejdWVVRKYlFyYms5dXlJdmRFemFQWQ?oc=5",
+          "published": "Sun, 06 Dec 2026 21:37:10 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "michigan",
-          "text": "Michigan signs new football coach Jake Dickert to six-year contract",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmichigan-signs-new-football-coach-jake-dickert-to-six-year-contract%2far-AA2jmzgp&c=9806029943233394421&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 08:25:27 GMT",
+          "text": "Search Firm Involved In Michigan Athletics Director Search Resigns",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTZReElWOGZwTjR3OW1jdmJ2TjY2VzhlMnRUNE5HSUFPcWVVWWFUQnRZdkNQVnVCX2ZxVXlqWVBqSzM0MDZYc2VlOGlHSE1Da1paQmhMNVBoTUVDQU9EVS1YQjVDTXJQUXVtMzEyeVZhMEJ1ZjlVVlVVbFdJM05qRGI5T3ZOMWNaWTlYSWlsQUpfTmkwZ3o5VmZxSFBDLURZNERGU0pDQWvSAagBQVVfeXFMTjk4dnRCVVNNUm1hZjNQRThVQmNKRW9Dd2hUc3oxOUFVeUNRNy1HY0Y5LU01djZYQTE4Z045QXV3eGNIYVEtd0dUSXVyZk4xbmhHbkNLOWZ2SDFYM2dMeGktRWcxajBtTXBxUExfNmJWQ0RQNFN4LWVpNVRIV1lSX0p2Y0F5cl9rRGdHd1duRkN1V2VvNjQxdzA3cEFyeDRsekZHSkZBNjNq?oc=5",
+          "published": "Thu, 03 Dec 2026 08:00:00 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "michigan",
-          "text": "Michigan Football Signees Speak on New Head Coach Jake Dickert: 'He's a Great Coach'",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fsports.yahoo.com%2fcollege-football%2farticles%2fmichigan-football-signees-speak-head-160004532.html&c=9811012817765113966&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "text": "Kalen DeBoer to Michigan Football? One Insider Believes That's the Wolverines' Plan",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTc1MjltZUtTREJUTk1TRkhJZE4yckRtR2cweHNBcGpUVFpLYXZJSkNZRjZqRGxSazNyUHRmNGxmN2pJU3VpeXBieDMzdUFxcnZPOEZlbERudmctc2hJeVBPQkV2VmRVSXk1UHVsWlJDN1E3UUVwN2xlTVRsaUl3RTJQRDBSbDJPc1VyYXk4YTR2R3g3cjNGVnZ3Z2RaZkJvWFpGMWYwRE9MekFFbkNjbmNYcklubVhNQnBPWVJEa1BkM28y?oc=5",
+          "published": "Sat, 05 Dec 2026 15:10:01 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "michigan",
-          "text": "Jake Dickert's Wife - Meet the New Michigan Head Football Coach's Longtime Spouse",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fsports.yahoo.com%2fcollege-football%2farticles%2fjake-dickerts-wife-meet-michigan-003559808.html&c=3531515927836468198&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 15:59:00 GMT",
+          "text": "A New Chapter in Michigan Football: Jake Dickert Named J. Ira and Nicki Harris Family Head Football Coach",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSV9ETXhXTHhkbWktaVNqOW5aaXZZLVZWRVotOW9RVzZUMXRqaU8ybWxRT25QRUV3Y3M1Tzk0N05fZDhRWjlubXFORS1xWUdZZkFTNDYyT3UtbE1pSkRZMDB4dmUyeDVMOHJ4ZmFMMTdWWnNvaS1CanJ5NW5tQlVJd2kyMHRjdHluRWVuRzdTRExjMXlvTzBDaHVqTldybFdOS2JXUkRGSDJmQklCLWphRHhSbm9vOGNLUnZMdVNwUkJtYVNQWkdBYXl6U0kyX3RQYXpmRVZ3?oc=5",
+          "published": "Fri, 11 Dec 2026 14:03:04 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "michigan",
-          "text": "Tell us: Did Michigan football hit a home run with Jake Dickert hire?",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ftell-us-did-michigan-football-hit-a-home-run-with-jake-dickert-hire%2far-AA2jleWQ&c=5255578573267813088&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 04:00:00 GMT",
+          "text": "Michigan Wolverines football makes Jake Dickert hiring official",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVhWSk0xcFFPLUk1NFRWUTdkT0F3T21rb2RzdDhDc0h3dHB0S2FUM01LYWZxYk84dkFLWXBjaG1rQlBENWY0Mk45ZTFlTjlvdW8yX2RZOWFxa0xhUnVPZEJ2SkVRNE9WMTFTREVLczRHcUdMVnhMblZTaFJHRDh3a01DNDZVZWI1Y183cnNqMEVaaDNfc2NPMkpHOWlWWmhpb1pyMHRWY1g?oc=5",
+          "published": "Fri, 11 Dec 2026 16:50:13 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "michigan",
-          "text": "Michigan football’s new HC Jake Dickert shares first message after signing six-year deal",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.thebiglead.com%2fmichigan-footballs-jake-dickert-first-message-signing-six-year-deal%2f&c=14355188967982059370&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 07:27:00 GMT",
+          "text": "Michigan doesn’t need a savior in a new football coach. It needs adult supervision",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFZSTjRlN1RLbGx6UWlVVDl0aXVHLWpmTUQ2dDV6MF9OTXZpSTYzZ1FLSEQ0WjJUNnA4ZjBQVndJMEVnRXRaSDJzMDFZUjZFcWt6NlYtcVpmRXZVLTdlNFNLQzQ1U3hDX2l5MHNYVmlxS0RveExHMUhoa2I5cV9BWno0UzBFODhvbXhLY1VqMXh3YVRCVnhUajhnamNfZlQxNUx0MjdVQTZVS19MTHBva2JR?oc=5",
+          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "michigan",
-          "text": "Michigan football OL coach Jim Harding won't be retained by Jake Dickert",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwolverineswire.usatoday.com%2fstory%2fsports%2fcollege%2fwolverines%2ffootball%2f2026%2f12%2f11%2fmichigan-football-coaching-staff-jake-dickert-moving-on-from-harding%2f93203079007%2f&c=4361460000208057333&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 19:55:00 GMT",
+          "text": "Jake Dickert moving on from Michigan football assistants, strength staff",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVnllLXZXRHFrNXNMWnRURlA2dUxGa0w4UGVEMWt1LUpsaUJuaWk2cXJsd2kxdTExbUtRSHZ6TENWeEM1LXFaak90Y19QNzF4VThORkt0S1QwUk03NWtNcmotU2lvT1JSei1NWEZHcW03MXo0WVpmOXdobE5SSHFYVDFteW0zR09vbjdFX2FOWmhrREpBTTUwUHBpU1dzTFdiZVMydGVGV1pqeFVHSXpuVW12d2ZRV0dnQ0FkZzBKREpQZDJQVGFyS25sWGcxSnFrNmc5MFhCdGsyZU1oV3FPUmlGYlR1eVlGSEdXNldNVVVrem9iVm1SM2V1VVpYYzNEVUFPakVGZ05CT0RWbXdZ?oc=5",
+          "published": "Sat, 12 Dec 2026 20:02:00 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "michigan",
-          "text": "Michigan football signs coach Jake Dickert to 6-year deal",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fsports%2funiversity-michigan%2fwolverines%2f2026%2f12%2f11%2fmichigan-football-announces-jake-dickert-coach%2f93189201007%2f&c=9716717270776543692&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 09:14:00 GMT",
+          "text": "Michigan coach Kyle Whittingham tells staff he expects to be fired 'soon'",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjFFQk5lSzgtQ01GWUpxeUNEcEpXd2Q5ODlBUUI0dnFnaUJJTG9Ya2p5M0RsMzNtZ1Z5SHowWVJTS3VMUkJlVmQ0RVZrazFiQ3NMUWk3RXZ5M2ZfS1ZVY09YUjJudEhXTk9vbEU1d3g3Uzl4c0VCYVJMNlVMbVg5N05md0lFWDlCS0FQRUwwdnNYZ0NwanRUVE10eVUxWGtwUFN4eGx5Z0hFWVBpc21QNnE3Uzd5a0ZKWXZOTTFfZUt2aGhhZXpoSVlR?oc=5",
+          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "michigan",
-          "text": "Michigan's new head football coach will make $9M base first season",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fsports%2fcollege%2funiversity-michigan%2f2026%2f12%2f11%2fmichigan-wolverines-football-coach-jake-dickert-will-make-9m-base-first-season%2f93192855007%2f&c=15976803533183141009&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 10:09:00 GMT",
+          "text": "Michigan Announces Football Leadership Change, National Coaching Search and Withdrawal from Bowl Consideration",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQS3FNVTd4VzUzWG1USWZvRF9uY1ZLTnNNcW1WMVVHT1dDQUxudmtCX2VXVm5mY0ZvNEdQNmYxZnFRTVBQV0hHeEgxbERiVUg5MzBrMENLWEJHaW1aZ1NWWmg0bGV6QURJSExLVGZCRUMwM0pfMy1ORmZRTUdTZXpCcnc3SG80Wm1uMU9NQTExTi1NbmNsc2JIX2hGZ1pZREtqa2RDeEFLMWx0MjFBN0FrTjBsSkQxcUdxNU9hWnVBNXdWR3BZTzZGM0VHTzdaX3hvNF9TZlpJdXV1UlpreGt3T2ZfeVZEaDVPUzVJUFp6WXZYejMzcDFjSE9sTjh3WjZGcmZ6LWxWWms1d1FUNjlrMjVISQ?oc=5",
+          "published": "Sun, 06 Dec 2026 14:43:32 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "green-bay-packers",
-          "text": "How to watch Buffalo Bills vs Green Bay Packers: TV/live stream info, kickoff time for Sunday",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhow-to-watch-buffalo-bills-vs-green-bay-packers-tvlive-stream-info-kickoff-time-for-sunday%2far-AA2jmtiV&c=9768564590311104104&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 06:29:00 GMT",
+          "text": "Packers-Bills Injury Report | Dec. 10, 2026",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tRVJMUHMzVHh1UnVHYXh4VTJYWjRJRFlvNlJWWUtibkp4SVA0YXZURHpINS1mTnRmc2NWRC1aTmJUcE5QVjFpUmMtY1hRZkU1VzluQm0yWE91SDAtc2dfdllqWTRZY3pveWl3OTFmRFFIZWNKWGRN?oc=5",
+          "published": "Thu, 10 Dec 2026 21:57:42 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "repository_trend_snapshot",
+          "team": "green-bay-packers",
+          "text": "Game Recap: Green Bay Packers 33, New Orleans Saints 20 | 2026 NFL Week 13",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTUJUVlBMNVNycU8yNHdhRlZTVVZHY1R6NVpwRGxjR2tzcmJTZ0NFaXlOQkgzTUN0aVd2TlFpTDdOQjJuaFB5MllTc0JKdkFSamwxcmxXczZmQ3hrV3BZSW9jTzhHbGNxb2hDaUZxZ1pBenBSMGNPSXB4ZGdwLXZLWlNNOTNPdV90QTM4SllhUHNvYnJ4OTRVQlo3bjU5Y1NjaFZV?oc=5",
+          "published": "Sun, 06 Dec 2026 21:17:14 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "repository_trend_snapshot",
+          "team": "green-bay-packers",
+          "text": "Buffalo Bills vs. Green Bay Packers | Where to watch, stream and listen | SNF Week 14",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3hpX0V5bkJYV0x2dEVwRnFoVmF2OHF0RmhJTm8xQzFwWGRmQUZmMzNUR251UkEzVy1sZ0dkVE05MW8wVlpXVHdtYVVvZTREN204N2lMcW9yUU9yTFBSY2Rpd0tfMU9nZDV4YXhjbFZuRWI5NVVhNU8xMzNLRWc3T0dDQWx4TjJienBiaU5qV25tVDdXYWR0cUVKUm9iUzdWNHVTNE4tU2M1RmVzZmg5WHNnMA?oc=5",
+          "published": "Fri, 11 Dec 2026 13:03:03 GMT",
+          "metrics": {}
+        },
+        {
+          "source": "repository_trend_snapshot",
+          "team": "green-bay-packers",
+          "text": "Everything Buffalo Bills Have to Fear About Green Bay Packers in Week 14",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2JucUtzSEczZzEtTE9xR3owRGoxUnhmWUlzUm9tT1RJRDBBeFdYU05qRUhGS282SkNMYWxGdVd3RGJGWm1OM2xKQmRmRVhsRkQyOFRsNzVfdmk4aUtCb2plZUtad29LSWY0M2d3cVY0TEE0dno1eVpaM01xSWdoczkyZmRvMi1Za0pZaVd4bkJLTV9wZ015ak5kaGc2SXFwVjNVX0hn?oc=5",
+          "published": "Thu, 10 Dec 2026 23:30:00 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "green-bay-packers",
           "text": "The Green Bay Packers might be just what the doctor ordered for ailing Bills",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fsports.yahoo.com%2fnfl%2farticles%2fgreen-bay-packers-might-just-183000273.html&c=5810156950032831110&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 10:30:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXpsMWhnRnEzY0h6MDIyWjZ5RlhKNGgxWHoyd3JCREg3UFFieEhoU056cVBZUThEZ0JjTkNQajB2bjdFVU43SE13Wkt2enVMQS1XWl8wajRQTC1YYmRuN1JKOHNWZDdEX3RTbjNQOEdSQkY4VHp3ZWVUWVlsclJCQVhRZ2hMTTVzRDlGcDJuYWpaNUFsZFM0REZpcjlwekZqenQ4OG8xSzE0Z1FQb1hmazFaNDFMOUoycEhpTzRwWU9uSVdaOFVz?oc=5",
+          "published": "Fri, 11 Dec 2026 18:30:00 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "green-bay-packers",
-          "text": "Three Bold Predictions for Buffalo Bills vs. Green Bay Packers in Week 14",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fsports.yahoo.com%2fnfl%2farticles%2fthree-bold-predictions-buffalo-bills-183001456.html&c=2895836437930245220&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 10:30:00 GMT",
+          "text": "Packers Find Advantage as Bills ‘Best Defensive Player’ on Injury Report",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY2x3X1AtX1RENFRTOURVMVlnc3lLMjYwZFZuZktqdl9XSnAtbEc1RWNJVWxaS0hrZXhianhjaU8xWXZxWTlfMGltQ00ybklBUWJoVml4RFd5S0RSWUU1ekVGcl9mU1o4VExRaHVWV092a3J2VXlyMTc2WFNmamVrQmg5VER2emdHOHpFTnZmODZrRjlJdUE?oc=5",
+          "published": "Thu, 10 Dec 2026 03:45:00 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "green-bay-packers",
-          "text": "NFL Power Rankings: Buffalo Bills Could Exploit Green Bay Packers' No. 32-Ranked Run Defense",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fsports.ndtv.com%2fus%2fnfl%2fnfl-power-rankings-buffalo-bills-could-exploit-green-bay-packers-no-32-ranked-run-defense-12453059&c=4072845016058589834&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 20:44:00 GMT",
+          "text": "'The NFL Report' predicts Packers vs. Bills matchup",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTDdlakNmc0JiTG5JX0l1WnBkREhTQ2djaDNjRG1vYWVGamhHdkZhUGdTdzBVcGNLTmU4cG50YTVZeExDc2l6anR0MTVKb0FGWmtMMlhsZm1NTGIwWFBXa1NLOF9zNzM3ZjZGdmtiYmVSSGEzRldraXBKbzJJQThleA?oc=5",
+          "published": "Wed, 09 Dec 2026 00:52:10 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "green-bay-packers",
-          "text": "Everything Buffalo Bills have to fear about Green Bay Packers in Week 14",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2feverything-buffalo-bills-have-to-fear-about-green-bay-packers-in-week-14%2far-AA2jiXmS&c=8761657301144867055&mkt=en-us",
-          "published": "Thu, 10 Dec 2026 15:50:30 GMT",
-          "metrics": {}
-        },
-        {
-          "source": "repository_trend_snapshot",
-          "team": "green-bay-packers",
-          "text": "Packers vs. Bills: 5 things to know about Green Bay's Week 14 opponent",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fsports%2ffootball%2fpackers-vs-bills-5-things-to-know-about-green-bay-s-week-14-opponent%2far-AA2jc8io&c=2812012641556477182&mkt=en-us",
-          "published": "Wed, 09 Dec 2026 06:29:28 GMT",
-          "metrics": {}
-        },
-        {
-          "source": "repository_trend_snapshot",
-          "team": "green-bay-packers",
-          "text": "Buffalo Bills vs. Green Bay Packers: Prediction & Pick",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.sportsgrid.com%2fnfl%2fvideo%2fbuffalo-bills-vs-green-bay-packers-prediction-pick&c=518099814031623066&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 08:12:00 GMT",
-          "metrics": {}
-        },
-        {
-          "source": "repository_trend_snapshot",
-          "team": "green-bay-packers",
-          "text": "Micah Parsons quickly reasserts himself as an elite pass rusher in return from injury for Green Bay Packers",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.chicagotribune.com%2f2026%2f12%2f10%2fmicah-parsons-green-bay-packers-return%2f&c=13400469284479397618&mkt=en-us",
-          "published": "Thu, 10 Dec 2026 04:00:00 GMT",
+          "text": "Watch Packers vs Saints Highlights, Replay & Score - NFL Week 13",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOEVlSUNNTVZwUC1IRHJlc1BrQnB5cEVRcDE0WHMyNUdHYXZsVFViQzJybEJoYTFNOUtNYlNIOWlkTk9MOUJXRUJYTl9kS0toaEIyaW5DNjFxbVZURURmV1U4NldkU0owelBOSVl1LS0xRmpCTFVaMkpUT3AxZ0lPZQ?oc=5",
+          "published": "Sun, 06 Dec 2026 08:00:00 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "dallas-cowboys",
-          "text": "Cowboys, Bill Belichick Rumor Appears to Refute Report About Dallas' Lack of Interest",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fcowboys-bill-belichick-rumor-appears-to-refute-report-about-dallas-lack-of-interest%2far-AA2jnzDn&c=3629622348738064534&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 14:30:01 GMT",
+          "text": "Spagnola: Looking back can be little frightening",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjBsdk00TVdnMTJybU1xOHZ2MUhxT0g2a0ZzOVJZNThGYWd5UG40eGdxN09oZnE4Nnl3RlJoSkRSTkdGSnVEYUdUckFJMm5wMzZsbnRxT3VWSGFWUGhyMUVUY19lTXhVV3RwODI4aUFfeUxiY0lLLTMtb1RTSGdPUTNrOF9xOXBFVEE?oc=5",
+          "published": "Fri, 11 Dec 2026 19:07:03 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "dallas-cowboys",
-          "text": "‘The Dallas Cowboys are not interested in hiring Bill Belichick’: Dianna Russini shuts down Bill Belichick rumors",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fsports.yahoo.com%2fnfl%2farticles%2fdallas-cowboys-not-interested-hiring-044650528.html&c=14882715250062222887&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 15:59:00 GMT",
+          "text": "Updates: Dak, CeeDee reach new milestones",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xa18zanNFenFQcEhPYjVIeXBrT3Z5cnhHTjFnLXVqZ0phOWlDeThhb2lHVlFzMWYyU29CNV8tSUpNYlNkZjRDNUplekN0RGZHQWp6YURpZmljOUplbWIxN1loQlR5TmM?oc=5",
+          "published": "Thu, 03 Dec 2026 14:57:51 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "dallas-cowboys",
-          "text": "Notre Dame's Marcus Freeman Laughs Off Dallas Cowboys Head Coaching Rumors",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.si.com%2fnfl%2fcowboys%2fonsi%2fnotre-dame-marcus-freeman-laughs-off-dallas-cowboys-head-coaching-rumors&c=16819846580217302947&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 11:57:00 GMT",
+          "text": "Spagnola: Even a glimmer of hope fading away",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVEc1Q3piNnBKbTZIYTRENFNPMGpiMHhHMkdJcV9EQTdISEd4cTV0Zk9MaGhiV01PQ2JSR0pza05jSnJvQTBjeWE5LUJSZHZrYjJkV2pIWkpIZXpxOEZkSXdXWk4wNDlsWE5SZWtNSGNrbHNiTmI3Z1pud09zNHl2dGdnVlA?oc=5",
+          "published": "Wed, 09 Dec 2026 08:50:55 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "dallas-cowboys",
-          "text": "Dallas Cowboys Insider Floats Idea To Reunite With Jason Garrett",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fdallas-cowboys-insider-floats-idea-to-reunite-with-jason-garrett%2far-AA2jlYaA&c=6374553001595907641&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 04:32:37 GMT",
+          "text": "Caleb Downs, DeMarvion Overshown address Cowboys defensive woes in Seattle",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmVyUmtEdHBHdzZPR2FoSGhYV1dfWVd5YmlpOWJpX2pva0FFbHdBcU12dEdYTlZxMldNcjBiTzA5SVQ4TFZlLVZZTDJfMHlKeU0yV005aEdaYjNORlBHaWJieXB5cW8wX3FUVk9WNjJvOFZnemcwOE5veEY2VzdYWEJDUW8xMWxvU25zbjc0b3lXb2NqWnlfTkhaMkQzY3RsVjFReFkzd1hjVlpf?oc=5",
+          "published": "Tue, 08 Dec 2026 05:21:39 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "dallas-cowboys",
-          "text": "Cowboys’ Joey Porter Jr. ‘Regrets’ Trade to Dallas: SB Champ",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fcowboys-joey-porter-jr-regrets-trade-to-dallas-sb-champ%2far-AA2jncT8&c=8373948180993297416&mkt=en-us",
-          "published": "Fri, 11 Dec 2026 13:33:00 GMT",
+          "text": "Brian Schottenheimer addresses future in Dallas, bye week message for Cowboys",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHl4T0xKVkVZXzJSZ0tyMUtQM3p6Y3E0eU5xX21hNS0ySFVLTDBnWUp6NjdBNUhpS0wxOVZaS1hnWi04NWRqSDBZNjQ4SWZ5VWpDSVI2aERETlJHZFpQS04zZzNlX3VFLU0teXJHRTBOclJDbkRTX2pqMURxUkVMVU9hNm5aZ3R6bmNpeDRYQ0tnajF2NlZURFA1WXRySWMwMXBmTWxWaHFnc0JvSzIzTw?oc=5",
+          "published": "Tue, 08 Dec 2026 23:46:24 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "dallas-cowboys",
-          "text": "These Cowboys are ‘terrible,’ and have wasted another season of prime Dak Prescott",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.nytimes.com%2fathletic%2f7846901%2f2026%2f12%2f08%2fcowboys-dak-prescott-jerry-jones-loss-seahawks-mnf%2f&c=1611784960460392508&mkt=en-us",
-          "published": "Tue, 08 Dec 2026 03:01:00 GMT",
+          "text": "Game Recap: Cowboys get run over, lose 36-10",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSHJvOTRQUHE2YzJQczVHeEgtSVoyOTFfM0Q0cnB3eTRVTHJ0dzc1X1RwTmQ0eXV6aXhzTzNaVVZfNzhHZWItTHo2bFNQVkRXRGY5SXZDOGdlNDQycmdqQzg5YTJjMENwcE5sYWowU0ljZTlPVnlCTHVnYmZ5TWxHWkJYQQ?oc=5",
+          "published": "Tue, 08 Dec 2026 04:27:54 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "dallas-cowboys",
-          "text": "Adam Schefter reveals who Jerry Jones could hire as next Dallas Cowboys head coach",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fadam-schefter-reveals-who-jerry-jones-could-hire-as-next-dallas-cowboys-head-coach%2far-AA2je5C3&c=6997971132959124573&mkt=en-us",
-          "published": "Wed, 09 Dec 2026 14:30:29 GMT",
+          "text": "Big Picture: 5 Cowboys bye-week storylines",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUMtUFlSNEFpbWd1RzkyeFVwOERwMXFDWGtGRi1IcnF0V3N5NnlEWlppeGhtaHBncEw5N3c3a0hVdjJWaXkxaUp5cnRuekQ4NGNFU0xrRnQ0YzVxa1RPSVR3SkFzQk5oOHRJZ1RwYVdJLVpib2pwZWZtZ1pySGtzZk1B?oc=5",
+          "published": "Thu, 10 Dec 2026 23:46:39 GMT",
           "metrics": {}
         },
         {
           "source": "repository_trend_snapshot",
           "team": "dallas-cowboys",
-          "text": "Dallas Cowboys coach Brian Schottenheimer spotted SCREAMING at own player in stunning outburst during awful MNF loss",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.the-sun.com%2fsport%2f17414548%2fbrian-schottenheimer-cowboys-rashan-gary-seahawks%2f&c=4432376094150859070&mkt=en-us",
-          "published": "Tue, 08 Dec 2026 02:43:00 GMT",
+          "text": "Cowboys LBs coach Scott Symons leaving to become Virginia Tech DC",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0dZWkNpS0czdHE2TGNDS2ZjdHdvOFhZNkZaTHFtbHB5bjdTX2lNT3lJa01oQ2REVWVlUHBQM3hZNEg5NXh1bE9MQ0xJYmxYTjdNdXplcDA1RVpxaVo4eUpWTzg1dGdmWXpzZGI2QkpXZk90Tms3OGxfby0yNHhZNjI5OFlPaU85ZkwyN2JCMjBPczZZVGFPWEpPNjduYWlIWEE?oc=5",
+          "published": "Fri, 11 Dec 2026 18:03:11 GMT",
           "metrics": {}
         }
       ],
@@ -309,264 +950,906 @@
   },
   "items": [
     {
-      "source": "repository_trend_snapshot",
+      "source": "google_news",
       "team": "cleveland-browns",
-      "text": "A closer look at Denzel Ward's season with the Cleveland Browns should have us asking a question that only comes around once a decade",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fa-closer-look-at-denzel-wards-season-with-the-cleveland-browns-should-have-us-asking-a-question-that-only-comes-around-once-a-decade%2far-AA2jlMZs&c=11880674090816917129&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 06:43:50 GMT",
+      "text": "Browns elevate 2 on roster, Falcons make QB move for Week 14 matchup - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnQ0dVBWMGRXaTYycEhCQU5kakxnVldzZ3FjS1pfejU2RjQ4ZW9wVF9teERhMWZQVTM3ZDc4SmsyVTNMa0J2WTVoZWpDd0hGcW1ELXozOWFPVkptQmxPTDRXdzdUZWZJV1YzUWgxWFhpQUMwM3VXS29HdC1xWUJmTkowM3RCNGhiYzduMw?oc=5",
+      "published": "Sat, 12 Dec 2026 21:38:34 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "3 Keys to Victory for the Atlanta Falcons Against the Cleveland Browns - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRHFMSS05dmg4ZjVHbWlKZXNJVTlrR2ItTHhHUHBsYm05azFtandwdWlCXzc4cnNUSHptRXY0VDNnS3JNbHBxVmVEejZZbG1SUEpjTU1zQVBEU2kxakxJUTlReHhoS0pxaWlGcy1oS1QySThTWTVja3A5TW9yNF9OSW1KWUEyLUEzMzRQTER3ZFVaTDN3cmF0YXdsNkZoTzRoVGVVamkyYmV3Zw?oc=5",
+      "published": "Sat, 12 Dec 2026 21:29:43 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Falcons activate DE Samson Ebukam off IR, use practice squad elevation on QB Daniel Jones - Atlanta Falcons",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlN4NGFqdUstdmpDNjVHNmFJMUxHc0xNZHJOaHotT3ZhQWZuM0FJcXhmNVdXdVkyMTItQ2l5d253R281MmxQZGc4ZFJnaW9LTFgtcUIybkF2eDA3eHNCaFAwVFpmaGMySEY3bWpjWW14MHB0cEhFNkQ1c013UnBlU1ByR1czRWxPeWJHRDF5UUxINkp0Vjg1NnhqOXJOaUt1ZmxqUktEZE84RzY3OTNRRXNXNElCaVgxcEJHUFBPa0Z1Zw?oc=5",
+      "published": "Sat, 12 Dec 2026 21:04:18 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Browns 2027 mock draft: If Shedeur Sanders is the man, the roster can take a huge jump - Dawgs By Nature",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNjNhbkVXbjNiSXFsZUZ1cEttNFhOdm1rVzZrTnFOTnFDNkNGOFF5cm9TR2cyMjVxcGRYUlNfWkZuaV9XWVpHdUl0emhfSTN4bGs2TjR4cWwyamUza0RQeXhEQk5mVlBLZjh6bjRQSmxCeXFHTXdkMElXelFGcUhhRHZuNFc0T18tNmFKM1MtTkFUS0NBdnJ6Wkgzem1rOHdBRjBaM2NNbjRvdTVJamhCcE9kWVAtLWtSWnhpM2lhb1pBR0d4cDVzYnpaX09vZE1TNDIxN2RCRnRBZEM2T2MzSVdkblZUWkhOb0Nn?oc=5",
+      "published": "Fri, 11 Dec 2026 16:28:37 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Could Shedeur Sanders Change the Browns’ Plans for the 2027 NFL Draft? - 247Sports",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXh5dHZvU0JuVndPV1ltZ1ptTGx3bnVOQlhZYWVNdGZfNzRSc3N4amhSODdtV2hKYjNjanRMQUxCaENmWlFsS1IxRkE3cG54TnVhMU13WmhqN0xNcGdiY2pIR2tSSkxwRTRxQjZWVWV5d2RkQ2ZKazNDTnNPY2NKR1E0a2VsemkwQkpJZ29Xa1BnUGxHY3V5eWpfczJTbVh3aHhQQjBCNnk3NUY3bVptSkVsdFVwTnVzY3c?oc=5",
+      "published": "Fri, 11 Dec 2026 09:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "‘I Need To See More’ — Stephen A. Smith Reveals Where He Stands on Shedeur Sanders’ Long-Term Future As Browns QB - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2JqajlfRWl3VTdYRjIyWmN3T1ptNHFfd2RiZ21RS0h4S0Q1S0k0VTNTWFI5T0FhSjBBZWJmcFFFb2NyQm92eElQaDFEVGFwYWRJb0VUQmFTUmRDQ2dpM3pKMWtfU2M0cjdZQXg3RE4yRmNsS0Vqb3VLeU1fV2pMMFpKekhRSDVGb1BF?oc=5",
+      "published": "Sat, 12 Dec 2026 20:22:53 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Browns elevate LB Krys Barnes and RB Hassan Haskins - Cleveland Browns",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUJSSjFkYmpkNlN3WUh6OU5wR2xaczlHaWEwcmdnM0l0aW9ST0tYVUI0eTVVaTJJYWxJd2MxWkRIdXZnbUUycEJjVS1pZ1QwNWQ2TjRjM2pWQ1JkTmNubmoxM2NzcWJjWTVTdG1DeWYyNUU2U3dsM1Y0b1JlM0dlTFR2cEJtT0xtV21HYlRYYUsyZw?oc=5",
+      "published": "Sat, 12 Dec 2026 21:49:51 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Browns' Hassan Haskins: Called up by Cleveland - CBS Sports",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0tRSEZIX05uMU44bzF6Y3FUdWpxb1hTUnU5U2FJSGU4YTRZZVphTkRyRUdSTWsyM2p4RFBXbV9lbzVBSXluVmMycXE1R1gzZmtuS3dfTmt4bkU4WXZfTjFuTU9Gd0JFdllHbWdPTjRnWXN1SnBhXzJxWjB0YlAxN2duMV84WjNZYmRnNjFQVUh5TGNaTFFsRQ?oc=5",
+      "published": "Sat, 12 Dec 2026 19:36:44 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Browns elevate LB Krys Barnes, RB Hassan Haskins - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkZsOGFWYzUwZDlNSThrT3N3NVQ5OFo1cWw5enVrM1BEUjRjc3VJNlM3LW1xWUNCR0E0ZzlIT1YtMmdpZUptLThWZ3NwMms2eE13TlR5bWRSVC1ITDg1RzJXZVR6c25WLWxfM21UUFRLbFRpRjJfS2U5clhwMFRIdjJwb0JWSUF6OGc?oc=5",
+      "published": "Sat, 12 Dec 2026 20:13:04 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Why Denzel Ward has stayed true to Browns through the upheaval - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbzFmMG5xV1dLakwyQnhhMjN6QkF1Z3MwYmFLTjJDdDhWTVVuNVpRdk5UbEJIZnFNM1dTZTNZazNxNkhLcEZCaGxSVDdWUmNFbXJ3dFl5MkEyVmx4WjFRQm9NRUVybk5nd1ZoWUxEWDFrMDVsQms4bUsyLTZWbzBkQTgxNHZBUmdLaXB1SnEtVU1SaGNvMnlqVnB5N2xWc0o3?oc=5",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Ward's best season includes a role you might not expect - Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWmFwX2pyUS1MSGwwazVyTmpVMUZodEVZOW9UUlRTOWlYaGVFa25tNHRFWVhuM1pJMzM2UmZpRnZRU2JnWTMtQUFyb2FCVlMxVzZsQXFHcGtGcWZZckQwQklzN2xtclQyeHZQMUdhX0U1WmdVTzlwNV9ZVUtfOXhuTkJuNkJWN3dydlEzRGc0eDNLQjlIWHU2QllqLXVaaDlxY3NVeklQLUU4SW9ZUlRwWVNHdW9uT29KU3FZWkZIamw?oc=5",
+      "published": "Sat, 12 Dec 2026 10:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Cleveland Browns Announce CB Denzel Ward as Walter Payton NFL Man of the Year Club Winner Presented by Nationwide - Cleveland Browns",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOGJCdUlXbUdWdUhBNy1ELU1ud2ZhM2pIeEUwdXR4djYwNExucExIeGN4VU4wNEozRkRqN3pTWHVEd0xYVnBLRHRRdmJxYUswXzYycXV3dVRldndvV2JveGJpdzFRd3VVakNzcGZUdTNjTUFUajNnc1g3cnVES3hHdmtya0U1Zk9naW9VejRpeDJsbEw2bTl6T0l4emZJaUtRUTZXWjJ4dGpXMTN0S0lNdTVsQXFXY2E3LWhaZUtWVTBxM3BMZ2NGanhXY1pfMHhENkszRV9TajFHNTViNE9FdzNKRUM?oc=5",
+      "published": "Thu, 10 Dec 2026 15:01:03 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Browns face linebacker void after Schwesinger injury - Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFdwbE5jbUxWcjZhSEV3Wk1rMXBpTlRxNnFGUFlDVGFpQ0RGWmh6ZGhuTUJYUUNsWXBpTS0wZDdUVk9IcW41Z2dFVGpoRENhM1ZKQ3FMWGRYaXNBcGpBTkRjWU5hR2QxczVBbERCdkRHUzgxaFJZdGtyYnJOVFdFNEU5Y25GenlUc25rOTJFVFgtaU9JTFFNMlZydFJ2SXJZZjJMU01ha0RnT091UW5ybG1Pbw?oc=5",
+      "published": "Sat, 12 Dec 2026 17:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "UCLA alumnus Carson Schwesinger 'can't be matched' per DE Jared Verse - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRWM0aG5YYTc0ZXRWQTFXRF9yR0hLem1XRXlOTkRNTTZoeEVzdlFpcUNkMjB4RlJJOXp2Qlowd29wXzhXVmhZSDByNFBzRTAxRjJ3bmdUckZQNEI2a0xaeXloTnd2S05kbE5sVjZHNVpPc3FxUWpzOVl4RVQyNG5sUnJ0V1RYd3hQb1NSMUZlZFBsZkk?oc=5",
+      "published": "Sat, 12 Dec 2026 19:28:31 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Cleveland Browns LB ready to take on an expanded role - Dawgs By Nature",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVc5QWcwSVRld0p4UnRPMDRvUXJzeXdrS3pMQmlLYktFRVRXczJiSlFQZVdnSEdjNTBOc19pclNzc1dNQWU0MnktM1A5QjFYdnZITDlPOHRQSWgyM3p0MFhuRnhaMDBwYWhfNEtVd280NVlCS1V1UTRmYWhZSDlzN05LVVQtSlh0YTktZkM5WlFIYmVDWWszU0t5b3FQbV93dEdRcA?oc=5",
+      "published": "Fri, 11 Dec 2026 13:00:51 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "With Quinshon Judkins ruled out, these two Browns backs will hit the Falcons with a one-two punch - Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUTdzcGxnbG5nR185VFNZWnBsWFNVRU9FdllyYVI4Z2ZVSW5KYWpJSEFPdV8xbVMzbG9uejdfR0VWeDZuYldOdFlROG1CYnNMRWZyOVd1eVA1LWhfX0R5YUl5UV95ek8yWG04cU04bkFFcTE2akl3QW9xSVZJZjlTdGVaQUxCZWtIbzJLVFlOZU5Ub0lmVUdLWEhxVzVub3gtbTM1X0lGSWpycXpjS0pZU1hvNldVb0ltYnJINlpiY3pnRzkyZFZUSFAtM3QwLWRVSUstcXFMN1d5Zw?oc=5",
+      "published": "Fri, 11 Dec 2026 22:27:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Browns' RB fined about $27K for two infractions vs Bengals - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWNkRFlSSDB3TW1aaHZnS0praDlMRGFJNlJDcnZ4S1Vya0lvR1U5eUJEd3YwR3ZpNHY3SFVndUtleXFiSEdramlNdjVCYzFoSHJob1dJTldYTGx5UElWSUJEYXZXX2J4ZmJrZ3VNWGRXRktLcnloNmhYWnllZmRIakh3?oc=5",
+      "published": "Sat, 12 Dec 2026 21:49:08 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Shedeur Sanders should be Browns' long-term QB; Anthony Richardson vs. Joe Milton III in Traits Bowl - NFL.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzVkQ1ZuZHdmbjM0Z0ZIaW16SjZ0TEw0dUZ3OE5KN3QxaU8wV24wMllkSlAxal9hemJXSVdPUUZjTjBfYjJtS1RxbV9oLTJnaTVzNFJleWUzRUN3UG92VVhySEp1ckpsdzZZMVdobDRMSjNXcXdCNWhiN01wT2NyZkZfZ0Ryb25aWjNleU4wLU1fVTRCb1VVNXZYZmVTdjF1bkxkT3QxVHZkcnoySlpISGllUVR3UU10Q0h2MXNOVQ?oc=5",
+      "published": "Fri, 11 Dec 2026 21:47:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "Daniel Jones Elevated to QB2 for Falcons vs. Browns amid Michael Penix Jr. Injury - Bleacher Report",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkZDVmpTT0lLb2JsTlk3X0RiX3IxaERZdlAxNjJyN2h1dXF5RlF5R1pxa1JIMTVMeXJUREcwY3dscWZ1NkFjdWUyY1VFTUxlYllrWW9uQy10LWhJZkEzeVREUGlVcU5aa2VZMG9ZcndzZS1nQk5nWHRyTkplM3FsWG5zdXdNVGp5SFBUOFhNSHNXV182ZHRYUkcybTRtZ3BCSTlWTUl6ckJBbHBha0pVRXp2YmFTVElw?oc=5",
+      "published": "Sat, 12 Dec 2026 21:20:51 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "cleveland-browns",
+      "text": "With the running game becoming an afterthought, it will be harder for the Bengals to win in the elements - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUlc1eU92RXNXd1B4UHp4c3BYUnF1dU5hZzZxZ0FKRFgtUFE3STMxcjFwUEFYTlVBY253SWZkdmtUTHMzd1VNRl9hQzBLQ1FZZFpfUFp5QnBoV1hpekFBUjNaU0M2OHdteDBHZFJFYk4tTTZCX3NHMmhBZTdQMVdWbnB1X2wzdHNyd050QlAzN0NERWhqbWQ1Y3E0TTB6V0VKWmN0MF9VelJGVUtpbGlYUkJXbkVjNmpaODAzbmJmblZtZzRiXzhmSTBnZ2pXdjZ2dnRfM1VxY1JiU2FuVkp2b1Bydko3VFhhM3VMYVVmYXpNeTJRc0JCcw?oc=5",
+      "published": "Sat, 12 Dec 2026 14:33:55 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers announce roster moves | Dec. 12, 2026 - Green Bay Packers – packers.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xU0xqRmhiYUtzaTdvODNWQmZlUER1UmZFVUFOTEFwT1pfWHZiQmpfOG05LVNHbzZMVjFwYkhpNUJnWlJxVUo1b3JBX1Z3TE9OVGR4ZG9GUDA1NmdPSnRWenhLS29XQm5MNjF3SU0wMHhibUpzWkFmYmx3?oc=5",
+      "published": "Sat, 12 Dec 2026 21:00:52 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "This Group Has Played 23 Snaps Together; They Control Packers’ Playoff Fate - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVVtRktiUGNOeXJPbC10M19zU1loV19LeUpSZnBIR2NFMGJrWnZianhSeVVpWjJZM2JkclQ2bFhabUJqSTdaYk1lMWdsQy1CQk1la1JVQnUzOXZNY0h0UGhGNllsVjNCS2RPek4zNHJ2MWtMeTJlSXJNMEs2Y29JdHVEYVN6Q291dVBXbkJNYW90ZU1DTk0ycVd2aVR5aUlPcUhwSXhrYnpjWnRmRlE?oc=5",
+      "published": "Sat, 12 Dec 2026 13:00:55 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers Roster: Green Bay makes 5 roster moves ahead of SNF - Acme Packing Company",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDExc2twVmdTcWhYLTNiMDJTZ2tSODBzbmdJMElHem13M2U1QlhPclFkWUtIODViSWgwZDZGZTZvSEQ2TzFzVDVmRC05Y0NETDdEOFozSC02TVhsUXVSTklOZzE3Z09CcUViczNBRmJfNi1aSHBVNlBHMVBuMXB3eEkxOE4wMmpQZTZIdW9VSF9xRWxRY1FGcjNHSk5VRVpOUUdRcDRBcFpGTVp0S2NFem5vTXl5bzhSSmpXb2hIOA?oc=5",
+      "published": "Sat, 12 Dec 2026 21:17:08 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers activate Jonathan Ford and Jacob Monk off injured reserve - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYU1FTEo0UlEtUE5OaHpDU3lyZFM5LV90Ym5IM20wOWR6dms1czZ1dVF6UlRoMXZjNDRyZll3TTRxR29GMTg3b2JSS3Jlb1gwU3I2N21sWjhnUldOb2t4S21RQmNYZXNBUVBrZGZSWkNXdThjdF83XzlDWFRSVndVdzItVG9BXy1vU01ybU14SWVFMjg?oc=5",
+      "published": "Sat, 12 Dec 2026 21:40:14 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "The Green Bay Packers might be just what the doctor ordered for ailing Bills - Buffalo Rumblings",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXpsMWhnRnEzY0h6MDIyWjZ5RlhKNGgxWHoyd3JCREg3UFFieEhoU056cVBZUThEZ0JjTkNQajB2bjdFVU43SE13Wkt2enVMQS1XWl8wajRQTC1YYmRuN1JKOHNWZDdEX3RTbjNQOEdSQkY4VHp3ZWVUWVlsclJCQVhRZ2hMTTVzRDlGcDJuYWpaNUFsZFM0REZpcjlwekZqenQ4OG8xSzE0Z1FQb1hmazFaNDFMOUoycEhpTzRwWU9uSVdaOFVz?oc=5",
+      "published": "Fri, 11 Dec 2026 18:30:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSHg1NHpnWWtWcFA0WGxESzcxT0EwcWpWYjB6d203OWRNN2lZNWtjUWg5N2hTdTlrakNIYWc5VzRVVFFXNGQwV0Q0NVp4SjQtWnRGN3lEWjRXNUcxYUFDSTN3bEhRZDNDUEpIM2I3RlZqOUtaSUE5SnRneHlYQUFPRDdORnk1MzE1cjNJNWVVaS1vUmIxU2hhcDVlM2JvcU1q?oc=5",
+      "published": "Sat, 12 Dec 2026 11:40:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Skyy Moore, one other Packers player ruled out; five questionable vs Bills - PackersNews.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYlZEdjVheC1zdUhaSUdKT0xDUlRGMUdXbUVodHJlOW9GN1RTQ0h5SnBOQ2Fzb2VfR0UxalhDdExYbmVsc2dEOGdSRnZwZjg2VjJRZGJNUFAtYmpxbHlDcS1keFA2SHE4YW9MOHFrMmEtN2JkRFhacFVNaXNBajY4TURLN2ZvbFc5VTZ2aTVEb0tFN0JyZ2hPMThfLW1GNjZ0TTVHbUVTS3Q2ME1sUHhkT1RyZXJReGZIbVNDUWxnTUtBQ0JEZWRaWW5VWQ?oc=5",
+      "published": "Fri, 11 Dec 2026 21:11:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers QB Jordan Love Deserves Pro Bowl Recognition This Season - Cheesehead TV",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjFSRC0yNmd1THI4NjlqUGZnaXF6MmJmZFV2eGhUOVpjbFJjU21wQ01XX2E0VDJlM2dISEhYSWtmQlRWemlQTjgwLTRVQ29QMWZTeE9MUV9CWE9iT0d4bTNISE9WUXlrU05YeGl1TVZITzVJY3U5NkMzN0tEWHA3dnlIV1JBYjNYLTZMU0FpUVVUVnFUMW91MENIb1c3NUU?oc=5",
+      "published": "Sat, 12 Dec 2026 15:36:30 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers Week 14 playoff picture: Updated odds and who to root for - Lombardi Ave",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFFENzlVSkhHRzRSc3E3RHJJS1hHYnJRQm1WS182UnhJbDctaHlYRjhDbm9MenhiajJwVTNhVnJiZGNWSlUyNy1UaVBoVFNyNUhaQlVTanlvYi1DN1NMX1pBdU5FWDRyUTlaNTk1WWh5ZUJGMW5SbWwxWjlSbXZ5blZUREliR0lP?oc=5",
+      "published": "Sat, 12 Dec 2026 14:00:02 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Greg Rousseau out Sunday night against Packers - Audacy",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVJOcWlMc2JwWlM3LW1iejdjSDVYUC03eDdaV2J5bF9aWGxMMHhOYnN1RXpjUnlOYnJHLTl2M0lNT25vc0xvOHhPbGIwTm1vWkRabWFpZjE4ZGl5VlR5YnRvMzNuSjdHUnhTWWRiaXNZbUNtU0R6c29SaFJUbUdILWxR?oc=5",
+      "published": "Sat, 12 Dec 2026 11:24:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers confirm suspicion with one roster move amid a flurry of transactions ahead of Bills showdown - A to Z Sports",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZlJUUFg0dm41WkpGZlBybER3eGtJZHpHUUdJN0pIbVRFdGxSbGNKNXNTemE0dERma244bjBPOEJ5eFZYZ01hSktkWGZPakpHZk5PdjdPNENTMlpKOEg5TUJaSmdTdHhLNDVnS0RPM0JRb2xvdXJTLXZNUk5HMjBVbGx5RFpudGl1SjNfRw?oc=5",
+      "published": "Sat, 12 Dec 2026 21:06:51 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers’ Defender Takes Aim at 83-Year-Old Franchise Record - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd0NGN24wOVhMRTBsVWU4T0hoVlY0UmxqaWdvZGtVTHVxdmZQRzhfNE9MeGVWN2RNME5QZ3VEUTdTdjNBTl9ZX1hUZlVJV3lROFN1ZUVpd1lCUHNfM1NKSGZwRHlFRnhJSTZEamN3bnowMHR4QjhfTnBuZzdRRUJTaEptRzJCQ3YzY0E?oc=5",
+      "published": "Sat, 12 Dec 2026 16:31:04 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers-Bills Injury Report | Dec. 10, 2026 - Green Bay Packers – packers.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tRVJMUHMzVHh1UnVHYXh4VTJYWjRJRFlvNlJWWUtibkp4SVA0YXZURHpINS1mTnRmc2NWRC1aTmJUcE5QVjFpUmMtY1hRZkU1VzluQm0yWE91SDAtc2dfdllqWTRZY3pveWl3OTFmRFFIZWNKWGRN?oc=5",
+      "published": "Thu, 10 Dec 2026 21:57:42 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Buffalo Bills vs. Green Bay Packers | Where to watch, stream and listen | SNF Week 14 - Buffalo Bills",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3hpX0V5bkJYV0x2dEVwRnFoVmF2OHF0RmhJTm8xQzFwWGRmQUZmMzNUR251UkEzVy1sZ0dkVE05MW8wVlpXVHdtYVVvZTREN204N2lMcW9yUU9yTFBSY2Rpd0tfMU9nZDV4YXhjbFZuRWI5NVVhNU8xMzNLRWc3T0dDQWx4TjJienBiaU5qV25tVDdXYWR0cUVKUm9iUzdWNHVTNE4tU2M1RmVzZmg5WHNnMA?oc=5",
+      "published": "Fri, 11 Dec 2026 13:03:03 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "5 Bills to watch at Packers - Buffalo Rumblings",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRzVwcWN6QVJkUnQzYnE3NzlZcWdIdldxdDYyMnlqOGZoVUpWd1liMkJaQkVCQU0wMy1MdmhoaWVzNDhoNjF2Z0FhQUozZkJweFV2WTY4UHZOY0xtZzA3NG94UktKVFQ3bkVPNXB2X1FKajg1Xy1FVmtIMHVtQmtybFhWc1Q3akNQeDRybDhTcVlxLXlCdS1GNS1YdXNUV0RTNENvZFk0d2FHUjNRdTNSUmx3?oc=5",
+      "published": "Sat, 12 Dec 2026 17:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "How to watch Buffalo Bills vs Green Bay Packers: TV/live stream info, kickoff time for Sunday - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObzRMeEg1QXRWQkwwX0U2N1BKcDYtdV9MenhuSTBIMUZmTjdEQV9Rb2lMblNVV1hNTUlsWDd5RkswZWxRcS1Yc29rSkJOVnZVM2cyMG1SYWRrUGhqUG9oLXN1ZkNxWV8tbExJMWtmLVJKbEN5Smw2U1NCV1NIS2NjaVFrWTdsZ1ZZUGg1MGFtbDhoVEpTYXpSQ21IZEw3NkhoLVNpM3RZUUpNekpiV1NQZ3hjS0RYUWZvc0M0eVlyOHgwZUlf?oc=5",
+      "published": "Fri, 11 Dec 2026 14:31:16 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Javon Bullard has a selfish (but accurate) solution to Packers' run defense woes - Dairyland Express",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVBtS0lJd0VJNWZQUTVhWDIxYlU1amwzLUhVUmNUUjZvTUMyaGxUYWtlOFhmSHNjY1VMNTN4ZGF5OGl2M3VrQ05NRkw0cjVqZ3VCTDExNnUzSFNhWDE0Z2F2dXRKY2xqMVRIZ1hCa2RCV3FhUUxTZDA1aWhYTHM5Q3ZzV2hkQjVlenlnbFdVdWM4ZDRaakJ6eDlxOW5USVNyQXZWeEhHZ2FkdFFvZ1dBMmh1WXNRU2ZRb3U0?oc=5",
+      "published": "Sat, 12 Dec 2026 18:00:01 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers Star Grew Up In Buffalo Rooting For Bills - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2tfYWxmVGltcFVncDJ1Wmg3c3k5aWRDZ0dBbmNCZFUyNTRlbmhSc2FLRWhQOG1MYzcyb2hqTU9sZlltX2RGMWxaSURhNk96LU1hYk81eFphck9rdGtDa19IVTNvZHJ0RTVDOUM3NFl5SkZFVmlwM1A5M0J6aWZjOGJfeHBwOHowMHRTYy00UQ?oc=5",
+      "published": "Sat, 12 Dec 2026 17:45:23 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Packers list five questionable, rule out two vs. Bills | Week 14 Injury Report - Green Bay Packers – packers.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFdOVnVvM0NfY0hxVi1DaENhMWh0QlFEZHpYZThOMDQzT2JnRzlaM1l4Y2pDZGxMcVE5MnlrMjlPX1pQWC1LZUd5WEVPRU5mREt4aVRna2I4b05RT2llbFc1Y2hYYUdCb2c4ckVTSnBhU3FETFdTa3ZBZ2k4VDduYkxzWTdnYmNwVUZYeERDdjRnN1ZtcFpMYklTR2czSmlISkk2dnp3?oc=5",
+      "published": "Fri, 11 Dec 2026 20:43:53 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "green-bay-packers",
+      "text": "Eight Free Agents, $166 Million, Zero Help as Packers Fight for Playoff Lives - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXFpQ2hoX2o3MEk0U2tjRENOYS1YWGYyRmpsMDUwYXpJUWN0aXkwNU9FU3ZKNnVESVdra2k5Yjd4R2ktbURJd1NBNlpyVDVxbkZEUmNiZ3p6TjhMd1BXX2xPSGpsT0l6eWVlMkVRaTRuZGk5THBYeE9HblhxMTFhalJ6UGR4Yjlkc1RiSG82V2J3Zk1IZ2NnbDZkeEUzOV81eE1SUHB3b0FOSHFJREVz?oc=5",
+      "published": "Sat, 12 Dec 2026 16:00:02 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Cowboys LBs coach Scott Symons leaving to become Virginia Tech DC - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0dZWkNpS0czdHE2TGNDS2ZjdHdvOFhZNkZaTHFtbHB5bjdTX2lNT3lJa01oQ2REVWVlUHBQM3hZNEg5NXh1bE9MQ0xJYmxYTjdNdXplcDA1RVpxaVo4eUpWTzg1dGdmWXpzZGI2QkpXZk90Tms3OGxfby0yNHhZNjI5OFlPaU85ZkwyN2JCMjBPczZZVGFPWEpPNjduYWlIWEE?oc=5",
+      "published": "Fri, 11 Dec 2026 18:03:11 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Don’t be surprised if this ex-Cowboy is the next head coach - Blogging The Boys",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSTdZOXVieU91TnNqV2pETzkxMGZ1TFp5cEowYk1RbGU4TExIUmJsZGdFZmtiaVpBeDJkSmZfN1JoVTI1NnJWSk9NcHhvaGI1QmFRY0hkZlZ1RkFTWkl3Nmh4Q2NhYUlMbl9WTUh6ZEItWGJEUjBuTGN5VFFHWF9uQUlla2JJWFJMcFdMMWpvam1OVnFkaVRucDREZzkxdkpJc2o5d0pwQ2Q2VURDTEZtSG1EaTBYUQ?oc=5",
+      "published": "Sat, 12 Dec 2026 16:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Adam Schefter Name Drops Major Dallas Cowboys Coaching Candidates As Best Fits - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVplNFEzWk9FbnFyX3pQaG5mLWJ0d2dTSWpaek90cU1jTU1KNkxySkZ1ZDJtQVBZOVR3TUtrNmlpMGVQcV9OZUxjdEkxemtoVkNFMmlJSFVucGsyTXMzM0QydWduUVdjZzZYZXNENlE3YV95dGI0VU92SUdWbUo2ekdvY29aVFRncXBlTU5RcDF6aDBGUnBlQlJKWW1KWXRtV3BKWlNwdW43UlM2b3lyVg?oc=5",
+      "published": "Thu, 10 Dec 2026 13:59:45 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Adam Schefter reveals who Jerry Jones could hire as next Dallas Cowboys head coach - PennLive.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzIyTl8zb3o2cXM5SGlna3BEZTBQT1RKWm03YXdBUHBtdldFaWpuclpLbGNlOHRKSDBMQWhyeHhrQVFERlRGRG1ud2pxYklWUGNLSGo3SkR4dU9iX2RhTV9KbzZ2eVRsaVV3OFJCa3A1Tm9OR3hETjUtcG4wenc4Y2hNRkdzeXdQbGgxLWg2QnVvT1JXNDdCOG5LSXR5MXdhNHZiNzAxOTcySzBZSUYwN2xucm5zRzB3MGxwWVJrZzZlNTlsUVHSAdoBQVVfeXFMTnhOTlBDSDBvM1hLbDFFTVIzZVNxVllocHNFYWFydFhUVGtydkFMQzRtdExKZlhyRGRZcmh3eklHdnhmY2ZYS05RejJYU2N2YjFWelZGaDFpOWFMYll2ZDl1RThPRDBWVlcwdC1DNmJXcUZ1Y0RnNmFGN3lySXFpWFVHb3oxYXA5TUwzdWJDZWhTQWpXTnl4SzI2NHA2NVNYanhIaGVwRzNqZDZsZ0lGamdVMVh3bW93TWgzVzlJa016Q3NmQmE5WnZkUGh1aXFpWnhQajdRNlpHcFE?oc=5",
+      "published": "Wed, 09 Dec 2026 22:29:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Good chance Schottenheimer returns to the Cowboys - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNC1NdlRtNllULTdrRDlJSEtPWTVTZGM4X2ZqSTc1OXRrdS1OR3pfSFV0Qmg2cS1nZUNucFd1ZzhadkMyeDVhZXlNVGY1XzJ1a1YtMzNiR2J3NjVMUWNmU3VGSVYzWWNoVkkwdjR4TGk0c0hfSFRXR1RKNUw1bWFzWlhzLXM1R0hYU1ZkaWFqVS0tR3liRWFVVGhHVGRnZ3hmRHNaSDRjbUJhalprSklLTkpTN0Q3cGc0WHByY1FDNW83VkpvT1dfcXlVNV84UQ?oc=5",
+      "published": "Sat, 12 Dec 2026 20:07:45 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Dallas Cowboys cheerleaders file trademark for Christmas day uniforms - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0RraE53MGFCa1dVOFBuT1ZuZlFQb2wyR0cyd0IwM3RzVTNxaHFRQlRjc3F0UEJLdUEtSWxBc2tVYm9CTG00NlllbWpKUlZYSUdxcUlwRUxLYWVoY3hWRFpDRWhvbUEzdDE0RzlMR2s2WEZpVllXNlExQmVoNlJXRlRRbjJOSHJWMW9wSEo5aWtOMXFWNExUSkVvZDhiMEpyRmFn?oc=5",
+      "published": "Fri, 11 Dec 2026 21:18:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Dak Prescott COULD BE NEARING END of Dallas Cowboys tenure, Patriots, Vikings RECAP & NFL news - 13newsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNHhYQXlFQUkydHZpTDk4Ui1maGxVdjlFYWpoM3JLbTJUaWItTlRoNjZnVTJ4UzZoUUNySkhfVk15MDBiX2ZxUWNOS2M2OVVwS0dUazlSUDZ6bWQ0QzJmZFN2TnFTeTlGaW0yQlZJVXZzSXR4N0JSYXJWaU1hOEd0c3p2WE5OMFZNOGFxY194U09WN3drMDRxdGhjem9LdUxNbDIxWGNaNm9QaEg0T0JoUGlzZmlzUDdVUHNUcWkwREtfeFgyZHJQTmVZUzlPbXVrY05LT0dWV2dLaGlKQXUzVXBlLVdZbHFMak1VVHViUFZPQ2hsY0lvS1JkYVM5MlM0R283MmpaRUFUendRN0luWGJycjIyS1dLdDJLdFpxNFduaGZWU3JiQTB2LXRPazg?oc=5",
+      "published": "Sat, 12 Dec 2026 07:26:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "As Cowboys lose two pieces of coaching staff, the timing says plenty about their season - Dallas News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkt6WDNDT3pQc1psNDZZUzBHV3VkakV4U3RGREk5amhEbDNXMjlPZ0JVSTlOSHZqUVlEa3YwZVI2X2Rwdjlsb013eDYtUFp2LUsyc1YtUTFGZTg2bDhQUENxUFJBalp2QmJvVndpSktFbHM1Z1lHSEZQVERySy1aVWtpbnRmLS1WXzRoYUp2aUhyUFpDSHYwYW5ocWpSR04xZWdQR1J1UUh1WktkM3c?oc=5",
+      "published": "Fri, 11 Dec 2026 21:08:45 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Police Get Involved After Cowboys’ Brian Schottenheimer’s Wife Has Run-In With ‘Abusive Fan’ - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQek9sMWVMZ2NHU1YzQ3hWV2F0WmNldjhDV0UzdmVEX09RUE16QllISWxnOHdRWFBrVEhpbzVJaktVeDBiOGM3OFZ3aHphY3FhaGlfZ25zeHFMMTdyMnh4NzZxTGZuVXlPN04zYnBaMEVnUkdpcWpGRlpCaVlPelV0NzBSREdaRE9YMHFUb2gwR0RjdTI1N2h5S0ducmpMdw?oc=5",
+      "published": "Fri, 11 Dec 2026 16:35:41 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "So Here's A Report On Bill Belichick And The Dallas Cowboys - HuffPost",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWJTLWN0Njl1ZXJNTWRkc3hQaVBGN0Z6OWpnbHFSeW1MZ0hRRlhPQmVvWkZZLTQ5dktqTzhuZHlZS0VHMkM5RXNybFdOS1JGbWZtcmsxMENGRjdua2JXWFJzbHB6U1FHYzBPeDhqOUMtNkVUVWJwRUc1aHd0blFpV2xyYlg3ZnF4RnYxRzh4aXBBaHpEcU9hMFZSQUxJZUsydkVqZ9IBqgFBVV95cUxNa0l5UVZlX2lCTEVTTW9QSl9ZaGtFZjlrY3ZUQl8tOUxEdm1WWWEwVUpkRFJ0YjF3OHQ3OW95Z3pWVnd4dGJqdzJLYU1GSVJkTDQyQU1ZSlFXY1JfTTlrajBlNWFlc181VXI1bG1veU9MRWJLVW1SMFFsVVZ5Nnh2MWE2VG15cmt4ZWNzRmNDNWJLSnhVcWluT0ZSaXllOVlYWEpyOXhwYVlpQQ?oc=5",
+      "published": "Fri, 11 Dec 2026 17:34:37 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "If Cowboys Hire Bill Belichick, Legendary Coach's Ex-Defensive Coordinator Will Now Be Available - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdnE3cDB2NWhJYmtDMV85dFY3LUNMTWktM1pjak5GdS0waW1Zd3dJaUR5RHlIeHlqUDZ0N2pUeDB6OUo4eDFNOExSX0hkTFZHaFo1NmN4S1RzNXdoSEt5ZWtQOUdOallscXVhN3EteDhkV3RhTV90WHVXRjc2Y3R5ZXN1bUE3eFYzWE1PdmtaWERPcll3QnR5MHg1SjlmNDh6N1ZR?oc=5",
+      "published": "Fri, 11 Dec 2026 18:00:12 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "PHOTOS: A Backstage Pass With The Seahawks Dancers - Week 13 vs. Dallas Cowboys - Seattle Seahawks",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkROWjNqWVBwREU0YVJ4ejV4bk9VLVQ3aldSdm4xZ1ZHamxFWmlVY1pqZGVrdWNjZGNvSlN5YmdXUFRRNlN5SHQtMHJsZlY5ZGNPc2ZJRkRvaUZXU0FRT1h3ZDZDc1dMRkxZcm9qOFR2aEd6d2drTWhUYTVZSWl2ZlFlc2xKcVhaYlMwWGs1V1JaOTdCTUc2Nk02eFZpVXQzaUYzZlRyRlhvQjg?oc=5",
+      "published": "Thu, 10 Dec 2026 22:00:50 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Spagnola: Looking back can be little frightening - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjBsdk00TVdnMTJybU1xOHZ2MUhxT0g2a0ZzOVJZNThGYWd5UG40eGdxN09oZnE4Nnl3RlJoSkRSTkdGSnVEYUdUckFJMm5wMzZsbnRxT3VWSGFWUGhyMUVUY19lTXhVV3RwODI4aUFfeUxiY0lLLTMtb1RTSGdPUTNrOF9xOXBFVEE?oc=5",
+      "published": "Fri, 11 Dec 2026 19:07:03 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "4 Big Positives Dallas Cowboys Can Take Away From Disappointing 2026 Season - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPemI1Ty1PSGNPRkRHU1VtT21aTDJtMi16UDBmbTdmdzFMYzBGNUtYZmR4UndxSU5GTzNqMHRrZldOb3JIR3NDbnQzR2RMVnBKeXRteFcyRXhNS180c2NwZXVlV3p2cERnYnZwVXI4UzduVlcwcVlhVjh0UUg2bGZ5ZFR1OEkzSE11YjRDMG5iMXloaVBMXzA4RWRfZ2VxM0hldGJCYmx0dE8yZw?oc=5",
+      "published": "Sat, 12 Dec 2026 20:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "‘I Want You To Go Cry’ — Cowboys Legend Blasts Dallas Players for Giving ‘Robotic’ Answers Amid Frustrating 5–8 Season - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWhvLXZ5WWkzWk43a2tHUG5GVjFvRUl5N3BUV3RvQ3MwOUFkZUp4Mlp6R1lUV1M4aHdERmhpNTJjemFBdF9DNHJ3cU1QTzhtbVJRZzMtaGFINk5hTXpjNGJ3eTZ3bGQwTUtza2hDaHdGcFhacV94Q1ktSVF1aFhjX1liOGEtdk1hYktF?oc=5",
+      "published": "Sat, 12 Dec 2026 01:36:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Cowboys top priority should be getting this impact rookie on the field - Cowboys Wire",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR0hQTXFtaUt4VnFYQ1FEVXlhUkh2ZnBzZ2J3TlpsR3lmeTdXcVV5cWg5YTkxVFN4eGpqd3A4MktLNy04NHBZWTVIM0hPRGg4TWJsSmJ4RnBhUWUzZXBjV0UyUmZ2LWI4R3JsSlJpbGlDc1M3cmw5LTl5RnJTM3J2VWp5YzMzRVNGbkpvLVpOWVRHWFE4T1FTVFJ1YnFreWJoOGRNODgwUkdvZjJQaUp0QWJMcWZoMkVEeHR5YzBhbWVRUTFLVF9NZ2p4TlNVWTYwQXY1VmhKU0VjMFJO?oc=5",
+      "published": "Sat, 12 Dec 2026 15:30:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Bye week “how to” guide to fix the 2027 Dallas Cowboys - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3hhN1dlY1JiV3dtMzlEa3VzZWowa0ctekVJanNYSW5OMkpsZHVsRm90VmlCdXZjUFlfQkl1eFdNcUNfMEJDUmN2ZVg2Q0RTMkZnNEFzMmpUZC1MNVJmT3RjV1ZpdkNfMFFURnpSci10VHN1VHItcEY3UHdleE04SU9B?oc=5",
+      "published": "Sat, 12 Dec 2026 18:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Bill Belichick Rumor Removes Key Hurdle For Cowboys to Hire Legendary Head Coach - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdTRoTDBKeW5zclFXZWpiLS02b2pxWW5JQWZzUkxuck0tbjdSUWlqYnFSUzBHS1FmNkZ6S21oWXd4S2pfNWxTdEIyTi1MbHN6ZTNZUmFkZ09EYnYtckhDTXVDRmJYSkRCdFIyR0RJcjlPU3MzdTBSMHhud0k0SXh0NkNPTWVfdldMNDBsb1VqMGs3S0FDSXExR1hCYWR0TXFp?oc=5",
+      "published": "Sat, 12 Dec 2026 14:05:53 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Big Picture: 5 Cowboys bye-week storylines - Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUMtUFlSNEFpbWd1RzkyeFVwOERwMXFDWGtGRi1IcnF0V3N5NnlEWlppeGhtaHBncEw5N3c3a0hVdjJWaXkxaUp5cnRuekQ4NGNFU0xrRnQ0YzVxa1RPSVR3SkFzQk5oOHRJZ1RwYVdJLVpib2pwZWZtZ1pySGtzZk1B?oc=5",
+      "published": "Thu, 10 Dec 2026 23:46:39 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "dallas-cowboys",
+      "text": "Don’t be surprised if this ex-Cowboy is the next head coach - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVnbTgtbmMxSjRIbE04Y2UtMUU4MWRRR0FtUXV1b2dqaHhhVWtkV1lGVjVBRnlmbzBWSlZRdnotM0xEc2JSSUhKUXVTNUNLMHljdnBtY0pfTDhuN0ZvLXljN1dEbnFSZTBnVFJsVkRiUUx1SDdaNE9qaXo1dzZXcHRxZ3c?oc=5",
+      "published": "Sat, 12 Dec 2026 16:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan makes Jake Dickert hire official; signs six-year contract - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ3cycTZxQnRJZzhQWTQtZkFSODFTdFBfdGMxZHlkY0Z4cDJ0T1IwVU1IZElhY1dmVk1DOEZLc3luYXlKWkhEVG12d0RjX2xEYlJYbzBldU1DckdHNFNVSW11ekgzZjFaSXhlUUQ3NkJZZ194cE9mcFhtbEdmWWRmSFNhUmVqSVFqaG5CNlZ5SFdZZ2Vkc1EyVFpIODMzTUdIa3Fjb0lULWlZeGtuTzZXSmRfeUdxa3FMZUt2Q1htb1M0ZjRpN1AxZ1hGQm1MdzdHVmVlcVN2LWhrclRXaHFfQzNpUzVCaFNicGFQRldJeWNwQmg2VldMQVdESlI?oc=5",
+      "published": "Fri, 11 Dec 2026 18:13:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Report: Michigan Football an ‘early team to watch’ for Big Ten WR transfer - Maize n Brew",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnEyUlFTVGVXU2VJU3EzZGVJbzhzMjFUWGFETW85dnV2bFo2XzZIQ1llUVpZemlfZm9EN01YY2w0c0hlaVNvX0pZLW5fWXVkdVhRUnN0VGFNTmVzMFBqQzZHcTlFM2szMFJ3Z1NwODdpNGRUWmZpNkh5VWcwQzNNWmozUktaTHV3YW1Od3dYaGZCdWFMQ09hemxFTkxrZHZXczVpRFEyNTJ4U1RTdjAwaS14aw?oc=5",
+      "published": "Sat, 12 Dec 2026 16:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Jake Dickert moving on from Michigan football assistants, strength staff - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVnllLXZXRHFrNXNMWnRURlA2dUxGa0w4UGVEMWt1LUpsaUJuaWk2cXJsd2kxdTExbUtRSHZ6TENWeEM1LXFaak90Y19QNzF4VThORkt0S1QwUk03NWtNcmotU2lvT1JSei1NWEZHcW03MXo0WVpmOXdobE5SSHFYVDFteW0zR09vbjdFX2FOWmhrREpBTTUwUHBpU1dzTFdiZVMydGVGV1pqeFVHSXpuVW12d2ZRV0dnQ0FkZzBKREpQZDJQVGFyS25sWGcxSnFrNmc5MFhCdGsyZU1oV3FPUmlGYlR1eVlGSEdXNldNVVVrem9iVm1SM2V1VVpYYzNEVUFPakVGZ05CT0RWbXdZ?oc=5",
+      "published": "Sat, 12 Dec 2026 20:02:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan football, Jake Dickert should embrace heel turns together - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTUgyUHNIWlk0Wmk5WDhvYWhCVldMekx5UFlDWXlJZ253YXJLR0NGWGRWb2lPNEljU0VXbUdpeEFneW5HWGJxcU8wb19aQWxiYmhmVjJZYlQ0a2lPZ01ZWGRpUE1UY2xCbmhzbEF1TVBfek1iQlNXTUtEMWJXMEZHQ01VS2ZOLUN3R2FqVFhUbVZDYUlWZXlFZ2g3N25JVmRTbWVxVG9JanZYaF9PUkFCMXNHaGtzUEhpUGhJaFMwQUUyb2dqM2FQOHJZLWpuTnkxN2RfbQ?oc=5",
+      "published": "Sat, 12 Dec 2026 10:05:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan Football Could Benefit the Most From Alabama Hiring Charlie Weis Jr. - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2hKaHFDWldJM3JfWlBXMWEzNnU0VnBvdFRuNUR0bjlEUkQ2QWtpX3RpQlRzQ3p4ME1zSU8wdy13SFFVbGdRMF9vLXIwdkRnS01vYXlKTWJRVEhZTndJMm0wY09XYW1FbHk0UDF5OF83cGNUT2txSGpQa3lVVXBSS3Vla1dhRmpYdDYxTHg0SXlteHROQ1J1aVEtV094RU1ZVGFrM2xlYVlwUi1Bd3FGNklmYjBxSlduVEI5amxn?oc=5",
+      "published": "Sat, 12 Dec 2026 16:54:10 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Jim Harding Out at Michigan Football, Jake Dickert Begins Staff Overhaul - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQazlOX0FWSnpHSVhtYTVlcXY2azk0Q3lBNm05RzVTblJMR0NfUnJiVzZ5dFBHVFM2cjdEUW9oRHptNlp4SmRwNUlCTnA4VDI1cC1pR0JnZjFsTGZQbTdhdWlEcHQ3ejFZSWdkS29KaU8yRng5dzEwYzU1ZktlYlVOdmtjMzBTNGtaeWc0NTJtVWc5blF6ajU5dmtBLUNRQnRkVlE?oc=5",
+      "published": "Sat, 12 Dec 2026 13:32:28 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Tom Brady's Passionate Message To Michigan Football - FOX Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOV9teXpva0w5TUNaWlpfbE1QdXZ0Y2JGenl6S0M4aHVlT3ByeEF5cHFGZFc4N3Y2Z2RERDZMazNENXd5dlVvZ3VqZVgxTUlSdGxTd1o1em8wckVMSUloYVRQZ3g5OENmaFpCR1VwdUViQUR4V1FfVkpVSDdvNGZqQW44cU1GNDdVUHA0WjBNVkhISFliZURCR3NCSW4zcnfSAZ8BQVVfeXFMT1NmWFJyUkpNTDYyWXRxLWxzdkVMN253NFlHd2x2TDFiaXNVSUpNQkVuT0E3T1NybENLS19QMmowU3M4RFZocEk0amlSbHljQllHaE9WaVcwSTB2bjZOUUNpdVpTX204bHQ0Y0NmNDI3TFNQSktCanBDYk5GbXNYNHZ2SVBhLTZFQkt1VkNuRVJZS1AxZjBhWFptcGpYX2pB?oc=5",
+      "published": "Thu, 10 Dec 2026 21:22:04 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan’s Dickert Already Cutting Ties With Coach: Report - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnVMUmdzRHhPTG9QR1BIT0ZWWUpjWFZIZ2VfXzdfdF9zejc0VmZSNElwQ2ZhTG1pZzFYbDFHR1IyaGxBTG1QMnBaUFMyY1RDb0VObVJQcHUxT1pYU3NselVjSkdhWHpyQVlXNm1UbXY2SF9fZTZWQzBPMUhySF9tWGJQSEMwVmN5b3VFeFFqUDRaNHNUWnI5ZDVDUkFxS0NqYkl3YUJ3?oc=5",
+      "published": "Sat, 12 Dec 2026 16:43:25 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Jake Dickert Issues Statement After Being Named Michigan Football's New Head Coach - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQUNCc3kwNHBwMFhXbTROZE1lNmtRajl1aS1CdS1ENC1DZ0pkU3lMUE5rVEhJSi1mbjBPcGFGWW94N0hnSmpVZGVLaUptX1dvT3Q0bWZiZnlRVXp0SHNna0NkMWtrWGdES281SVZIdXVfT0Z6d3FnaUtYNjFkSTgxaF9laDQwWXNWWkNKd19HNFZlVVk5OXdPeDdjeFg5WkJsS2lnaDI3WVc2NEVFRmVsR3BUUkhuV2NKV1VnVVR4UmpkS29CUHc?oc=5",
+      "published": "Fri, 11 Dec 2026 14:17:34 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan legend Tom Brady says Wolverines football must regain fear factor - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZE0xUDU4RjRhZ1VIMjdCZ2p5R3FOc3Z0TG8ta2lnaFFvc3FnT3FTRUVUN0JNRWNVeXdORlVVXzVZUFUzRTN0c3dTQnl3OEtOR0NlVTdEU0NDOWxmdG9vTUh5cUl5UlcyU0szTjdSX3dqMGpVdW9wb2hpREE4YUF0cWE2UG1yQVJmaXdfc0pCR05BZG1QQUpTYURSVjJpRElzMTRTMTRGdUR0dFFVYkx0TUZzTG9UQ0RXTlEyUWR3aFd1NGZWbTRGZTdPMk9La1VSUGc?oc=5",
+      "published": "Fri, 11 Dec 2026 18:30:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan Coaching Rumors: Wolverines Hiring Jake Dickert - FOX Sports",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTljY19BVmNlY01QMUxmcnp1QXVmNENkSkVoUXpoeEJYQkh5dUQtVkpqTFdMdkE2RnRfTndpMWdiTzY3Z28tOHdVb3ktaW1fWEY1aGNoODlhMmllT3VRM3Nod0kzdS0zSjVpd3RGMXlJS293NEM4UVZFVEtkN1hDSWVQOEJZSC1jZnFra1REU2RrSGdsRjUwTFFJUl94TzFkYkc3ZTRGempEV0FydFJv0gGvAUFVX3lxTFA3YzJNUFVwNGZMWE1NTGs1RDlEZjI4RVRmd0t2ckVwRmN2Zl9jQzc1M3M3S0NIaFN0aEx1Snc4cS1jekplS1d1SFRBOFZlNW16V3o0ejh0MnNMdlZSRXN5VjBicFBrelBJcWxfa05ZQWI1MjlQM2YwZ3l6eVBaX2FZQUlweHNqbVlLZm42dGU0bmk0cU9oMHNVNFZuWVpkNWI2RFAtbzlESnJkSDZGSFE?oc=5",
+      "published": "Fri, 11 Dec 2026 17:06:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan football rumors: Jake Dickert not expected to retain long-time Kyle Whittingham assistant - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUpGUTI3ZndscUFNYVJXUTU2anVnaXdmckNSNXdYQnM0Nzl3TkhJYmc2UnhyQUpIWmVvRTNnQnhZY0tuRkpsaXpPVkdiVGlDMnhYUXpiX21zd1NIVkhuOGc2Q3JzSlQ3UG1CWi14bDhxbzdjY0E4QnFGb1A2dXhqTFRGRWhHbmpJblBOUVp0Y1BPT3FLSFF5M3JLMzZpT1dWM3lSTkN3?oc=5",
+      "published": "Sat, 12 Dec 2026 08:07:29 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "The World is Asking Jake Dickert, Michigan Football to Play Decent in an Indecent Time - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd2RKSllVT0tVU0ZuRGx6YTNqM1JvT2IydThqQzVVUTVYVzBWb0hRelNpT1Y4b0pSYWMwYTlTRmcwd0ZlRHJGZ2kyZFhYMFVLMWpVYUpkWTZsdm9BWmZ4eUpXa3VBV2ZFR1lDVkVYalAyVTk0UWpVbUlvTnJhMkJrcm9lODM4Q1lJZG01eWNhOUFPSnJhX1o0Q0haclRscjVRdVU3ZGpKazJZcDlrLUZPQVl2aHo2UGdTSVVIRG5LalZXcjlaYlRpLXp3?oc=5",
+      "published": "Fri, 11 Dec 2026 20:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan Wolverines football makes Jake Dickert hiring official - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVhWSk0xcFFPLUk1NFRWUTdkT0F3T21rb2RzdDhDc0h3dHB0S2FUM01LYWZxYk84dkFLWXBjaG1rQlBENWY0Mk45ZTFlTjlvdW8yX2RZOWFxa0xhUnVPZEJ2SkVRNE9WMTFTREVLczRHcUdMVnhMblZTaFJHRDh3a01DNDZVZWI1Y183cnNqMEVaaDNfc2NPMkpHOWlWWmhpb1pyMHRWY1g?oc=5",
+      "published": "Fri, 11 Dec 2026 16:50:13 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan coaching change creates portal intrigue for USC at QB - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM29XQmFvZC1rR0pZcXV6MTBtUF9KWWtMNlJrNU16N3p1ZXdrNWIzZUM3ZVhlMllaaXhQNFdNRXdwaXVCUHRocGszRkUxOTZGbXVLSjZPc1F5enc2THhEZHlkQmE3UGFjcjhNVHlPdFhhOURaLWJIeDg5QlI3ZDdiWjVFemlXNlVMSWZuRmtCd25ma2RUaUJYR252Tkp6TGp4NHhyb3BpdFA?oc=5",
+      "published": "Sat, 12 Dec 2026 14:03:19 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan interim AD attacks Wake Forest’s Jake Dickert decision with tone deaf post - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTzJWZ3g3SFZialViTjUzcjFtcjhDTV95YkxURWVPX3JvQkhId2FnOXc0VmtmQ21RbXM1TlZtSm9mOUJJRk1xODRraG9LM3VhZ1ptY0JvTGtrVnBmSFIwQTJmRGxobklfVVlqVkhwQndZSWdwTGMtN29JbVJIbWFnZ2ZQM0JCVS1nX0t6V1VTbGV5ZDd6cmJtQTd3ay1zNXM?oc=5",
+      "published": "Fri, 11 Dec 2026 19:29:52 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Jake Dickert Already Moving On From Michigan Coordinator Jason Beck - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMnk0cjNZYzVkS0Q0c0hBSkYtV0MzUUpwUXhOWG1OSXl6R2JFWmIySlliMUJ3OF83bnRuS1c3T3d2M1FmbGVEVFZueU9HWk1fejEtS2tNR2x1ckhUbENUUTRfMC0xVzEzLWZGR3FFWFZMWEVmYVU4bzQwejkxLVoxOWd0cEJ6bTRZR3NJdEwxbFRwRFdzMzUyTVphNFpVekNUY0lZNw?oc=5",
+      "published": "Sat, 12 Dec 2026 17:35:48 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "New Details Emerge in Michigan Wolverines Pursuit of Jake Dickert - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVVya3VNOU8xdVFQRTF3ejZIdGhfdEtzMHdBRWVLLWpkeGxCSHVBT0dRWG9oN2FBM0lpYjc1WXlYRzdpdWg2d2Q0R1lZcVMtOGxzTVBpbWVEcG9ZTXlXMUJIUUc0LUZBbTEwVE9yM0RDb25TWG9NTS1rcDdWTDhjRWphek5jdzU3Z0xJTUNRRlM5ME1wRl80R2JsV3BNVUIwTXVVZmNyTFRzTXEx?oc=5",
+      "published": "Thu, 10 Dec 2026 03:43:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan Football Signees Speak on New Head Coach Jake Dickert: 'He's a Great Coach' - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaTFoSGs2UVY3ckh5dE1Dd3REOHkxNTNlTm5oT0tnSXljT19EMnlCOFlkVndlMDMyVWQ5NHRDYjBxNU1VeUw3elJubllkY0dZZnltcTgtZ0dxTTR4ejJhSGUtSlRXWWE2QlFfTlo0cjVueWNhUThuMGw4aGlzMVgtUERhX0dCLVlHVkl1NUhYZVliRUJUT3FPdGxqTzZ0UnlTdkdfd3QxSkVjUy1IOWZZZ0t5Y2RMZXVLckxhVnZEeEpCTWc?oc=5",
+      "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "google_news",
+      "team": "michigan",
+      "text": "Michigan Football Has Reportedly Offered Jake Dickert Head Coaching Job - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWVLSFI3YWdiR2NvTW5HblVsNGZtWFpZM0NCTFhETnN1M3hhRURmOF94OHN6M29BQkF5dVZOZFJQV1d5em1oc3NIeVFSdF85QjU5ZU16TUpiNGhlUGZUV3FaU1VMNUVHWVBmRW9MaU91M2laeURTc1cxMUl5RzBrT0JldkJucGhmLUVfajUzMWRPc0xJUkVTNDRVT0swRzdUb2NydW9HWDgxZ1FQdHJ5TmNLWEdvU3M?oc=5",
+      "published": "Thu, 10 Dec 2026 19:12:14 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "cleveland-browns",
-      "text": "Falcons reveal uniforms for Week 14 game vs. Cleveland Browns",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fthefalconswire.usatoday.com%2fstory%2fsports%2fnfl%2ffalcons%2f2026%2f12%2f11%2ffalcons-browns-uniforms%2f93183125007%2f&c=6784325846904254947&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "text": "Browns place LB Carson Schwesinger on injured reserve, sign TE Zaire Mitchell-Paden to active roster",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlg4dzAzdWVpS2M0NkRoLVpXNTB0WkY0VEJvVFUyd1VzZDNVZ0pSVnV5Y193aEVod0ZwdGIzVm5JUUZVWUxGc25BYWdoWEduR3FMaTgwcWlyMmFTZnVqRVRJNUIzQzYtMmw4YUZ4eTg2eTQwcG5jcWlLUGNCNU9jdGwyRUxTcnZyazFxN08wVHFCeEFT?oc=5",
+      "published": "Tue, 08 Dec 2026 19:47:13 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "cleveland-browns",
-      "text": "Cleveland Browns DC Makes Bold Statement on Andy Dalton Before Falcons Game",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fheavy.com%2fsports%2fnfl%2fcleveland-browns%2fdc-bold-statement-andy-dalton%2f&c=15676874543390516001&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 02:07:00 GMT",
+      "text": "Shedeur Sanders helps keep the Cleveland Browns’ playoff hopes alive",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnpBaU15QVlWUVN6UklXclNzR00yUGVad1BOSVNldGZLbVdKU2ZJLVV3TnFhb2FzOWx0Z3RXWmxia2d1YTdSY2ExS0NtNENxQ1AybUM5UHREcmRMRnFDTVQwYU92eXdwanRaVTRZbGp6VDlsX01uczF6a2VyTTlqYjJ1dXp0bUg2VUE0dnhBQ0V1OE1RdmRkb3F1OC1kX2NIWkFn?oc=5",
+      "published": "Sun, 06 Dec 2026 23:16:21 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "cleveland-browns",
-      "text": "Cleveland Browns respond to NFL announcement for QB Shedeur Sanders",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.msn.com%2fen-us%2fsports%2ffootball%2fcleveland-browns-respond-to-nfl-announcement-for-qb-shedeur-sanders%2far-AA2jdkVs&c=7411582828214377733&mkt=en-us",
-      "published": "Wed, 09 Dec 2026 10:05:10 GMT",
+      "text": "Where to watch Atlanta Falcons vs. Cleveland Browns",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWlQcU9Sb21yOFBzMURSVkd5VFlXTE5SQVFTb2RTNzBFRTZzdDIzdkxDZ0gzbHRQVXRqbnphVlBROUlva256OEJteVFtQUZoNnpseFg2Z3RTMk1peVJWTTlScHFtQ0xiOElsMmgyYXY1djlOZFhtbi1aamdTMVIzbkZvU2FncUNZMWhpU0x3ckN5MTJ0Y25IUUEyVzM?oc=5",
+      "published": "Thu, 10 Dec 2026 16:09:19 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "cleveland-browns",
-      "text": "Can Shedeur Sanders build on his momentum in Kevin Stefanski’s return to Cleveland?",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.nytimes.com%2fathletic%2f7851234%2f2026%2f12%2f10%2fbrowns-shedeur-sanders-falcons-kevin-stefanski%2f&c=5924671638178064753&mkt=en-us",
-      "published": "Thu, 10 Dec 2026 03:05:00 GMT",
+      "text": "Cleveland Browns LB ready to take on an expanded role",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjc3bXU0LWU0QTlZalRDTllwX203ZUZ5QTVIV1NodUhra1l0NFVMMkkzWGtWbUZHUXNyb28tcWVJQ1pWdXpOU1VuYk1RMWxoaEZTWVhzdU5QOE41Wm5rQXhScXN3TkZDdmpRdHB1cGVjVHNUcmU1NkdfdUYzY2RLWW5aYWc0UnlWT2ZPallmOHo?oc=5",
+      "published": "Fri, 11 Dec 2026 13:00:51 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "cleveland-browns",
-      "text": "Falcons vs. Browns Score Prediction for NFL Week 14 (Can Cleveland Cover at Home?)",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.si.com%2fbetting%2ffalcons-vs-browns-score-prediction-for-nfl-week-14-can-cleveland-cover-at-home-01m9bs41v66b&c=12120813571362895018&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 04:00:00 GMT",
+      "text": "Bengals Fall to Browns 27-10 | POSTGAME RECAP, NOTES & QUOTES",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdy1IeHgtbGFqdl9KaHRxZmR4dmRyaTdCMUx1N2p1SHZMQ18yNW1yUGM5SmZKbnNuM0EyV3czU0hJREtVQ2txOXBoaDFIOUU3VkNMcWt2Ymh4Z004dzMzNDI1V0oyTUprLVlyYnBPLXpqdURjQmxzVkZ1RWVtczJveHE2Qk9HTDRhTjlJX1lOb1hHS1N3?oc=5",
+      "published": "Sun, 06 Dec 2026 23:16:06 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "cleveland-browns",
-      "text": "Browns score vs. Bengals. Shedeur Sanders helps Cleveland win ‘Battle of Ohio’",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fsports%2fpro%2fbrowns%2f2026%2f12%2f06%2fbrowns-score-updates-bengals-week-13-odds-weather-tv-channel--live%2f93050696007%2f&c=15572345539030072443&mkt=en-us",
-      "published": "Sun, 06 Dec 2026 13:36:00 GMT",
+      "text": "The Browns’ Shedeur Sanders Era is here and it looks … promising?",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVlMxSlhDdUdtYWdwZGk1TFhHaExRSVNNNi1RcThEMXhPeUFya2pvM2QwOGRsT0c0cjg2MUZBWER1QVhPSDlRTEJFVlJsTGJnWFl3eURxVlUzNXk2OVJVb1RmU256ZXp5am5TTEpXaUJjcWFKR09Cc2h2TVpOQW5QUHBFSFhBZ0JDMkE?oc=5",
+      "published": "Mon, 07 Dec 2026 10:01:00 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "cleveland-browns",
-      "text": "Cleveland Browns QB Shedeur Sanders Channels His Dad During Play vs Bengals",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfba311824e8d8ad3933c840a14e7&url=https%3a%2f%2fwww.newsweek.com%2fsports%2fnfl%2fcleveland-browns-qb-shedeur-sanders-channels-his-dad-during-play-vs-bengals-12798497&c=2684099593893164149&mkt=en-us",
-      "published": "Sun, 06 Dec 2026 17:01:00 GMT",
+      "text": "Cleveland Browns news: Five games left to define the season",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenFrYnp0S3BIeEZvdUNiRXJ0MTkyNjVyN0Y4VW9oSGRzSnpsMWl6c0M1cmVXWEJsS2h1dFlrRVV4TFRVVnVNeE8tamQzdVVkN1hCWnd2eWZpUzZyUUpucWlHdkd1eE5VQ1g5V0VLdzBTNE90cmRXZkxTRU5rTDRkOWNTSW5jTlhJd2dwMzBhSmthUXNVRDl6bEF0WVlTVWRXZ3FPNk9JZDNpY3ZQaGdiR3BmMHdEMXNhdFl5R1BkZTQxZw?oc=5",
+      "published": "Wed, 09 Dec 2026 16:33:44 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "repository_trend_snapshot",
+      "team": "cleveland-browns",
+      "text": "Browns 27, Bengals 10 | Final Score, Stats & Game Recap",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQell5Y1JqYlNVUlcxXzQ0OHdsMzlVcThiWHhXOWhGTEIwTWxjZDFXY0dVczQ2YjFfa3dzQUVGRFhRNGZvc2hEVDZYVGRvbFNYT1RSOUc3anNRQVpqNTItVTBvMU1DZW5YX2s3T0VuU3RTM2ZtMVlPUTUwejdWVVRKYlFyYms5dXlJdmRFemFQWQ?oc=5",
+      "published": "Sun, 06 Dec 2026 21:37:10 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "michigan",
-      "text": "Michigan signs new football coach Jake Dickert to six-year contract",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmichigan-signs-new-football-coach-jake-dickert-to-six-year-contract%2far-AA2jmzgp&c=9806029943233394421&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 08:25:27 GMT",
+      "text": "Search Firm Involved In Michigan Athletics Director Search Resigns",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTZReElWOGZwTjR3OW1jdmJ2TjY2VzhlMnRUNE5HSUFPcWVVWWFUQnRZdkNQVnVCX2ZxVXlqWVBqSzM0MDZYc2VlOGlHSE1Da1paQmhMNVBoTUVDQU9EVS1YQjVDTXJQUXVtMzEyeVZhMEJ1ZjlVVlVVbFdJM05qRGI5T3ZOMWNaWTlYSWlsQUpfTmkwZ3o5VmZxSFBDLURZNERGU0pDQWvSAagBQVVfeXFMTjk4dnRCVVNNUm1hZjNQRThVQmNKRW9Dd2hUc3oxOUFVeUNRNy1HY0Y5LU01djZYQTE4Z045QXV3eGNIYVEtd0dUSXVyZk4xbmhHbkNLOWZ2SDFYM2dMeGktRWcxajBtTXBxUExfNmJWQ0RQNFN4LWVpNVRIV1lSX0p2Y0F5cl9rRGdHd1duRkN1V2VvNjQxdzA3cEFyeDRsekZHSkZBNjNq?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "michigan",
-      "text": "Michigan Football Signees Speak on New Head Coach Jake Dickert: 'He's a Great Coach'",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fsports.yahoo.com%2fcollege-football%2farticles%2fmichigan-football-signees-speak-head-160004532.html&c=9811012817765113966&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "text": "Kalen DeBoer to Michigan Football? One Insider Believes That's the Wolverines' Plan",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTc1MjltZUtTREJUTk1TRkhJZE4yckRtR2cweHNBcGpUVFpLYXZJSkNZRjZqRGxSazNyUHRmNGxmN2pJU3VpeXBieDMzdUFxcnZPOEZlbERudmctc2hJeVBPQkV2VmRVSXk1UHVsWlJDN1E3UUVwN2xlTVRsaUl3RTJQRDBSbDJPc1VyYXk4YTR2R3g3cjNGVnZ3Z2RaZkJvWFpGMWYwRE9MekFFbkNjbmNYcklubVhNQnBPWVJEa1BkM28y?oc=5",
+      "published": "Sat, 05 Dec 2026 15:10:01 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "michigan",
-      "text": "Jake Dickert's Wife - Meet the New Michigan Head Football Coach's Longtime Spouse",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fsports.yahoo.com%2fcollege-football%2farticles%2fjake-dickerts-wife-meet-michigan-003559808.html&c=3531515927836468198&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 15:59:00 GMT",
+      "text": "A New Chapter in Michigan Football: Jake Dickert Named J. Ira and Nicki Harris Family Head Football Coach",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSV9ETXhXTHhkbWktaVNqOW5aaXZZLVZWRVotOW9RVzZUMXRqaU8ybWxRT25QRUV3Y3M1Tzk0N05fZDhRWjlubXFORS1xWUdZZkFTNDYyT3UtbE1pSkRZMDB4dmUyeDVMOHJ4ZmFMMTdWWnNvaS1CanJ5NW5tQlVJd2kyMHRjdHluRWVuRzdTRExjMXlvTzBDaHVqTldybFdOS2JXUkRGSDJmQklCLWphRHhSbm9vOGNLUnZMdVNwUkJtYVNQWkdBYXl6U0kyX3RQYXpmRVZ3?oc=5",
+      "published": "Fri, 11 Dec 2026 14:03:04 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "michigan",
-      "text": "Tell us: Did Michigan football hit a home run with Jake Dickert hire?",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ftell-us-did-michigan-football-hit-a-home-run-with-jake-dickert-hire%2far-AA2jleWQ&c=5255578573267813088&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 04:00:00 GMT",
+      "text": "Michigan Wolverines football makes Jake Dickert hiring official",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVhWSk0xcFFPLUk1NFRWUTdkT0F3T21rb2RzdDhDc0h3dHB0S2FUM01LYWZxYk84dkFLWXBjaG1rQlBENWY0Mk45ZTFlTjlvdW8yX2RZOWFxa0xhUnVPZEJ2SkVRNE9WMTFTREVLczRHcUdMVnhMblZTaFJHRDh3a01DNDZVZWI1Y183cnNqMEVaaDNfc2NPMkpHOWlWWmhpb1pyMHRWY1g?oc=5",
+      "published": "Fri, 11 Dec 2026 16:50:13 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "michigan",
-      "text": "Michigan football’s new HC Jake Dickert shares first message after signing six-year deal",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.thebiglead.com%2fmichigan-footballs-jake-dickert-first-message-signing-six-year-deal%2f&c=14355188967982059370&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 07:27:00 GMT",
+      "text": "Michigan doesn’t need a savior in a new football coach. It needs adult supervision",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFZSTjRlN1RLbGx6UWlVVDl0aXVHLWpmTUQ2dDV6MF9OTXZpSTYzZ1FLSEQ0WjJUNnA4ZjBQVndJMEVnRXRaSDJzMDFZUjZFcWt6NlYtcVpmRXZVLTdlNFNLQzQ1U3hDX2l5MHNYVmlxS0RveExHMUhoa2I5cV9BWno0UzBFODhvbXhLY1VqMXh3YVRCVnhUajhnamNfZlQxNUx0MjdVQTZVS19MTHBva2JR?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "michigan",
-      "text": "Michigan football OL coach Jim Harding won't be retained by Jake Dickert",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwolverineswire.usatoday.com%2fstory%2fsports%2fcollege%2fwolverines%2ffootball%2f2026%2f12%2f11%2fmichigan-football-coaching-staff-jake-dickert-moving-on-from-harding%2f93203079007%2f&c=4361460000208057333&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 19:55:00 GMT",
+      "text": "Jake Dickert moving on from Michigan football assistants, strength staff",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVnllLXZXRHFrNXNMWnRURlA2dUxGa0w4UGVEMWt1LUpsaUJuaWk2cXJsd2kxdTExbUtRSHZ6TENWeEM1LXFaak90Y19QNzF4VThORkt0S1QwUk03NWtNcmotU2lvT1JSei1NWEZHcW03MXo0WVpmOXdobE5SSHFYVDFteW0zR09vbjdFX2FOWmhrREpBTTUwUHBpU1dzTFdiZVMydGVGV1pqeFVHSXpuVW12d2ZRV0dnQ0FkZzBKREpQZDJQVGFyS25sWGcxSnFrNmc5MFhCdGsyZU1oV3FPUmlGYlR1eVlGSEdXNldNVVVrem9iVm1SM2V1VVpYYzNEVUFPakVGZ05CT0RWbXdZ?oc=5",
+      "published": "Sat, 12 Dec 2026 20:02:00 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "michigan",
-      "text": "Michigan football signs coach Jake Dickert to 6-year deal",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fsports%2funiversity-michigan%2fwolverines%2f2026%2f12%2f11%2fmichigan-football-announces-jake-dickert-coach%2f93189201007%2f&c=9716717270776543692&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 09:14:00 GMT",
+      "text": "Michigan coach Kyle Whittingham tells staff he expects to be fired 'soon'",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjFFQk5lSzgtQ01GWUpxeUNEcEpXd2Q5ODlBUUI0dnFnaUJJTG9Ya2p5M0RsMzNtZ1Z5SHowWVJTS3VMUkJlVmQ0RVZrazFiQ3NMUWk3RXZ5M2ZfS1ZVY09YUjJudEhXTk9vbEU1d3g3Uzl4c0VCYVJMNlVMbVg5N05md0lFWDlCS0FQRUwwdnNYZ0NwanRUVE10eVUxWGtwUFN4eGx5Z0hFWVBpc21QNnE3Uzd5a0ZKWXZOTTFfZUt2aGhhZXpoSVlR?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "michigan",
-      "text": "Michigan's new head football coach will make $9M base first season",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbceef7b4418928a3ca4915b17a8&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fsports%2fcollege%2funiversity-michigan%2f2026%2f12%2f11%2fmichigan-wolverines-football-coach-jake-dickert-will-make-9m-base-first-season%2f93192855007%2f&c=15976803533183141009&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 10:09:00 GMT",
+      "text": "Michigan Announces Football Leadership Change, National Coaching Search and Withdrawal from Bowl Consideration",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQS3FNVTd4VzUzWG1USWZvRF9uY1ZLTnNNcW1WMVVHT1dDQUxudmtCX2VXVm5mY0ZvNEdQNmYxZnFRTVBQV0hHeEgxbERiVUg5MzBrMENLWEJHaW1aZ1NWWmg0bGV6QURJSExLVGZCRUMwM0pfMy1ORmZRTUdTZXpCcnc3SG80Wm1uMU9NQTExTi1NbmNsc2JIX2hGZ1pZREtqa2RDeEFLMWx0MjFBN0FrTjBsSkQxcUdxNU9hWnVBNXdWR3BZTzZGM0VHTzdaX3hvNF9TZlpJdXV1UlpreGt3T2ZfeVZEaDVPUzVJUFp6WXZYejMzcDFjSE9sTjh3WjZGcmZ6LWxWWms1d1FUNjlrMjVISQ?oc=5",
+      "published": "Sun, 06 Dec 2026 14:43:32 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "green-bay-packers",
-      "text": "How to watch Buffalo Bills vs Green Bay Packers: TV/live stream info, kickoff time for Sunday",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhow-to-watch-buffalo-bills-vs-green-bay-packers-tvlive-stream-info-kickoff-time-for-sunday%2far-AA2jmtiV&c=9768564590311104104&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 06:29:00 GMT",
+      "text": "Packers-Bills Injury Report | Dec. 10, 2026",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tRVJMUHMzVHh1UnVHYXh4VTJYWjRJRFlvNlJWWUtibkp4SVA0YXZURHpINS1mTnRmc2NWRC1aTmJUcE5QVjFpUmMtY1hRZkU1VzluQm0yWE91SDAtc2dfdllqWTRZY3pveWl3OTFmRFFIZWNKWGRN?oc=5",
+      "published": "Thu, 10 Dec 2026 21:57:42 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "repository_trend_snapshot",
+      "team": "green-bay-packers",
+      "text": "Game Recap: Green Bay Packers 33, New Orleans Saints 20 | 2026 NFL Week 13",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTUJUVlBMNVNycU8yNHdhRlZTVVZHY1R6NVpwRGxjR2tzcmJTZ0NFaXlOQkgzTUN0aVd2TlFpTDdOQjJuaFB5MllTc0JKdkFSamwxcmxXczZmQ3hrV3BZSW9jTzhHbGNxb2hDaUZxZ1pBenBSMGNPSXB4ZGdwLXZLWlNNOTNPdV90QTM4SllhUHNvYnJ4OTRVQlo3bjU5Y1NjaFZV?oc=5",
+      "published": "Sun, 06 Dec 2026 21:17:14 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "repository_trend_snapshot",
+      "team": "green-bay-packers",
+      "text": "Buffalo Bills vs. Green Bay Packers | Where to watch, stream and listen | SNF Week 14",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3hpX0V5bkJYV0x2dEVwRnFoVmF2OHF0RmhJTm8xQzFwWGRmQUZmMzNUR251UkEzVy1sZ0dkVE05MW8wVlpXVHdtYVVvZTREN204N2lMcW9yUU9yTFBSY2Rpd0tfMU9nZDV4YXhjbFZuRWI5NVVhNU8xMzNLRWc3T0dDQWx4TjJienBiaU5qV25tVDdXYWR0cUVKUm9iUzdWNHVTNE4tU2M1RmVzZmg5WHNnMA?oc=5",
+      "published": "Fri, 11 Dec 2026 13:03:03 GMT",
+      "metrics": {}
+    },
+    {
+      "source": "repository_trend_snapshot",
+      "team": "green-bay-packers",
+      "text": "Everything Buffalo Bills Have to Fear About Green Bay Packers in Week 14",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2JucUtzSEczZzEtTE9xR3owRGoxUnhmWUlzUm9tT1RJRDBBeFdYU05qRUhGS282SkNMYWxGdVd3RGJGWm1OM2xKQmRmRVhsRkQyOFRsNzVfdmk4aUtCb2plZUtad29LSWY0M2d3cVY0TEE0dno1eVpaM01xSWdoczkyZmRvMi1Za0pZaVd4bkJLTV9wZ015ak5kaGc2SXFwVjNVX0hn?oc=5",
+      "published": "Thu, 10 Dec 2026 23:30:00 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "green-bay-packers",
       "text": "The Green Bay Packers might be just what the doctor ordered for ailing Bills",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fsports.yahoo.com%2fnfl%2farticles%2fgreen-bay-packers-might-just-183000273.html&c=5810156950032831110&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 10:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXpsMWhnRnEzY0h6MDIyWjZ5RlhKNGgxWHoyd3JCREg3UFFieEhoU056cVBZUThEZ0JjTkNQajB2bjdFVU43SE13Wkt2enVMQS1XWl8wajRQTC1YYmRuN1JKOHNWZDdEX3RTbjNQOEdSQkY4VHp3ZWVUWVlsclJCQVhRZ2hMTTVzRDlGcDJuYWpaNUFsZFM0REZpcjlwekZqenQ4OG8xSzE0Z1FQb1hmazFaNDFMOUoycEhpTzRwWU9uSVdaOFVz?oc=5",
+      "published": "Fri, 11 Dec 2026 18:30:00 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "green-bay-packers",
-      "text": "Three Bold Predictions for Buffalo Bills vs. Green Bay Packers in Week 14",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fsports.yahoo.com%2fnfl%2farticles%2fthree-bold-predictions-buffalo-bills-183001456.html&c=2895836437930245220&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 10:30:00 GMT",
+      "text": "Packers Find Advantage as Bills ‘Best Defensive Player’ on Injury Report",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY2x3X1AtX1RENFRTOURVMVlnc3lLMjYwZFZuZktqdl9XSnAtbEc1RWNJVWxaS0hrZXhianhjaU8xWXZxWTlfMGltQ00ybklBUWJoVml4RFd5S0RSWUU1ekVGcl9mU1o4VExRaHVWV092a3J2VXlyMTc2WFNmamVrQmg5VER2emdHOHpFTnZmODZrRjlJdUE?oc=5",
+      "published": "Thu, 10 Dec 2026 03:45:00 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "green-bay-packers",
-      "text": "NFL Power Rankings: Buffalo Bills Could Exploit Green Bay Packers' No. 32-Ranked Run Defense",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fsports.ndtv.com%2fus%2fnfl%2fnfl-power-rankings-buffalo-bills-could-exploit-green-bay-packers-no-32-ranked-run-defense-12453059&c=4072845016058589834&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 20:44:00 GMT",
+      "text": "'The NFL Report' predicts Packers vs. Bills matchup",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTDdlakNmc0JiTG5JX0l1WnBkREhTQ2djaDNjRG1vYWVGamhHdkZhUGdTdzBVcGNLTmU4cG50YTVZeExDc2l6anR0MTVKb0FGWmtMMlhsZm1NTGIwWFBXa1NLOF9zNzM3ZjZGdmtiYmVSSGEzRldraXBKbzJJQThleA?oc=5",
+      "published": "Wed, 09 Dec 2026 00:52:10 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "green-bay-packers",
-      "text": "Everything Buffalo Bills have to fear about Green Bay Packers in Week 14",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2feverything-buffalo-bills-have-to-fear-about-green-bay-packers-in-week-14%2far-AA2jiXmS&c=8761657301144867055&mkt=en-us",
-      "published": "Thu, 10 Dec 2026 15:50:30 GMT",
-      "metrics": {}
-    },
-    {
-      "source": "repository_trend_snapshot",
-      "team": "green-bay-packers",
-      "text": "Packers vs. Bills: 5 things to know about Green Bay's Week 14 opponent",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fsports%2ffootball%2fpackers-vs-bills-5-things-to-know-about-green-bay-s-week-14-opponent%2far-AA2jc8io&c=2812012641556477182&mkt=en-us",
-      "published": "Wed, 09 Dec 2026 06:29:28 GMT",
-      "metrics": {}
-    },
-    {
-      "source": "repository_trend_snapshot",
-      "team": "green-bay-packers",
-      "text": "Buffalo Bills vs. Green Bay Packers: Prediction & Pick",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.sportsgrid.com%2fnfl%2fvideo%2fbuffalo-bills-vs-green-bay-packers-prediction-pick&c=518099814031623066&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 08:12:00 GMT",
-      "metrics": {}
-    },
-    {
-      "source": "repository_trend_snapshot",
-      "team": "green-bay-packers",
-      "text": "Micah Parsons quickly reasserts himself as an elite pass rusher in return from injury for Green Bay Packers",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfbfc538a4e5789593cb15a2e6abf&url=https%3a%2f%2fwww.chicagotribune.com%2f2026%2f12%2f10%2fmicah-parsons-green-bay-packers-return%2f&c=13400469284479397618&mkt=en-us",
-      "published": "Thu, 10 Dec 2026 04:00:00 GMT",
+      "text": "Watch Packers vs Saints Highlights, Replay & Score - NFL Week 13",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOEVlSUNNTVZwUC1IRHJlc1BrQnB5cEVRcDE0WHMyNUdHYXZsVFViQzJybEJoYTFNOUtNYlNIOWlkTk9MOUJXRUJYTl9kS0toaEIyaW5DNjFxbVZURURmV1U4NldkU0owelBOSVl1LS0xRmpCTFVaMkpUT3AxZ0lPZQ?oc=5",
+      "published": "Sun, 06 Dec 2026 08:00:00 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "dallas-cowboys",
-      "text": "Cowboys, Bill Belichick Rumor Appears to Refute Report About Dallas' Lack of Interest",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fcowboys-bill-belichick-rumor-appears-to-refute-report-about-dallas-lack-of-interest%2far-AA2jnzDn&c=3629622348738064534&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 14:30:01 GMT",
+      "text": "Spagnola: Looking back can be little frightening",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjBsdk00TVdnMTJybU1xOHZ2MUhxT0g2a0ZzOVJZNThGYWd5UG40eGdxN09oZnE4Nnl3RlJoSkRSTkdGSnVEYUdUckFJMm5wMzZsbnRxT3VWSGFWUGhyMUVUY19lTXhVV3RwODI4aUFfeUxiY0lLLTMtb1RTSGdPUTNrOF9xOXBFVEE?oc=5",
+      "published": "Fri, 11 Dec 2026 19:07:03 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "dallas-cowboys",
-      "text": "‘The Dallas Cowboys are not interested in hiring Bill Belichick’: Dianna Russini shuts down Bill Belichick rumors",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fsports.yahoo.com%2fnfl%2farticles%2fdallas-cowboys-not-interested-hiring-044650528.html&c=14882715250062222887&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 15:59:00 GMT",
+      "text": "Updates: Dak, CeeDee reach new milestones",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xa18zanNFenFQcEhPYjVIeXBrT3Z5cnhHTjFnLXVqZ0phOWlDeThhb2lHVlFzMWYyU29CNV8tSUpNYlNkZjRDNUplekN0RGZHQWp6YURpZmljOUplbWIxN1loQlR5TmM?oc=5",
+      "published": "Thu, 03 Dec 2026 14:57:51 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "dallas-cowboys",
-      "text": "Notre Dame's Marcus Freeman Laughs Off Dallas Cowboys Head Coaching Rumors",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.si.com%2fnfl%2fcowboys%2fonsi%2fnotre-dame-marcus-freeman-laughs-off-dallas-cowboys-head-coaching-rumors&c=16819846580217302947&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 11:57:00 GMT",
+      "text": "Spagnola: Even a glimmer of hope fading away",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVEc1Q3piNnBKbTZIYTRENFNPMGpiMHhHMkdJcV9EQTdISEd4cTV0Zk9MaGhiV01PQ2JSR0pza05jSnJvQTBjeWE5LUJSZHZrYjJkV2pIWkpIZXpxOEZkSXdXWk4wNDlsWE5SZWtNSGNrbHNiTmI3Z1pud09zNHl2dGdnVlA?oc=5",
+      "published": "Wed, 09 Dec 2026 08:50:55 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "dallas-cowboys",
-      "text": "Dallas Cowboys Insider Floats Idea To Reunite With Jason Garrett",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fdallas-cowboys-insider-floats-idea-to-reunite-with-jason-garrett%2far-AA2jlYaA&c=6374553001595907641&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 04:32:37 GMT",
+      "text": "Caleb Downs, DeMarvion Overshown address Cowboys defensive woes in Seattle",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmVyUmtEdHBHdzZPR2FoSGhYV1dfWVd5YmlpOWJpX2pva0FFbHdBcU12dEdYTlZxMldNcjBiTzA5SVQ4TFZlLVZZTDJfMHlKeU0yV005aEdaYjNORlBHaWJieXB5cW8wX3FUVk9WNjJvOFZnemcwOE5veEY2VzdYWEJDUW8xMWxvU25zbjc0b3lXb2NqWnlfTkhaMkQzY3RsVjFReFkzd1hjVlpf?oc=5",
+      "published": "Tue, 08 Dec 2026 05:21:39 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "dallas-cowboys",
-      "text": "Cowboys’ Joey Porter Jr. ‘Regrets’ Trade to Dallas: SB Champ",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fcowboys-joey-porter-jr-regrets-trade-to-dallas-sb-champ%2far-AA2jncT8&c=8373948180993297416&mkt=en-us",
-      "published": "Fri, 11 Dec 2026 13:33:00 GMT",
+      "text": "Brian Schottenheimer addresses future in Dallas, bye week message for Cowboys",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHl4T0xKVkVZXzJSZ0tyMUtQM3p6Y3E0eU5xX21hNS0ySFVLTDBnWUp6NjdBNUhpS0wxOVZaS1hnWi04NWRqSDBZNjQ4SWZ5VWpDSVI2aERETlJHZFpQS04zZzNlX3VFLU0teXJHRTBOclJDbkRTX2pqMURxUkVMVU9hNm5aZ3R6bmNpeDRYQ0tnajF2NlZURFA1WXRySWMwMXBmTWxWaHFnc0JvSzIzTw?oc=5",
+      "published": "Tue, 08 Dec 2026 23:46:24 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "dallas-cowboys",
-      "text": "These Cowboys are ‘terrible,’ and have wasted another season of prime Dak Prescott",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.nytimes.com%2fathletic%2f7846901%2f2026%2f12%2f08%2fcowboys-dak-prescott-jerry-jones-loss-seahawks-mnf%2f&c=1611784960460392508&mkt=en-us",
-      "published": "Tue, 08 Dec 2026 03:01:00 GMT",
+      "text": "Game Recap: Cowboys get run over, lose 36-10",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSHJvOTRQUHE2YzJQczVHeEgtSVoyOTFfM0Q0cnB3eTRVTHJ0dzc1X1RwTmQ0eXV6aXhzTzNaVVZfNzhHZWItTHo2bFNQVkRXRGY5SXZDOGdlNDQycmdqQzg5YTJjMENwcE5sYWowU0ljZTlPVnlCTHVnYmZ5TWxHWkJYQQ?oc=5",
+      "published": "Tue, 08 Dec 2026 04:27:54 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "dallas-cowboys",
-      "text": "Adam Schefter reveals who Jerry Jones could hire as next Dallas Cowboys head coach",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fadam-schefter-reveals-who-jerry-jones-could-hire-as-next-dallas-cowboys-head-coach%2far-AA2je5C3&c=6997971132959124573&mkt=en-us",
-      "published": "Wed, 09 Dec 2026 14:30:29 GMT",
+      "text": "Big Picture: 5 Cowboys bye-week storylines",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUMtUFlSNEFpbWd1RzkyeFVwOERwMXFDWGtGRi1IcnF0V3N5NnlEWlppeGhtaHBncEw5N3c3a0hVdjJWaXkxaUp5cnRuekQ4NGNFU0xrRnQ0YzVxa1RPSVR3SkFzQk5oOHRJZ1RwYVdJLVpib2pwZWZtZ1pySGtzZk1B?oc=5",
+      "published": "Thu, 10 Dec 2026 23:46:39 GMT",
       "metrics": {}
     },
     {
       "source": "repository_trend_snapshot",
       "team": "dallas-cowboys",
-      "text": "Dallas Cowboys coach Brian Schottenheimer spotted SCREAMING at own player in stunning outburst during awful MNF loss",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cfc2c7edb4ceeb03c090967b0ea8b&url=https%3a%2f%2fwww.the-sun.com%2fsport%2f17414548%2fbrian-schottenheimer-cowboys-rashan-gary-seahawks%2f&c=4432376094150859070&mkt=en-us",
-      "published": "Tue, 08 Dec 2026 02:43:00 GMT",
+      "text": "Cowboys LBs coach Scott Symons leaving to become Virginia Tech DC",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0dZWkNpS0czdHE2TGNDS2ZjdHdvOFhZNkZaTHFtbHB5bjdTX2lNT3lJa01oQ2REVWVlUHBQM3hZNEg5NXh1bE9MQ0xJYmxYTjdNdXplcDA1RVpxaVo4eUpWTzg1dGdmWXpzZGI2QkpXZk90Tms3OGxfby0yNHhZNjI5OFlPaU85ZkwyN2JCMjBPczZZVGFPWEpPNjduYWlIWEE?oc=5",
+      "published": "Fri, 11 Dec 2026 18:03:11 GMT",
       "metrics": {}
     }
   ],
   "summary": {
-    "connected_sources": [],
-    "item_count": 32
+    "connected_sources": [
+      "google_news"
+    ],
+    "item_count": 112
   }
 }
