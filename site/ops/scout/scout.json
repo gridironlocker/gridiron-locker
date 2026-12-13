@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 35,
+ "peak_mentions": 33,
  "stats": {
   "products": 97,
   "collections": 4,
@@ -19,7 +19,7 @@
  "fti_rows": [
   {
    "name": "shedeur sanders",
-   "mentions": 35,
+   "mentions": 33,
    "index": 100,
    "status": "trending",
    "gap": false,
@@ -28,35 +28,44 @@
   },
   {
    "name": "kyle whittingham",
-   "mentions": 18,
-   "index": 51,
+   "mentions": 20,
+   "index": 61,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "michigan"
   },
   {
-   "name": "deshaun watson",
-   "mentions": 10,
-   "index": 29,
-   "status": "trending",
-   "gap": true,
-   "shoppable": false,
-   "collection": "cleveland-browns"
-  },
-  {
    "name": "dak prescott",
-   "mentions": 8,
-   "index": 23,
+   "mentions": 10,
+   "index": 30,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
   },
   {
+   "name": "deshaun watson",
+   "mentions": 6,
+   "index": 18,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "jordan love",
-   "mentions": 5,
-   "index": 14,
+   "mentions": 4,
+   "index": 12,
+   "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "green-bay-packers"
+  },
+  {
+   "name": "micah parsons",
+   "mentions": 4,
+   "index": 12,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -81,24 +90,6 @@
    "collection": "green-bay-packers"
   },
   {
-   "name": "matt lafleur",
-   "mentions": 2,
-   "index": 6,
-   "status": "steady",
-   "gap": false,
-   "shoppable": false,
-   "collection": "green-bay-packers"
-  },
-  {
-   "name": "micah parsons",
-   "mentions": 2,
-   "index": 6,
-   "status": "steady",
-   "gap": false,
-   "shoppable": true,
-   "collection": "green-bay-packers"
-  },
-  {
    "name": "ceedee lamb",
    "mentions": 1,
    "index": 3,
@@ -117,13 +108,13 @@
    "collection": "cleveland-browns"
   },
   {
-   "name": "kevin stefanski",
+   "name": "matt lafleur",
    "mentions": 1,
    "index": 3,
    "status": "steady",
    "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
+   "shoppable": false,
+   "collection": "green-bay-packers"
   },
   {
    "name": "todd monken",
@@ -162,6 +153,15 @@
    "collection": "michigan"
   },
   {
+   "name": "kevin stefanski",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "myles garrett",
    "mentions": 0,
    "index": 0,
@@ -183,30 +183,30 @@
  "gaps": [
   {
    "name": "kyle whittingham",
-   "mentions": 18,
-   "index": 51,
+   "mentions": 20,
+   "index": 61,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "michigan"
   },
   {
-   "name": "deshaun watson",
-   "mentions": 10,
-   "index": 29,
-   "status": "trending",
-   "gap": true,
-   "shoppable": false,
-   "collection": "cleveland-browns"
-  },
-  {
    "name": "dak prescott",
-   "mentions": 8,
-   "index": 23,
+   "mentions": 10,
+   "index": 30,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
+  },
+  {
+   "name": "deshaun watson",
+   "mentions": 6,
+   "index": 18,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "cleveland-browns"
   }
  ],
  "collections": [
@@ -223,8 +223,8 @@
    "gaps": [
     {
      "name": "deshaun watson",
-     "mentions": 10,
-     "index": 29,
+     "mentions": 6,
+     "index": 18,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -237,8 +237,8 @@
     "sanders",
     "shedeur",
     "injury",
-    "carson",
     "schwesinger",
+    "carson",
     "playoff"
    ],
    "headline_count": 100,
@@ -289,8 +289,8 @@
    "gaps": [
     {
      "name": "dak prescott",
-     "mentions": 8,
-     "index": 23,
+     "mentions": 10,
+     "index": 30,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -328,16 +328,16 @@
      "pub": "Wed, 09 Dec 2026 08:50:55 GMT"
     },
     {
+     "title": "Cowboys position coach Chidera Uzo-Diribe expected to depart Dallas for Florida State",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDJjV2F5c1NwbXB5VTkxYU1JcnppM1BjTkFCWkwyUXJSOUNwbWJCLXh4dDQyOE1kTjV5UDJGdGpVak1NcG9zWDdUUlByRDdFTklvUkJKNFdXc2ZqQUlycmlfSXkydGRPU0NKV2hBTnNMMVV3VTVQSUVhTlhaS0hUWEMxZFB0dTNBYXBGSlU3Q3dTd1dwa0tyb1BobGlETTNzbHNTVEpWbnQyOXZvSEt6SXUyU2o4TEpyQ1hvZg?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "pub": "Fri, 04 Dec 2026 23:00:46 GMT"
+    },
+    {
      "title": "Caleb Downs, DeMarvion Overshown address Cowboys defensive woes in Seattle",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmVyUmtEdHBHdzZPR2FoSGhYV1dfWVd5YmlpOWJpX2pva0FFbHdBcU12dEdYTlZxMldNcjBiTzA5SVQ4TFZlLVZZTDJfMHlKeU0yV005aEdaYjNORlBHaWJieXB5cW8wX3FUVk9WNjJvOFZnemcwOE5veEY2VzdYWEJDUW8xMWxvU25zbjc0b3lXb2NqWnlfTkhaMkQzY3RsVjFReFkzd1hjVlpf?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
      "pub": "Tue, 08 Dec 2026 05:21:39 GMT"
-    },
-    {
-     "title": "Brian Schottenheimer addresses future in Dallas, bye week message for Cowboys",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHl4T0xKVkVZXzJSZ0tyMUtQM3p6Y3E0eU5xX21hNS0ySFVLTDBnWUp6NjdBNUhpS0wxOVZaS1hnWi04NWRqSDBZNjQ4SWZ5VWpDSVI2aERETlJHZFpQS04zZzNlX3VFLU0teXJHRTBOclJDbkRTX2pqMURxUkVMVU9hNm5aZ3R6bmNpeDRYQ0tnajF2NlZURFA1WXRySWMwMXBmTWxWaHFnc0JvSzIzTw?oc=5",
-     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Tue, 08 Dec 2026 23:46:24 GMT"
     }
    ],
    "fti_count": 2
@@ -356,20 +356,20 @@
    "top_terms": [
     "packers",
     "green",
-    "injury",
     "playoff",
+    "injury",
     "watch",
     "sunday",
-    "jordan",
-    "love"
+    "final",
+    "time"
    ],
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Packers-Bills Injury Report | Dec. 10, 2026",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tRVJMUHMzVHh1UnVHYXh4VTJYWjRJRFlvNlJWWUtibkp4SVA0YXZURHpINS1mTnRmc2NWRC1aTmJUcE5QVjFpUmMtY1hRZkU1VzluQm0yWE91SDAtc2dfdllqWTRZY3pveWl3OTFmRFFIZWNKWGRN?oc=5",
+     "title": "Packers defeat Saints, 33-20",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NSjh1di1zYUJhZ09rbm1GcFF3em9GU21sVmhXNldJRFI2eG8yUjJQYkVXSHFTTU9oNTFqM204NG9xNG1VSU8tczN6alYwa2FwV1lzLXF0WFlZbUo1NXpDY1V0MjhRRUhJS3h5VWlXRm53WUhwcVkyRm9KMFA?oc=5",
      "source": "Green Bay Packers \u2013 packers.com",
-     "pub": "Thu, 10 Dec 2026 21:57:42 GMT"
+     "pub": "Sun, 06 Dec 2026 21:47:30 GMT"
     },
     {
      "title": "Game Recap: Green Bay Packers 33, New Orleans Saints 20 | 2026 NFL Week 13",
@@ -384,16 +384,16 @@
      "pub": "Fri, 11 Dec 2026 13:03:03 GMT"
     },
     {
+     "title": "Packers Roster: Green Bay makes 5 roster moves ahead of SNF",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVJPTWMtQXdOSUxGRERGSi1ZcjBfX0VER1AzTUpNYm5UM2hycmp1QXFGMnJXdGREWXhlT1ZBNkpNcUl2MkQ4ZFFETmhKRFpOUmRWbnJXVmxxbG9rdEhJNTBwUnJqUlY0SVkzNWhWbS0xQ2ZHTVEwUkFYa2xSMjRrTWwxbV9EUVBLTVVN?oc=5",
+     "source": "Yahoo Sports",
+     "pub": "Sat, 12 Dec 2026 21:17:08 GMT"
+    },
+    {
      "title": "Everything Buffalo Bills Have to Fear About Green Bay Packers in Week 14",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2JucUtzSEczZzEtTE9xR3owRGoxUnhmWUlzUm9tT1RJRDBBeFdYU05qRUhGS282SkNMYWxGdVd3RGJGWm1OM2xKQmRmRVhsRkQyOFRsNzVfdmk4aUtCb2plZUtad29LSWY0M2d3cVY0TEE0dno1eVpaM01xSWdoczkyZmRvMi1Za0pZaVd4bkJLTV9wZ015ak5kaGc2SXFwVjNVX0hn?oc=5",
      "source": "Sports Illustrated",
      "pub": "Thu, 10 Dec 2026 23:30:00 GMT"
-    },
-    {
-     "title": "The Green Bay Packers might be just what the doctor ordered for ailing Bills",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXpsMWhnRnEzY0h6MDIyWjZ5RlhKNGgxWHoyd3JCREg3UFFieEhoU056cVBZUThEZ0JjTkNQajB2bjdFVU43SE13Wkt2enVMQS1XWl8wajRQTC1YYmRuN1JKOHNWZDdEX3RTbjNQOEdSQkY4VHp3ZWVUWVlsclJCQVhRZ2hMTTVzRDlGcDJuYWpaNUFsZFM0REZpcjlwekZqenQ4OG8xSzE0Z1FQb1hmazFaNDFMOUoycEhpTzRwWU9uSVdaOFVz?oc=5",
-     "source": "Buffalo Rumblings",
-     "pub": "Fri, 11 Dec 2026 18:30:00 GMT"
     }
    ],
    "fti_count": 5
@@ -411,8 +411,8 @@
    "gaps": [
     {
      "name": "kyle whittingham",
-     "mentions": 18,
-     "index": 51,
+     "mentions": 20,
+     "index": 61,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -425,9 +425,9 @@
     "dickert",
     "jake",
     "coach",
-    "head",
     "whittingham",
-    "kyle"
+    "kyle",
+    "head"
    ],
    "headline_count": 100,
    "headlines": [
@@ -438,16 +438,16 @@
      "pub": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
-     "title": "Kalen DeBoer to Michigan Football? One Insider Believes That's the Wolverines' Plan",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTc1MjltZUtTREJUTk1TRkhJZE4yckRtR2cweHNBcGpUVFpLYXZJSkNZRjZqRGxSazNyUHRmNGxmN2pJU3VpeXBieDMzdUFxcnZPOEZlbERudmctc2hJeVBPQkV2VmRVSXk1UHVsWlJDN1E3UUVwN2xlTVRsaUl3RTJQRDBSbDJPc1VyYXk4YTR2R3g3cjNGVnZ3Z2RaZkJvWFpGMWYwRE9MekFFbkNjbmNYcklubVhNQnBPWVJEa1BkM28y?oc=5",
-     "source": "Sports Illustrated",
-     "pub": "Sat, 05 Dec 2026 15:10:01 GMT"
-    },
-    {
      "title": "A New Chapter in Michigan Football: Jake Dickert Named J. Ira and Nicki Harris Family Head Football Coach",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSV9ETXhXTHhkbWktaVNqOW5aaXZZLVZWRVotOW9RVzZUMXRqaU8ybWxRT25QRUV3Y3M1Tzk0N05fZDhRWjlubXFORS1xWUdZZkFTNDYyT3UtbE1pSkRZMDB4dmUyeDVMOHJ4ZmFMMTdWWnNvaS1CanJ5NW5tQlVJd2kyMHRjdHluRWVuRzdTRExjMXlvTzBDaHVqTldybFdOS2JXUkRGSDJmQklCLWphRHhSbm9vOGNLUnZMdVNwUkJtYVNQWkdBYXl6U0kyX3RQYXpmRVZ3?oc=5",
      "source": "University of Michigan Athletics",
      "pub": "Fri, 11 Dec 2026 14:03:04 GMT"
+    },
+    {
+     "title": "3 Thoughts on Michigan Football's 2027 Recruiting Class",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzNYaHhtdk0xNTdxMmlCTlJOMTBTaGd5RVJ5VmFfbmVsbzY1T2dVRGpDVlB2WVVhRGZBa1MyNjV0SlVSUzg2UmZkNy1xNFlNcUZHU0ZPdFZjdUhObHdab253eG9lYU1Pa0o4VWFHSlhSejVFWkNWdlJhRlJnVlg2WFptVk5ET1U5VFJ0dVA5M1E3UTVBSUxnSW9OS2VnQzgwaUE?oc=5",
+     "source": "Sports Illustrated",
+     "pub": "Thu, 03 Dec 2026 15:54:04 GMT"
     },
     {
      "title": "Michigan Wolverines football makes Jake Dickert hiring official",
