@@ -2,24 +2,24 @@
  "generated": "2026-12-16",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 67,
+ "peak_mentions": 69,
  "stats": {
   "products": 97,
   "collections": 4,
   "images": 467,
   "avg_price": 23.83,
-  "hot": 11,
+  "hot": 0,
   "throwback": 0,
-  "steady": 86,
+  "steady": 97,
   "gaps": 4,
-  "moments": 8,
+  "moments": 7,
   "tracked_names": 18,
   "dead_campaigns": 66
  },
  "fti_rows": [
   {
    "name": "shedeur sanders",
-   "mentions": 67,
+   "mentions": 69,
    "index": 100,
    "status": "trending",
    "gap": false,
@@ -28,8 +28,8 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 15,
-   "index": 22,
+   "mentions": 16,
+   "index": 23,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -43,6 +43,15 @@
    "gap": true,
    "shoppable": false,
    "collection": "michigan"
+  },
+  {
+   "name": "todd monken",
+   "mentions": 6,
+   "index": 9,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "cleveland-browns"
   },
   {
    "name": "kevin stefanski",
@@ -63,15 +72,6 @@
    "collection": "dallas-cowboys"
   },
   {
-   "name": "jordan love",
-   "mentions": 4,
-   "index": 6,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "green-bay-packers"
-  },
-  {
    "name": "micah parsons",
    "mentions": 4,
    "index": 6,
@@ -79,15 +79,6 @@
    "gap": false,
    "shoppable": true,
    "collection": "green-bay-packers"
-  },
-  {
-   "name": "todd monken",
-   "mentions": 3,
-   "index": 4,
-   "status": "trending",
-   "gap": true,
-   "shoppable": false,
-   "collection": "cleveland-browns"
   },
   {
    "name": "ceedee lamb",
@@ -99,6 +90,15 @@
    "collection": "dallas-cowboys"
   },
   {
+   "name": "denzel ward",
+   "mentions": 2,
+   "index": 3,
+   "status": "steady",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "deshaun watson",
    "mentions": 2,
    "index": 3,
@@ -108,21 +108,12 @@
    "collection": "cleveland-browns"
   },
   {
-   "name": "denzel ward",
+   "name": "jordan love",
    "mentions": 1,
    "index": 1,
    "status": "steady",
    "gap": false,
    "shoppable": true,
-   "collection": "cleveland-browns"
-  },
-  {
-   "name": "josh jacobs",
-   "mentions": 1,
-   "index": 1,
-   "status": "steady",
-   "gap": false,
-   "shoppable": false,
    "collection": "green-bay-packers"
   },
   {
@@ -162,6 +153,15 @@
    "collection": "michigan"
   },
   {
+   "name": "josh jacobs",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
+   "gap": false,
+   "shoppable": false,
+   "collection": "green-bay-packers"
+  },
+  {
    "name": "myles garrett",
    "mentions": 0,
    "index": 0,
@@ -183,8 +183,8 @@
  "gaps": [
   {
    "name": "matt lafleur",
-   "mentions": 15,
-   "index": 22,
+   "mentions": 16,
+   "index": 23,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -200,6 +200,15 @@
    "collection": "michigan"
   },
   {
+   "name": "todd monken",
+   "mentions": 6,
+   "index": 9,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "dak prescott",
    "mentions": 4,
    "index": 6,
@@ -207,15 +216,6 @@
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
-  },
-  {
-   "name": "todd monken",
-   "mentions": 3,
-   "index": 4,
-   "status": "trending",
-   "gap": true,
-   "shoppable": false,
-   "collection": "cleveland-browns"
   }
  ],
  "collections": [
@@ -232,8 +232,8 @@
    "gaps": [
     {
      "name": "todd monken",
-     "mentions": 3,
-     "index": 4,
+     "mentions": 6,
+     "index": 9,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -243,12 +243,12 @@
    "top_terms": [
     "browns",
     "sanders",
-    "cleveland",
     "shedeur",
+    "cleveland",
     "atlanta",
-    "playoff",
-    "watch",
-    "stefanski"
+    "quinshon",
+    "judkins",
+    "todd"
    ],
    "headline_count": 100,
    "headlines": [
@@ -271,10 +271,10 @@
      "pub": "Mon, 14 Dec 2026 14:19:00 GMT"
     },
     {
-     "title": "What do we make of the Browns following Week 14? | 'GMFB'",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTkpaQzlOZnlfSnAyY2tpeTVmVG5EX0g2VXVHXzg3UTNRYmtSUTZ4TmpNTDRqaFVpaTNESEN6YVBxU01WTlJWckNUWVh4NnhEcTBLaHlmbEpid2tuVTJsdkp3SXg4b2xvNGJxNUxpcHk5SGRMak9vYUo3eUJ0dndYdDcyVDNIUQ?oc=5",
-     "source": "NFL.com",
-     "pub": "Mon, 14 Dec 2026 15:02:52 GMT"
+     "title": "Game Breakdown: What happened in Falcons vs. Browns",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMTJPN2NXb3hrMVNyOTUyaDh4OVNETVZwZUt3MFFhakdFaVg2MlJjVGluem1BUlhRYmpsVzhYa0l3TDFkUGpSSEl3QUMtWVByZVAwazcyTHN4amZpZXI3dlpBc25MQlBLMFdXNlFzSFhSMGNQVTdfMjR3T3UtT1h2czZDM0VPUENyWXFEVXB0Rll6dUJ2?oc=5",
+     "source": "Atlanta Falcons",
+     "pub": "Sun, 13 Dec 2026 21:08:20 GMT"
     },
     {
      "title": "Cleveland Browns news: How do you like these Victory Mondays?",
@@ -309,12 +309,12 @@
    "top_terms": [
     "cowboys",
     "dallas",
+    "jones",
     "brian",
     "schottenheimer",
     "jerry",
-    "jones",
     "coach",
-    "playoff"
+    "defense"
    ],
    "headline_count": 100,
    "headlines": [
@@ -325,10 +325,10 @@
      "pub": "Fri, 11 Dec 2026 19:07:03 GMT"
     },
     {
-     "title": "Cowboys HC Brian Schottenheimer addresses questions on coaching future in Dallas",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnFxOXVPZ2pYNHNQTElOR2M5Y0lBRkU1dmZ3S1Q5eEJPbmJFSnY3VnRCSThWSUpmUWwxQXV5Y3hHVHQ2WGNrNXNkMGo3SkNzQldPNkRNV2ZMUzVOd216YWp3RDJLTHhsY0RuajZOcnllaWFxc0hrZUhTQ0ZpNGVpbnQxWDlGX0x6QnducU5VTmgwVHdHWmNyT0Z3Tmo?oc=5",
-     "source": "NFL.com",
-     "pub": "Wed, 09 Dec 2026 12:22:36 GMT"
+     "title": "Tape Talk: Breaking down the film from Cowboys-Seahawks",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFBicWlocVMtSk1iX29OQzViSUZQT0xrZDJBTEF6cDVyNkFKZWktVHRhN3I5dnMtSmxLeU9fTmo0ZjJ2ZEUxblByRnZ2NXA4ZmJIYzhINXFXbFd4U21BV3ctNUhFeXdEZmdwTzEyUEhZV1ZCMldCbFhQUHZ5WGlVNW1kQWtwWnBjckNSNGRQRXI1Z2M?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "pub": "Thu, 10 Dec 2026 18:42:33 GMT"
     },
     {
      "title": "Brian Schottenheimer addresses future in Dallas, bye week message for Cowboys",
@@ -343,10 +343,10 @@
      "pub": "Wed, 09 Dec 2026 19:27:03 GMT"
     },
     {
-     "title": "Tape Talk: Breaking down the film from Cowboys-Seahawks",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFBicWlocVMtSk1iX29OQzViSUZQT0xrZDJBTEF6cDVyNkFKZWktVHRhN3I5dnMtSmxLeU9fTmo0ZjJ2ZEUxblByRnZ2NXA4ZmJIYzhINXFXbFd4U21BV3ctNUhFeXdEZmdwTzEyUEhZV1ZCMldCbFhQUHZ5WGlVNW1kQWtwWnBjckNSNGRQRXI1Z2M?oc=5",
+     "title": "Tyler Smith named Cowboys' 2026 Walter Payton Man of the Year club winner",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT1ZCYjBhSG9Ob1ZyU25EamVneUpudWczSkRybzQ4aDBDMHFWYWx2amF4TjlQM2p2QVNXc2J1dXRWX1hJamVLR2hvaWRfRnE0VDVOVWdvcUt0ZVNxQ2o1cEQ4eHM5WTRfQUpxeEtERC04SGpYcWdnczM1V01ZVVZZZC1ocFNoangyX0ZzalV5QVRCS3RsekNnY21vazRWVVliVktSWnhOUWQzR2c?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Thu, 10 Dec 2026 18:42:33 GMT"
+     "pub": "Thu, 10 Dec 2026 15:34:25 GMT"
     }
    ],
    "fti_count": 2
@@ -359,13 +359,13 @@
    "store": "https://viralstyle.com/store/kebystore/Packss/1",
    "products": 37,
    "avg_price": 25.18,
-   "hot": 11,
+   "hot": 0,
    "throwback": 0,
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 15,
-     "index": 22,
+     "mentions": 16,
+     "index": 23,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -377,10 +377,10 @@
     "green",
     "lafleur",
     "matt",
-    "loss",
     "comeback",
-    "final",
-    "collapse"
+    "loss",
+    "injury",
+    "tucker"
    ],
    "headline_count": 100,
    "headlines": [
@@ -397,22 +397,22 @@
      "pub": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
-     "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6dXcwaUhjZld2U29QRXFmZGt6aklxQTU5NVBoYWZpVTQwQlQyQVc4UkJ6R2o2WkJWaFpudV9YZ2ZsMnIwYktRZ2xJVU9uMnNQazFyWTM3UzBQSGdtN2pfUzdOMjBIa2NSZlBHbkUxVXNiSFU?oc=5",
-     "source": "ESPN",
-     "pub": "Sat, 12 Dec 2026 20:44:00 GMT"
-    },
-    {
      "title": "Packers-Bills Matchups: Green Bay Will Have to Overcome Two Mismatches",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWFhILWY4dGpnVzZnX0xNLUpjVVJXVER6NXNBZmNqT1VmN2hQYXRVWnlqX0s4N2RTZmlkcDZBaFhmeGRFUnRRUUxyLVBoRWZtWmhVVDA0UEp4akdwZmVJaHBjSktCVDlZWlhNSGdzYWFzS0NUUkR4eFVkRkR5RVZocVd2bWRobmZEUXZscFh4T2JtOFRGTkthSEo3UjlaYTRmV0d3MUZ3VlA?oc=5",
      "source": "Sports Illustrated",
      "pub": "Tue, 08 Dec 2026 20:30:15 GMT"
     },
     {
-     "title": "Matt LaFleur Fails The Green Bay Packers Once Again",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTVwOWVlRzZnTHc3emJvSGFXbzBSbkhvMl9GOHRlYUVpRDdVaXAzSnpTbWhIb3hCTjRlVXAxc1JFajVqeVJGTXN5Rnc0RTIxaHJXa1JIT2M5eHZXQjRTd2Jid3BUVEhFYlBxekkxbG56NnU5MmxxNkItWEdGclBYY1BLVjZ6UFpH?oc=5",
-     "source": "Yahoo Sports",
-     "pub": "Mon, 14 Dec 2026 07:24:00 GMT"
+     "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6dXcwaUhjZld2U29QRXFmZGt6aklxQTU5NVBoYWZpVTQwQlQyQVc4UkJ6R2o2WkJWaFpudV9YZ2ZsMnIwYktRZ2xJVU9uMnNQazFyWTM3UzBQSGdtN2pfUzdOMjBIa2NSZlBHbkUxVXNiSFU?oc=5",
+     "source": "ESPN",
+     "pub": "Sat, 12 Dec 2026 20:44:00 GMT"
+    },
+    {
+     "title": "Packers' Matt LaFleur regrets 59-yard FG attempt in collapse vs. Bills",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG44Yk1CNUltTmlwQzNKNW84VmFZSWN2ZkRnSFFNcE1wdnhKSGhDQWx3YmZJRUhraFM4d29tR3h6MVMtZmQ1TjVFaGxmcFNSQlpBLWMzaTFpQWwzcTF2cTVIYmM4ZUpXY0JtaXNtaXpEOGVOZWg4eGU3YU1UQTRub09Tc3NCZUg2S1R1bDQtZ0c0bHBrSDVmUHlB?oc=5",
+     "source": "NFL.com",
+     "pub": "Mon, 14 Dec 2026 11:41:55 GMT"
     }
    ],
    "fti_count": 5
@@ -440,9 +440,9 @@
    ],
    "top_terms": [
     "michigan",
-    "football",
-    "dickert",
     "jake",
+    "dickert",
+    "football",
     "coach",
     "wake",
     "forest",
@@ -451,10 +451,10 @@
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Tom Brady's Passionate Message To Michigan Football",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOV9teXpva0w5TUNaWlpfbE1QdXZ0Y2JGenl6S0M4aHVlT3ByeEF5cHFGZFc4N3Y2Z2RERDZMazNENXd5dlVvZ3VqZVgxTUlSdGxTd1o1em8wckVMSUloYVRQZ3g5OENmaFpCR1VwdUViQUR4V1FfVkpVSDdvNGZqQW44cU1GNDdVUHA0WjBNVkhISFliZURCR3NCSW4zcnfSAZ8BQVVfeXFMT1NmWFJyUkpNTDYyWXRxLWxzdkVMN253NFlHd2x2TDFiaXNVSUpNQkVuT0E3T1NybENLS19QMmowU3M4RFZocEk0amlSbHljQllHaE9WaVcwSTB2bjZOUUNpdVpTX204bHQ0Y0NmNDI3TFNQSktCanBDYk5GbXNYNHZ2SVBhLTZFQkt1VkNuRVJZS1AxZjBhWFptcGpYX2pB?oc=5",
-     "source": "FOX Sports",
-     "pub": "Thu, 10 Dec 2026 21:22:04 GMT"
+     "title": "Michigan parts ways with most of Kyle Whittingham\u2019s coaches, staff",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObmxqdmpOcE9XZzRVenBfOWhDOFctb3dvRHlEWnBWUGg5d1dMVlNjNm9OSUFDZEpOMDBJSXdpS0tDMlVvS3FtZFV3VkZKN1kyTVctRVZPZHQzRFFwY0FnSm1IQjQ4eVZReGdsa2JOd1EyaXJBNzhYX0hCZFVFaHl1Z3hkRXBKV3NjNU82S3d2dVZOX3pOVWdSRFdlVWNNNkpEOFZpdjl4MFlQdUhaRVBUaHVrdkdhN3k0WmNZ0gHPAUFVX3lxTFBZZmQzSEI0XzBzRHZHMkt3dTVuU0FIajdUYXAxTE56UFRfT3RqeXhqcGpwWEU4SXZ5V1VLUzZQd0g4VzJkVFV6bHZoRFhhSjJkMDhjakxEMm5DdFVWYTNIRTAtcHdIZ01fT0tzYUV0Q256UGJoS0pzeUNmdTJzTGVvOXBNRzZNWkpYZ2J6OXh0SDRaLWhHbmZqWTl5VU5tNHJxNTNvTEtlMUxxZGNYWHVIUlpSY0lHUkdqMXVwZ0JIWXJKZkl5RUFsQWJNUEY5TQ?oc=5",
+     "source": "MLive.com",
+     "pub": "Sat, 12 Dec 2026 20:38:00 GMT"
     },
     {
      "title": "A New Chapter in Michigan Football: Jake Dickert Named J. Ira and Nicki Harris Family Head Football Coach",
@@ -463,10 +463,10 @@
      "pub": "Fri, 11 Dec 2026 14:03:04 GMT"
     },
     {
-     "title": "More Michigan departures: Backup receiver, defensive back to transfer",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGFKTW5KLTN3Qjh3aS0yeFpoMkZwemJrdW1fNi0xZERuLU5DWUlCd3hCMnlMenJVWFo5SlAxR2FQaEFVQkh3SGwwZ19mbXh3NGM5WDJqc1BQZ1ZJOWVzRjJOeS01YnNOMUpIR1pTMUZVYjVUZ25sQ1FnUWRNN1BOLWtta3lDd2dBR1o4V3BXSjBMa3JjWDM0T2VHYkpsQlJLWF9Dc21fdU1FX0VMTUNMbC1MQW9COU9VNVh6SXhRZ9IB0wFBVV95cUxNRXRoRlRqUkVsRUw4M2tWdEJUdTJPLTFMaThZZU5CRFFoaE0talpuVVNPeGlFVUNtUXZCcXZtZUphQUJfY0xBZkl1amxYYTNpX2hTMDdENTFBQXdGNzBGb0VubFZoQjc4ZHktWk10U2tyNnZrR1JqUWZpd2tnZWM2cjB6d3p5anpjcDdBTFc2U0loTlBnUXpQN19mbFZWTXpRUHBIb2ozVm8wd3lVa1MyeS1UeWFLS0RiVmVoVFlhRnVkRDN1U29HYVBQX0FqNGtGR1lv?oc=5",
-     "source": "MLive.com",
-     "pub": "Mon, 07 Dec 2026 08:00:00 GMT"
+     "title": "Tom Brady's Passionate Message To Michigan Football",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOV9teXpva0w5TUNaWlpfbE1QdXZ0Y2JGenl6S0M4aHVlT3ByeEF5cHFGZFc4N3Y2Z2RERDZMazNENXd5dlVvZ3VqZVgxTUlSdGxTd1o1em8wckVMSUloYVRQZ3g5OENmaFpCR1VwdUViQUR4V1FfVkpVSDdvNGZqQW44cU1GNDdVUHA0WjBNVkhISFliZURCR3NCSW4zcnfSAZ8BQVVfeXFMT1NmWFJyUkpNTDYyWXRxLWxzdkVMN253NFlHd2x2TDFiaXNVSUpNQkVuT0E3T1NybENLS19QMmowU3M4RFZocEk0amlSbHljQllHaE9WaVcwSTB2bjZOUUNpdVpTX204bHQ0Y0NmNDI3TFNQSktCanBDYk5GbXNYNHZ2SVBhLTZFQkt1VkNuRVJZS1AxZjBhWFptcGpYX2pB?oc=5",
+     "source": "FOX Sports",
+     "pub": "Thu, 10 Dec 2026 21:22:04 GMT"
     },
     {
      "title": "Michigan Football to Hire Wake Forest's Jake Dickert as Next Head Coach",
@@ -475,10 +475,10 @@
      "pub": "Thu, 10 Dec 2026 20:01:47 GMT"
     },
     {
-     "title": "Michigan football hiring Jake Dickert to be next head coach",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbjVwS2ViVFFDdEpfdTZDNlc0Z3owZl9Kd0c3NlVTOEJ4R1hfd3E3RU5kOHBxaXpTa2pOTjdIYUF2aW51THp0cGV3ZWktSnZObG9IcWdVZVVObnl3OW1GcEJIQkpiVGV4VnlWX1U2alZUUzVUNTJubjJJSjRqbDhoc3M0N0pMU29iOTFLSlhuUmdwcGFfSFFCWWFLXzZrcnVBN1B2b0s1MHZJWnNqUWJFU0RtQS12WW1kcGVEVl9pSXAxWTNTUVdhMzVVN0V6ckU?oc=5",
-     "source": "Detroit Free Press",
-     "pub": "Thu, 10 Dec 2026 23:05:00 GMT"
+     "title": "Jake Dickert moving on from Michigan football assistants, strength staff",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVnllLXZXRHFrNXNMWnRURlA2dUxGa0w4UGVEMWt1LUpsaUJuaWk2cXJsd2kxdTExbUtRSHZ6TENWeEM1LXFaak90Y19QNzF4VThORkt0S1QwUk03NWtNcmotU2lvT1JSei1NWEZHcW03MXo0WVpmOXdobE5SSHFYVDFteW0zR09vbjdFX2FOWmhrREpBTTUwUHBpU1dzTFdiZVMydGVGV1pqeFVHSXpuVW12d2ZRV0dnQ0FkZzBKREpQZDJQVGFyS25sWGcxSnFrNmc5MFhCdGsyZU1oV3FPUmlGYlR1eVlGSEdXNldNVVVrem9iVm1SM2V1VVpYYzNEVUFPakVGZ05CT0RWbXdZ?oc=5",
+     "source": "The Detroit News",
+     "pub": "Sat, 12 Dec 2026 22:36:00 GMT"
     }
    ],
    "fti_count": 4
@@ -858,6 +858,16 @@
    ]
   },
   {
+   "title": "Michigan parts ways with most of Kyle Whittingham\u2019s coaches, staff",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObmxqdmpOcE9XZzRVenBfOWhDOFctb3dvRHlEWnBWUGg5d1dMVlNjNm9OSUFDZEpOMDBJSXdpS0tDMlVvS3FtZFV3VkZKN1kyTVctRVZPZHQzRFFwY0FnSm1IQjQ4eVZReGdsa2JOd1EyaXJBNzhYX0hCZFVFaHl1Z3hkRXBKV3NjNU82S3d2dVZOX3pOVWdSRFdlVWNNNkpEOFZpdjl4MFlQdUhaRVBUaHVrdkdhN3k0WmNZ0gHPAUFVX3lxTFBZZmQzSEI0XzBzRHZHMkt3dTVuU0FIajdUYXAxTE56UFRfT3RqeXhqcGpwWEU4SXZ5V1VLUzZQd0g4VzJkVFV6bHZoRFhhSjJkMDhjakxEMm5DdFVWYTNIRTAtcHdIZ01fT0tzYUV0Q256UGJoS0pzeUNmdTJzTGVvOXBNRzZNWkpYZ2J6OXh0SDRaLWhHbmZqWTl5VU5tNHJxNTNvTEtlMUxxZGNYWHVIUlpSY0lHUkdqMXVwZ0JIWXJKZkl5RUFsQWJNUEY5TQ?oc=5",
+   "source": "MLive.com",
+   "pub": "Sat, 12 Dec 2026 20:38:00 GMT",
+   "collection": "michigan",
+   "entities": [
+    "kyle whittingham"
+   ]
+  },
+  {
    "title": "Michigan hires Jake Dickert: Wolverines poach CFP-bound Wake Forest coach to replace Kyle Whittingham",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXh5YXpyZ0tQRFAtRXExRVJSODFQcDJVSUNJZ3lzeENCODdoaDBBeHlOcjgtdlYyR0dWSE1JTnViNGxhTGg5TWVCVWJDLVdsMTY1TUZ2UzVTd0RSMFhXR19lTnJSbXY0dnZLd3l3aE9Hc2EzNmNreTk2UG5KaTFtdWhvRjQ0QkpsRjNqZ256Wk9SZ0NaMmFxYWFoSVlKY0RoY3RhSlNvQ0d4TWJGVHBwZDVpZWU?oc=5",
    "source": "CBS Sports",
@@ -865,26 +875,6 @@
    "collection": "michigan",
    "entities": [
     "kyle whittingham"
-   ]
-  },
-  {
-   "title": "Who are the candidates and roster priorities after Michigan fires Whittingham?",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzg5bElEZ3VPRGFLdGRLTjFia0RBZmpDeXdHeG5CLWxpbDFram5pM0FfTjJ5MXNiTlQ3TWpjc2U5dm1wcHVrNUgtYXR3YTNud2xoTmRYZkstb0F1S29mMGUtZUhnM0RkMVQ5Mm5rd3BYanlWOGk0OTUxRTFHb0lJUURmM3RZNVNfNlhPQ0VrRHBTNzg1LXhSOWlGaE4?oc=5",
-   "source": "ESPN",
-   "pub": "Mon, 07 Dec 2026 08:00:00 GMT",
-   "collection": "michigan",
-   "entities": [
-    "kyle whittingham"
-   ]
-  },
-  {
-   "title": "Matt LaFleur Fails The Green Bay Packers Once Again",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTVwOWVlRzZnTHc3emJvSGFXbzBSbkhvMl9GOHRlYUVpRDdVaXAzSnpTbWhIb3hCTjRlVXAxc1JFajVqeVJGTXN5Rnc0RTIxaHJXa1JIT2M5eHZXQjRTd2Jid3BUVEhFYlBxekkxbG56NnU5MmxxNkItWEdGclBYY1BLVjZ6UFpH?oc=5",
-   "source": "Yahoo Sports",
-   "pub": "Mon, 14 Dec 2026 07:24:00 GMT",
-   "collection": "green-bay-packers",
-   "entities": [
-    "matt lafleur"
    ]
   },
   {
