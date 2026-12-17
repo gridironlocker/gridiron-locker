@@ -12,7 +12,7 @@
   "throwback": 0,
   "steady": 97,
   "gaps": 3,
-  "moments": 7,
+  "moments": 9,
   "tracked_names": 18,
   "dead_campaigns": 66
  },
@@ -36,22 +36,22 @@
    "collection": "green-bay-packers"
   },
   {
-   "name": "todd monken",
-   "mentions": 9,
-   "index": 15,
-   "status": "trending",
-   "gap": true,
-   "shoppable": false,
-   "collection": "cleveland-browns"
-  },
-  {
-   "name": "micah parsons",
+   "name": "bryce underwood",
    "mentions": 6,
    "index": 10,
    "status": "trending",
    "gap": false,
    "shoppable": true,
-   "collection": "green-bay-packers"
+   "collection": "michigan"
+  },
+  {
+   "name": "todd monken",
+   "mentions": 6,
+   "index": 10,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "cleveland-browns"
   },
   {
    "name": "kyle whittingham",
@@ -63,18 +63,18 @@
    "collection": "michigan"
   },
   {
-   "name": "bryce underwood",
+   "name": "micah parsons",
    "mentions": 4,
    "index": 7,
    "status": "trending",
    "gap": false,
    "shoppable": true,
-   "collection": "michigan"
+   "collection": "green-bay-packers"
   },
   {
    "name": "kevin stefanski",
-   "mentions": 4,
-   "index": 7,
+   "mentions": 3,
+   "index": 5,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -108,15 +108,6 @@
    "collection": "cleveland-browns"
   },
   {
-   "name": "jordan love",
-   "mentions": 2,
-   "index": 3,
-   "status": "steady",
-   "gap": false,
-   "shoppable": true,
-   "collection": "green-bay-packers"
-  },
-  {
    "name": "denzel ward",
    "mentions": 1,
    "index": 2,
@@ -124,6 +115,15 @@
    "gap": false,
    "shoppable": true,
    "collection": "cleveland-browns"
+  },
+  {
+   "name": "jordan love",
+   "mentions": 1,
+   "index": 2,
+   "status": "steady",
+   "gap": false,
+   "shoppable": true,
+   "collection": "green-bay-packers"
   },
   {
    "name": "jj mccarthy",
@@ -192,8 +192,8 @@
   },
   {
    "name": "todd monken",
-   "mentions": 9,
-   "index": 15,
+   "mentions": 6,
+   "index": 10,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -223,8 +223,8 @@
    "gaps": [
     {
      "name": "todd monken",
-     "mentions": 9,
-     "index": 15,
+     "mentions": 6,
+     "index": 10,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -234,12 +234,12 @@
    "top_terms": [
     "browns",
     "sanders",
-    "cleveland",
     "shedeur",
+    "cleveland",
+    "watch",
     "monken",
-    "playoff",
-    "todd",
-    "watch"
+    "atlanta",
+    "sunday"
    ],
    "headline_count": 100,
    "headlines": [
@@ -291,11 +291,11 @@
     "cowboys",
     "dallas",
     "jones",
-    "jerry",
     "coach",
     "schottenheimer",
-    "coaching",
-    "brian"
+    "jerry",
+    "brian",
+    "mailbag"
    ],
    "headline_count": 100,
    "headlines": [
@@ -309,7 +309,7 @@
      "title": "Cowboys HC Brian Schottenheimer addresses questions on coaching future in Dallas",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnFxOXVPZ2pYNHNQTElOR2M5Y0lBRkU1dmZ3S1Q5eEJPbmJFSnY3VnRCSThWSUpmUWwxQXV5Y3hHVHQ2WGNrNXNkMGo3SkNzQldPNkRNV2ZMUzVOd216YWp3RDJLTHhsY0RuajZOcnllaWFxc0hrZUhTQ0ZpNGVpbnQxWDlGX0x6QnducU5VTmgwVHdHWmNyT0Z3Tmo?oc=5",
      "source": "NFL.com",
-     "pub": "Wed, 09 Dec 2026 12:22:36 GMT"
+     "pub": "Wed, 09 Dec 2026 08:00:00 GMT"
     },
     {
      "title": "Dak Prescott Dismisses Retirement Talks After Another Wasted Cowboys Season",
@@ -360,8 +360,8 @@
     "matt",
     "comeback",
     "loss",
-    "tucker",
-    "kraft"
+    "watch",
+    "roster"
    ],
    "headline_count": 100,
    "headlines": [
@@ -390,10 +390,10 @@
      "pub": "Sat, 12 Dec 2026 20:44:00 GMT"
     },
     {
-     "title": "Packers' Matt LaFleur regrets 59-yard FG attempt in collapse vs. Bills",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG44Yk1CNUltTmlwQzNKNW84VmFZSWN2ZkRnSFFNcE1wdnhKSGhDQWx3YmZJRUhraFM4d29tR3h6MVMtZmQ1TjVFaGxmcFNSQlpBLWMzaTFpQWwzcTF2cTVIYmM4ZUpXY0JtaXNtaXpEOGVOZWg4eGU3YU1UQTRub09Tc3NCZUg2S1R1bDQtZ0c0bHBrSDVmUHlB?oc=5",
-     "source": "NFL.com",
-     "pub": "Mon, 14 Dec 2026 11:41:55 GMT"
+     "title": "Packers Roster: Green Bay makes 5 roster moves ahead of SNF",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDExc2twVmdTcWhYLTNiMDJTZ2tSODBzbmdJMElHem13M2U1QlhPclFkWUtIODViSWgwZDZGZTZvSEQ2TzFzVDVmRC05Y0NETDdEOFozSC02TVhsUXVSTklOZzE3Z09CcUViczNBRmJfNi1aSHBVNlBHMVBuMXB3eEkxOE4wMmpQZTZIdW9VSF9xRWxRY1FGcjNHSk5VRVpOUUdRcDRBcFpGTVp0S2NFem5vTXl5bzhSSmpXb2hIOA?oc=5",
+     "source": "Acme Packing Company",
+     "pub": "Sat, 12 Dec 2026 21:17:08 GMT"
     }
    ],
    "fti_count": 5
@@ -456,10 +456,10 @@
      "pub": "Fri, 11 Dec 2026 14:17:34 GMT"
     },
     {
-     "title": "Jake Dickert moving on from Michigan football assistants, strength staff",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVnllLXZXRHFrNXNMWnRURlA2dUxGa0w4UGVEMWt1LUpsaUJuaWk2cXJsd2kxdTExbUtRSHZ6TENWeEM1LXFaak90Y19QNzF4VThORkt0S1QwUk03NWtNcmotU2lvT1JSei1NWEZHcW03MXo0WVpmOXdobE5SSHFYVDFteW0zR09vbjdFX2FOWmhrREpBTTUwUHBpU1dzTFdiZVMydGVGV1pqeFVHSXpuVW12d2ZRV0dnQ0FkZzBKREpQZDJQVGFyS25sWGcxSnFrNmc5MFhCdGsyZU1oV3FPUmlGYlR1eVlGSEdXNldNVVVrem9iVm1SM2V1VVpYYzNEVUFPakVGZ05CT0RWbXdZ?oc=5",
-     "source": "The Detroit News",
-     "pub": "Sat, 12 Dec 2026 22:36:00 GMT"
+     "title": "\u201cMost Corrupt Program Ever\u201d: Dan Dakich Rips into Michigan as Wolverines Express Disappointment Over Wake Forest\u2019s Jake Dickert Decision",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZl9YWVoyY2NweVFtMnF1bTI4TWFqMUprNXZEcmNhdHhCam9NSnk1RTU4NVd3aGlBdzFEV2I5QnNqQ29zbGpDYUVwcFM4ZkRpUmxualhsZWxRb01nWmtQN0N0QXRVTm1GREg0V1YwMlFSU0NOSnRNUUM3TDB0bkNJNkhBLUxUNmNzamZGc3AxT1VQbUc1WENiQ2NpVQ?oc=5",
+     "source": "Yahoo Sports",
+     "pub": "Sun, 13 Dec 2026 00:42:00 GMT"
     }
    ],
    "fti_count": 4
@@ -823,6 +823,26 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHNYSjNFdm8tMDF2RGMyVHdnNVNJeUxVTWE0NEpybm94VFpMMEw0aldua0pmc3FLd2tXZnZVbmRWYlhPZ00yb0lqRVdzMXpId0lGZ0M3Qjk0Mnc4VWF2YmtZeHcyNDJxZUVSS2ZvUXNHSFh5U25Oa3ROU2Jab0VRbVFLak00cS1lVkctVWdiMTVMR04tMUhGemR6d3RIbkdnNml2Yl9n0gGrAUFVX3lxTE1qSlN1SzQtVjZBbzBtUzJvelpJbGw4NFItU3FudVZOTVNEYXkxSUZkY1NmeTZ5RGlMQnI5WlJPbDdySlZGV0pIOTQ3M1ItZmpncG9rYndMaG5GU0FVRjdfMVRzTjVNUXZVYmlZWXBvajBSeXB0TS1zRUl3ZjY1S2NCXzExUGtseG9wdXl0VjVJbm45TVBJNk45cDBSQkg3WUtQM1Z5NEw4QWdJTQ?oc=5",
    "source": "FOX 8 News",
    "pub": "Mon, 14 Dec 2026 13:50:11 GMT",
+   "collection": "cleveland-browns",
+   "entities": [
+    "shedeur sanders"
+   ]
+  },
+  {
+   "title": "Todd Monken doesn't want Cleveland Browns players to be like Patrick Star",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNW1tbFlTaFZCWEhpeVQtZWpqWnFFNjRqazhEWm9zXzhQdmNrdzZuamlYOXR3aGIxTzJrT2VLOWZsSDNYWVVZd0t0aEFQRjRSY214TGczcmFCaXllR0RwbEl1TlcwUGtkbTFfYTc1ZnozUkNZUVJZN2ZmYUo1Z1VDeW5FdW9kUXdJRU1V?oc=5",
+   "source": "ESPN",
+   "pub": "Wed, 16 Dec 2026 20:31:00 GMT",
+   "collection": "cleveland-browns",
+   "entities": [
+    "todd monken"
+   ]
+  },
+  {
+   "title": "Shedeur Sanders named AFC Offensive Player of the Week",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYk1CQXFyVjVSX1o1MVRmaVByd3ZqR1dwaVVKUi1BQzc0LUhGZ0FReHpvazJHLWlDaGVGQ0dIcW8xeFZVNlpLOGkwd0o4NEFOLURyVklFV09MN0hOdTc0WDBqanN4X3RjUklfRkd3ZVN5R2J0UjhXVmVkT2tzRUdXU0JwSEhqQ3hBTTV1WVZlZ3dDRnNfOXc?oc=5",
+   "source": "Cleveland Browns",
+   "pub": "Wed, 09 Dec 2026 19:38:39 GMT",
    "collection": "cleveland-browns",
    "entities": [
     "shedeur sanders"
