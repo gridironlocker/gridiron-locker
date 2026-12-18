@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 61,
+ "peak_mentions": 53,
  "stats": {
   "products": 97,
   "collections": 4,
@@ -11,7 +11,7 @@
   "hot": 0,
   "throwback": 0,
   "steady": 97,
-  "gaps": 3,
+  "gaps": 5,
   "moments": 9,
   "tracked_names": 18,
   "dead_campaigns": 66
@@ -19,7 +19,7 @@
  "fti_rows": [
   {
    "name": "shedeur sanders",
-   "mentions": 61,
+   "mentions": 53,
    "index": 100,
    "status": "trending",
    "gap": false,
@@ -28,34 +28,43 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 15,
-   "index": 25,
+   "mentions": 16,
+   "index": 30,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "green-bay-packers"
   },
   {
-   "name": "bryce underwood",
+   "name": "dak prescott",
    "mentions": 6,
-   "index": 10,
+   "index": 11,
    "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "michigan"
+   "gap": true,
+   "shoppable": false,
+   "collection": "dallas-cowboys"
   },
   {
    "name": "todd monken",
    "mentions": 6,
-   "index": 10,
+   "index": 11,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "cleveland-browns"
   },
   {
+   "name": "ceedee lamb",
+   "mentions": 4,
+   "index": 8,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "dallas-cowboys"
+  },
+  {
    "name": "kyle whittingham",
-   "mentions": 5,
+   "mentions": 4,
    "index": 8,
    "status": "trending",
    "gap": true,
@@ -63,49 +72,31 @@
    "collection": "michigan"
   },
   {
-   "name": "micah parsons",
-   "mentions": 4,
-   "index": 7,
+   "name": "kevin stefanski",
+   "mentions": 3,
+   "index": 6,
    "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
+   "name": "jordan love",
+   "mentions": 2,
+   "index": 4,
+   "status": "steady",
    "gap": false,
    "shoppable": true,
    "collection": "green-bay-packers"
   },
   {
-   "name": "kevin stefanski",
-   "mentions": 3,
-   "index": 5,
-   "status": "trending",
+   "name": "micah parsons",
+   "mentions": 2,
+   "index": 4,
+   "status": "steady",
    "gap": false,
    "shoppable": true,
-   "collection": "cleveland-browns"
-  },
-  {
-   "name": "ceedee lamb",
-   "mentions": 2,
-   "index": 3,
-   "status": "steady",
-   "gap": false,
-   "shoppable": false,
-   "collection": "dallas-cowboys"
-  },
-  {
-   "name": "dak prescott",
-   "mentions": 2,
-   "index": 3,
-   "status": "steady",
-   "gap": false,
-   "shoppable": false,
-   "collection": "dallas-cowboys"
-  },
-  {
-   "name": "deshaun watson",
-   "mentions": 2,
-   "index": 3,
-   "status": "steady",
-   "gap": false,
-   "shoppable": false,
-   "collection": "cleveland-browns"
+   "collection": "green-bay-packers"
   },
   {
    "name": "denzel ward",
@@ -117,13 +108,22 @@
    "collection": "cleveland-browns"
   },
   {
-   "name": "jordan love",
-   "mentions": 1,
-   "index": 2,
-   "status": "steady",
+   "name": "bryce underwood",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
    "gap": false,
    "shoppable": true,
-   "collection": "green-bay-packers"
+   "collection": "michigan"
+  },
+  {
+   "name": "deshaun watson",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
+   "gap": false,
+   "shoppable": false,
+   "collection": "cleveland-browns"
   },
   {
    "name": "jj mccarthy",
@@ -183,25 +183,43 @@
  "gaps": [
   {
    "name": "matt lafleur",
-   "mentions": 15,
-   "index": 25,
+   "mentions": 16,
+   "index": 30,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "green-bay-packers"
   },
   {
+   "name": "dak prescott",
+   "mentions": 6,
+   "index": 11,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "dallas-cowboys"
+  },
+  {
    "name": "todd monken",
    "mentions": 6,
-   "index": 10,
+   "index": 11,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "cleveland-browns"
   },
   {
+   "name": "ceedee lamb",
+   "mentions": 4,
+   "index": 8,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "dallas-cowboys"
+  },
+  {
    "name": "kyle whittingham",
-   "mentions": 5,
+   "mentions": 4,
    "index": 8,
    "status": "trending",
    "gap": true,
@@ -224,7 +242,7 @@
     {
      "name": "todd monken",
      "mentions": 6,
-     "index": 10,
+     "index": 11,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -233,21 +251,21 @@
    ],
    "top_terms": [
     "browns",
+    "cleveland",
     "sanders",
     "shedeur",
-    "cleveland",
+    "december",
     "watch",
     "monken",
-    "atlanta",
-    "sunday"
+    "atlanta"
    ],
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Browns place LB Carson Schwesinger on injured reserve, sign TE Zaire Mitchell-Paden to active roster",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlg4dzAzdWVpS2M0NkRoLVpXNTB0WkY0VEJvVFUyd1VzZDNVZ0pSVnV5Y193aEVod0ZwdGIzVm5JUUZVWUxGc25BYWdoWEduR3FMaTgwcWlyMmFTZnVqRVRJNUIzQzYtMmw4YUZ4eTg2eTQwcG5jcWlLUGNCNU9jdGwyRUxTcnZyazFxN08wVHFCeEFT?oc=5",
+     "title": "Shedeur Sanders named AFC Offensive Player of the Week",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYk1CQXFyVjVSX1o1MVRmaVByd3ZqR1dwaVVKUi1BQzc0LUhGZ0FReHpvazJHLWlDaGVGQ0dIcW8xeFZVNlpLOGkwd0o4NEFOLURyVklFV09MN0hOdTc0WDBqanN4X3RjUklfRkd3ZVN5R2J0UjhXVmVkT2tzRUdXU0JwSEhqQ3hBTTV1WVZlZ3dDRnNfOXc?oc=5",
      "source": "Cleveland Browns",
-     "pub": "Tue, 08 Dec 2026 08:00:00 GMT"
+     "pub": "Wed, 09 Dec 2026 08:00:00 GMT"
     },
     {
      "title": "With Shedeur Sanders, hope is alive and well for Cleveland Browns",
@@ -256,22 +274,22 @@
      "pub": "Mon, 14 Dec 2026 17:27:30 GMT"
     },
     {
+     "title": "Where to watch Atlanta Falcons vs. Cleveland Browns",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWlQcU9Sb21yOFBzMURSVkd5VFlXTE5SQVFTb2RTNzBFRTZzdDIzdkxDZ0gzbHRQVXRqbnphVlBROUlva256OEJteVFtQUZoNnpseFg2Z3RTMk1peVJWTTlScHFtQ0xiOElsMmgyYXY1djlOZFhtbi1aamdTMVIzbkZvU2FncUNZMWhpU0x3ckN5MTJ0Y25IUUEyVzM?oc=5",
+     "source": "Atlanta Falcons",
+     "pub": "Thu, 10 Dec 2026 16:09:19 GMT"
+    },
+    {
      "title": "Shedeur Sanders and the Cleveland Browns Are Soaring. Really.",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdm5DekxJN1FrSmM0Y3FaaVJFUTg2Z3dqNTZNcTRILXhPdXZHOE9vR2puME8tM28zQ3Z5Szd0NXN1U3FhSndMSEREeW52S0hxdzlNRWZiOHlkdGJtOXdRX3FrZnptOXVVVXZLVDRRTVJvZTQtdHhxejFGX3Vta3p0UnFWWQ?oc=5",
      "source": "WSJ",
      "pub": "Mon, 14 Dec 2026 14:19:00 GMT"
     },
     {
-     "title": "Game Breakdown: What happened in Falcons vs. Browns",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMTJPN2NXb3hrMVNyOTUyaDh4OVNETVZwZUt3MFFhakdFaVg2MlJjVGluem1BUlhRYmpsVzhYa0l3TDFkUGpSSEl3QUMtWVByZVAwazcyTHN4amZpZXI3dlpBc25MQlBLMFdXNlFzSFhSMGNQVTdfMjR3T3UtT1h2czZDM0VPUENyWXFEVXB0Rll6dUJ2?oc=5",
-     "source": "Atlanta Falcons",
-     "pub": "Sun, 13 Dec 2026 21:08:20 GMT"
-    },
-    {
-     "title": "Giants vs. Browns: How to Watch, Listen & Live Stream Week 15",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnI0NHRzbFFNTjRaLTd2eTVaX1NENWdaS2MyalhfaF95M1g4dFlUM1cweUtBcHo3QlZzejljNDZ1ZHpUc0JWanhQdDdaUDZ6VFM4YjNRSnEyWWIyZXpqUk12SU1YUGs4SEN1VFFkMUFrZDBJUEh6Z1dqVmVKMFRzUEVrZFNZQ1dnNXNZOA?oc=5",
-     "source": "Giants.com",
-     "pub": "Mon, 14 Dec 2026 20:04:17 GMT"
+     "title": "Former Cleveland Browns player weighs-in on Shedeur Sanders\u2019 success: \u2018Not normal\u2019",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHNYSjNFdm8tMDF2RGMyVHdnNVNJeUxVTWE0NEpybm94VFpMMEw0aldua0pmc3FLd2tXZnZVbmRWYlhPZ00yb0lqRVdzMXpId0lGZ0M3Qjk0Mnc4VWF2YmtZeHcyNDJxZUVSS2ZvUXNHSFh5U25Oa3ROU2Jab0VRbVFLak00cS1lVkctVWdiMTVMR04tMUhGemR6d3RIbkdnNml2Yl9n0gGrAUFVX3lxTE1qSlN1SzQtVjZBbzBtUzJvelpJbGw4NFItU3FudVZOTVNEYXkxSUZkY1NmeTZ5RGlMQnI5WlJPbDdySlZGV0pIOTQ3M1ItZmpncG9rYndMaG5GU0FVRjdfMVRzTjVNUXZVYmlZWXBvajBSeXB0TS1zRUl3ZjY1S2NCXzExUGtseG9wdXl0VjVJbm45TVBJNk45cDBSQkg3WUtQM1Z5NEw4QWdJTQ?oc=5",
+     "source": "FOX 8 News",
+     "pub": "Mon, 14 Dec 2026 13:50:11 GMT"
     }
    ],
    "fti_count": 7
@@ -286,16 +304,35 @@
    "avg_price": 21.99,
    "hot": 0,
    "throwback": 0,
-   "gaps": [],
+   "gaps": [
+    {
+     "name": "dak prescott",
+     "mentions": 6,
+     "index": 11,
+     "status": "trending",
+     "gap": true,
+     "shoppable": false,
+     "collection": "dallas-cowboys"
+    },
+    {
+     "name": "ceedee lamb",
+     "mentions": 4,
+     "index": 8,
+     "status": "trending",
+     "gap": true,
+     "shoppable": false,
+     "collection": "dallas-cowboys"
+    }
+   ],
    "top_terms": [
     "cowboys",
     "dallas",
     "jones",
     "coach",
-    "schottenheimer",
     "jerry",
     "brian",
-    "mailbag"
+    "schottenheimer",
+    "four"
    ],
    "headline_count": 100,
    "headlines": [
@@ -306,28 +343,28 @@
      "pub": "Fri, 11 Dec 2026 19:07:03 GMT"
     },
     {
-     "title": "Cowboys HC Brian Schottenheimer addresses questions on coaching future in Dallas",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnFxOXVPZ2pYNHNQTElOR2M5Y0lBRkU1dmZ3S1Q5eEJPbmJFSnY3VnRCSThWSUpmUWwxQXV5Y3hHVHQ2WGNrNXNkMGo3SkNzQldPNkRNV2ZMUzVOd216YWp3RDJLTHhsY0RuajZOcnllaWFxc0hrZUhTQ0ZpNGVpbnQxWDlGX0x6QnducU5VTmgwVHdHWmNyT0Z3Tmo?oc=5",
-     "source": "NFL.com",
-     "pub": "Wed, 09 Dec 2026 08:00:00 GMT"
-    },
-    {
      "title": "Dak Prescott Dismisses Retirement Talks After Another Wasted Cowboys Season",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVWphdVpjMVhaRnFzTzhRT3BZLUVSS1F5YTRpUy1vNHNXT1J2alVVcHJTdGFYLVFHc3RBYXpNUDVNaFVxaU5hUGZpR0hFS1V1QWduODQ3bGlhTDREWkNtdlRaVEdMd1BobnFRS29LQzFkN3UtU2RFMlZoS2dhNDZCS01TS3diYTRZUmlOa2RzVXRpTjRxRkNxOTdSbFZtcU05MDFCLXh3ZVd0cXoxT0E?oc=5",
      "source": "Sports Illustrated",
      "pub": "Thu, 10 Dec 2026 11:30:00 GMT"
     },
     {
-     "title": "After 36-10 loss, Jerry Jones adamant Cowboys won't make coaching change in season",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRHBhT0xyM2pQVnVnakNVRDAzalhOdHU2VlV6WHpYLTBxV3JDQUpzcmJCNFpNNXF5c3Bnb3QzS3JzV3NCOXpGalJRQTJseGxBZFl3bzQ3Uk91Qk1sSnQxdjVWeVg3eFJMdnhWUld0bHBxMXJSZHB1cjJrRDhjUzdmZEdJRFhYcy1hUWU4WHpWMnRybEpBdFVvbHdR?oc=5",
-     "source": "ESPN",
-     "pub": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
      "title": "Tape Talk: Breaking down the film from Cowboys-Seahawks",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFBicWlocVMtSk1iX29OQzViSUZQT0xrZDJBTEF6cDVyNkFKZWktVHRhN3I5dnMtSmxLeU9fTmo0ZjJ2ZEUxblByRnZ2NXA4ZmJIYzhINXFXbFd4U21BV3ctNUhFeXdEZmdwTzEyUEhZV1ZCMldCbFhQUHZ5WGlVNW1kQWtwWnBjckNSNGRQRXI1Z2M?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
      "pub": "Thu, 10 Dec 2026 18:42:33 GMT"
+    },
+    {
+     "title": "Dallas Cowboys Deemed Logical Landing Spot For Super Bowl-Winning Head Coach",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnhYVjBDSVlSOHZPRmlWWm1IWGt0SmpmYjRVTFp4T2FNdEU3TU0xVWtsOTFMWXBHS1JocUF3dURBSm52ZDNqMVhvdGV6bnU0bnRhRXdTa2lKNzRJWTNQak5xZlhHQVR5MjhRYjhuMmpiN3BPNWVSLVh2aldZTGpBWHVqaWNfTlRXMV9uc3Zfc0J2ckFzMkVyajBJT1NDdw?oc=5",
+     "source": "Sports Illustrated",
+     "pub": "Thu, 10 Dec 2026 17:10:41 GMT"
+    },
+    {
+     "title": "Mike Pettine opens up about future, Cowboys defense lacking improvement in 2026",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjJMb3U0LWVPT2ZrVVNLR0NURklsVm5kUzU1X1FlNmdBeHhZZ1UzXzk3MGlnYWYyMEd1UmF4c2xKWW5waXc3Y2JSVEctN2VvUGJfSlhfNkFKNUdNNFhRdVZJaGxXRWJ1MXpReGdTdDF2ZW1zdlFjQVo2RjBfR3kwQ1FWVVVVOFBmd2s0NV9JQ0hSQkRSUm5JN0FiOUxhR0txTW1oVDRPLTFLMmhkRC11aG1jaw?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "pub": "Wed, 09 Dec 2026 08:00:00 GMT"
     }
    ],
    "fti_count": 2
@@ -345,8 +382,8 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 15,
-     "index": 25,
+     "mentions": 16,
+     "index": 30,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -358,10 +395,10 @@
     "green",
     "lafleur",
     "matt",
-    "comeback",
     "loss",
     "watch",
-    "roster"
+    "roster",
+    "comeback"
    ],
    "headline_count": 100,
    "headlines": [
@@ -372,16 +409,16 @@
      "pub": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
-     "title": "Buffalo Bills vs. Green Bay Packers | Where to watch, stream and listen | SNF Week 14",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3hpX0V5bkJYV0x2dEVwRnFoVmF2OHF0RmhJTm8xQzFwWGRmQUZmMzNUR251UkEzVy1sZ0dkVE05MW8wVlpXVHdtYVVvZTREN204N2lMcW9yUU9yTFBSY2Rpd0tfMU9nZDV4YXhjbFZuRWI5NVVhNU8xMzNLRWc3T0dDQWx4TjJienBiaU5qV25tVDdXYWR0cUVKUm9iUzdWNHVTNE4tU2M1RmVzZmg5WHNnMA?oc=5",
-     "source": "Buffalo Bills",
-     "pub": "Sun, 13 Dec 2026 08:00:00 GMT"
-    },
-    {
      "title": "The Green Bay Packers might be just what the doctor ordered for ailing Bills",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXpsMWhnRnEzY0h6MDIyWjZ5RlhKNGgxWHoyd3JCREg3UFFieEhoU056cVBZUThEZ0JjTkNQajB2bjdFVU43SE13Wkt2enVMQS1XWl8wajRQTC1YYmRuN1JKOHNWZDdEX3RTbjNQOEdSQkY4VHp3ZWVUWVlsclJCQVhRZ2hMTTVzRDlGcDJuYWpaNUFsZFM0REZpcjlwekZqenQ4OG8xSzE0Z1FQb1hmazFaNDFMOUoycEhpTzRwWU9uSVdaOFVz?oc=5",
      "source": "Buffalo Rumblings",
      "pub": "Fri, 11 Dec 2026 18:30:00 GMT"
+    },
+    {
+     "title": "Buffalo Bills vs. Green Bay Packers | Where to watch, stream and listen | SNF Week 14",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3hpX0V5bkJYV0x2dEVwRnFoVmF2OHF0RmhJTm8xQzFwWGRmQUZmMzNUR251UkEzVy1sZ0dkVE05MW8wVlpXVHdtYVVvZTREN204N2lMcW9yUU9yTFBSY2Rpd0tfMU9nZDV4YXhjbFZuRWI5NVVhNU8xMzNLRWc3T0dDQWx4TjJienBiaU5qV25tVDdXYWR0cUVKUm9iUzdWNHVTNE4tU2M1RmVzZmg5WHNnMA?oc=5",
+     "source": "Buffalo Bills",
+     "pub": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
      "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
@@ -411,7 +448,7 @@
    "gaps": [
     {
      "name": "kyle whittingham",
-     "mentions": 5,
+     "mentions": 4,
      "index": 8,
      "status": "trending",
      "gap": true,
@@ -425,9 +462,9 @@
     "jake",
     "football",
     "coach",
+    "head",
     "wake",
-    "forest",
-    "head"
+    "forest"
    ],
    "headline_count": 100,
    "headlines": [
@@ -456,10 +493,10 @@
      "pub": "Fri, 11 Dec 2026 14:17:34 GMT"
     },
     {
-     "title": "\u201cMost Corrupt Program Ever\u201d: Dan Dakich Rips into Michigan as Wolverines Express Disappointment Over Wake Forest\u2019s Jake Dickert Decision",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZl9YWVoyY2NweVFtMnF1bTI4TWFqMUprNXZEcmNhdHhCam9NSnk1RTU4NVd3aGlBdzFEV2I5QnNqQ29zbGpDYUVwcFM4ZkRpUmxualhsZWxRb01nWmtQN0N0QXRVTm1GREg0V1YwMlFSU0NOSnRNUUM3TDB0bkNJNkhBLUxUNmNzamZGc3AxT1VQbUc1WENiQ2NpVQ?oc=5",
-     "source": "Yahoo Sports",
-     "pub": "Sun, 13 Dec 2026 00:42:00 GMT"
+     "title": "Michigan hires Jake Dickert: Wolverines poach CFP-bound Wake Forest coach to replace Kyle Whittingham",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXh5YXpyZ0tQRFAtRXExRVJSODFQcDJVSUNJZ3lzeENCODdoaDBBeHlOcjgtdlYyR0dWSE1JTnViNGxhTGg5TWVCVWJDLVdsMTY1TUZ2UzVTd0RSMFhXR19lTnJSbXY0dnZLd3l3aE9Hc2EzNmNreTk2UG5KaTFtdWhvRjQ0QkpsRjNqZ256Wk9SZ0NaMmFxYWFoSVlKY0RoY3RhSlNvQ0d4TWJGVHBwZDVpZWU?oc=5",
+     "source": "CBS Sports",
+     "pub": "Fri, 11 Dec 2026 14:23:00 GMT"
     }
    ],
    "fti_count": 4
@@ -799,6 +836,16 @@
  ],
  "moments": [
   {
+   "title": "Shedeur Sanders named AFC Offensive Player of the Week",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYk1CQXFyVjVSX1o1MVRmaVByd3ZqR1dwaVVKUi1BQzc0LUhGZ0FReHpvazJHLWlDaGVGQ0dIcW8xeFZVNlpLOGkwd0o4NEFOLURyVklFV09MN0hOdTc0WDBqanN4X3RjUklfRkd3ZVN5R2J0UjhXVmVkT2tzRUdXU0JwSEhqQ3hBTTV1WVZlZ3dDRnNfOXc?oc=5",
+   "source": "Cleveland Browns",
+   "pub": "Wed, 09 Dec 2026 08:00:00 GMT",
+   "collection": "cleveland-browns",
+   "entities": [
+    "shedeur sanders"
+   ]
+  },
+  {
    "title": "With Shedeur Sanders, hope is alive and well for Cleveland Browns",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFFTWnY0UW5tQ0JmZmtTNWVrOW5JdENoc25VWHUtdHd6TEtTRTBWWHlOT1FucVQ3ZDhCWmJkOVFLd3FibnpQWnpBckhjcGREU0h6cUpseUtYSmpnRGVNSXUzb3hjNjZoNGlwSHg5cndUckprZlpRUHdUU3AtcVF0MHFxcFpjX1E?oc=5",
    "source": "Andscape",
@@ -836,16 +883,6 @@
    "collection": "cleveland-browns",
    "entities": [
     "todd monken"
-   ]
-  },
-  {
-   "title": "Shedeur Sanders named AFC Offensive Player of the Week",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYk1CQXFyVjVSX1o1MVRmaVByd3ZqR1dwaVVKUi1BQzc0LUhGZ0FReHpvazJHLWlDaGVGQ0dIcW8xeFZVNlpLOGkwd0o4NEFOLURyVklFV09MN0hOdTc0WDBqanN4X3RjUklfRkd3ZVN5R2J0UjhXVmVkT2tzRUdXU0JwSEhqQ3hBTTV1WVZlZ3dDRnNfOXc?oc=5",
-   "source": "Cleveland Browns",
-   "pub": "Wed, 09 Dec 2026 19:38:39 GMT",
-   "collection": "cleveland-browns",
-   "entities": [
-    "shedeur sanders"
    ]
   },
   {
