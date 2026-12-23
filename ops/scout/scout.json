@@ -2,24 +2,24 @@
  "generated": "2026-12-23",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 32,
+ "peak_mentions": 36,
  "stats": {
   "products": 97,
   "collections": 4,
   "images": 467,
   "avg_price": 23.83,
   "hot": 11,
-  "throwback": 1,
-  "steady": 85,
-  "gaps": 3,
-  "moments": 7,
+  "throwback": 0,
+  "steady": 86,
+  "gaps": 4,
+  "moments": 6,
   "tracked_names": 18,
   "dead_campaigns": 66
  },
  "fti_rows": [
   {
    "name": "bryce underwood",
-   "mentions": 32,
+   "mentions": 36,
    "index": 100,
    "status": "trending",
    "gap": false,
@@ -28,17 +28,26 @@
   },
   {
    "name": "shedeur sanders",
-   "mentions": 26,
-   "index": 81,
+   "mentions": 24,
+   "index": 67,
    "status": "trending",
    "gap": false,
    "shoppable": true,
    "collection": "cleveland-browns"
   },
   {
+   "name": "micah parsons",
+   "mentions": 14,
+   "index": 39,
+   "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "green-bay-packers"
+  },
+  {
    "name": "dak prescott",
    "mentions": 13,
-   "index": 41,
+   "index": 36,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -46,39 +55,39 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 12,
-   "index": 38,
+   "mentions": 11,
+   "index": 31,
    "status": "trending",
    "gap": true,
    "shoppable": false,
-   "collection": "green-bay-packers"
-  },
-  {
-   "name": "micah parsons",
-   "mentions": 12,
-   "index": 38,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "green-bay-packers"
-  },
-  {
-   "name": "jordan love",
-   "mentions": 5,
-   "index": 16,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
    "collection": "green-bay-packers"
   },
   {
    "name": "ceedee lamb",
    "mentions": 4,
-   "index": 12,
+   "index": 11,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
+  },
+  {
+   "name": "jordan love",
+   "mentions": 3,
+   "index": 8,
+   "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "green-bay-packers"
+  },
+  {
+   "name": "josh jacobs",
+   "mentions": 3,
+   "index": 8,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "green-bay-packers"
   },
   {
    "name": "deshaun watson",
@@ -90,9 +99,18 @@
    "collection": "cleveland-browns"
   },
   {
+   "name": "denzel ward",
+   "mentions": 1,
+   "index": 3,
+   "status": "steady",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "kyle whittingham",
-   "mentions": 2,
-   "index": 6,
+   "mentions": 1,
+   "index": 3,
    "status": "steady",
    "gap": false,
    "shoppable": false,
@@ -100,29 +118,11 @@
   },
   {
    "name": "todd monken",
-   "mentions": 2,
-   "index": 6,
-   "status": "steady",
-   "gap": false,
-   "shoppable": false,
-   "collection": "cleveland-browns"
-  },
-  {
-   "name": "josh jacobs",
    "mentions": 1,
    "index": 3,
    "status": "steady",
    "gap": false,
    "shoppable": false,
-   "collection": "green-bay-packers"
-  },
-  {
-   "name": "denzel ward",
-   "mentions": 0,
-   "index": 0,
-   "status": "quiet",
-   "gap": false,
-   "shoppable": true,
    "collection": "cleveland-browns"
   },
   {
@@ -184,7 +184,7 @@
   {
    "name": "dak prescott",
    "mentions": 13,
-   "index": 41,
+   "index": 36,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -192,8 +192,8 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 12,
-   "index": 38,
+   "mentions": 11,
+   "index": 31,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -202,11 +202,20 @@
   {
    "name": "ceedee lamb",
    "mentions": 4,
-   "index": 12,
+   "index": 11,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
+  },
+  {
+   "name": "josh jacobs",
+   "mentions": 3,
+   "index": 8,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "green-bay-packers"
   }
  ],
  "collections": [
@@ -219,17 +228,17 @@
    "products": 33,
    "avg_price": 23.3,
    "hot": 0,
-   "throwback": 1,
+   "throwback": 0,
    "gaps": [],
    "top_terms": [
     "browns",
     "cleveland",
-    "york",
     "shedeur",
     "sanders",
     "playoff",
-    "injury",
-    "watch"
+    "york",
+    "watch",
+    "stadium"
    ],
    "headline_count": 100,
    "headlines": [
@@ -246,22 +255,22 @@
      "pub": "Mon, 14 Dec 2026 08:00:00 GMT"
     },
     {
-     "title": "Shedeur Sanders and the Cleveland Browns Are Soaring. Really.",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdm5DekxJN1FrSmM0Y3FaaVJFUTg2Z3dqNTZNcTRILXhPdXZHOE9vR2puME8tM28zQ3Z5Szd0NXN1U3FhSndMSEREeW52S0hxdzlNRWZiOHlkdGJtOXdRX3FrZnptOXVVVXZLVDRRTVJvZTQtdHhxejFGX3Vta3p0UnFWWQ?oc=5",
-     "source": "WSJ",
-     "pub": "Mon, 14 Dec 2026 08:00:00 GMT"
-    },
-    {
      "title": "Todd Monken doesn't want Cleveland Browns players to be like Patrick Star",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNW1tbFlTaFZCWEhpeVQtZWpqWnFFNjRqazhEWm9zXzhQdmNrdzZuamlYOXR3aGIxTzJrT2VLOWZsSDNYWVVZd0t0aEFQRjRSY214TGczcmFCaXllR0RwbEl1TlcwUGtkbTFfYTc1ZnozUkNZUVJZN2ZmYUo1Z1VDeW5FdW9kUXdJRU1V?oc=5",
      "source": "ESPN",
      "pub": "Wed, 16 Dec 2026 20:31:00 GMT"
     },
     {
-     "title": "Cleveland Browns practice squad roster raided by future opponent",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGRLYVhVc2xtWjl3RXlmdU5KZWRZeTZyVy03cEVTUFhPUUtNMWhKZjF6dWVaS0x2Skx0d09vV3hNY2J5WmZJb3JkSDI0MlAtMG9Ca3ZaUzNSdXJaTi1ZcFdoM1ZodlVxWTVqUHNNbU1BbGRjZFkzV21mZ3pWalNjSTRNd2ZVSEU2Q3JpTE4zcUhlVFE3dUE?oc=5",
-     "source": "Yahoo Sports",
-     "pub": "Tue, 22 Dec 2026 17:52:00 GMT"
+     "title": "Shedeur Sanders and the Cleveland Browns Are Soaring. Really.",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdm5DekxJN1FrSmM0Y3FaaVJFUTg2Z3dqNTZNcTRILXhPdXZHOE9vR2puME8tM28zQ3Z5Szd0NXN1U3FhSndMSEREeW52S0hxdzlNRWZiOHlkdGJtOXdRX3FrZnptOXVVVXZLVDRRTVJvZTQtdHhxejFGX3Vta3p0UnFWWQ?oc=5",
+     "source": "WSJ",
+     "pub": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+     "title": "Cleveland Browns News and Rumors 12/22/26: Road Work",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUNLQmxLbjBpdHcybTltTVk3T2lKQ05pVkZZbDNXOEFzUWFodVp5TmpWMUhCOGdoOXh5S3dLR1BqNmNXUVZsNWZxU3NSd0t6T3czQUZFYUM4T0xCdm52UThEd3Y1amJzR0FobjlGSHM0QkxHbkxES2lEN1ZhcDlJLWdPakhzbHh3WEU0d3VR?oc=5",
+     "source": "Cleveland 19 News",
+     "pub": "Tue, 22 Dec 2026 13:49:00 GMT"
     }
    ],
    "fti_count": 7
@@ -280,7 +289,7 @@
     {
      "name": "dak prescott",
      "mentions": 13,
-     "index": 41,
+     "index": 36,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -289,7 +298,7 @@
     {
      "name": "ceedee lamb",
      "mentions": 4,
-     "index": 12,
+     "index": 11,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -300,11 +309,11 @@
     "cowboys",
     "dallas",
     "jones",
-    "playoff",
     "schottenheimer",
-    "pickens",
     "brian",
-    "george"
+    "playoff",
+    "pickens",
+    "jerry"
    ],
    "headline_count": 100,
    "headlines": [
@@ -333,10 +342,10 @@
      "pub": "Mon, 14 Dec 2026 08:00:00 GMT"
     },
     {
-     "title": "Brian Schottenheimer on Cowboys' bye week discussions, potential personnel changes",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHVNRzlxcFhSTHhBbU12WEhNV1RmaG1NMjZqWnpZdDNoWjMyYTRPYXpUUDRqTkliSUJaX1ZTWGl3ekhBQjFJYURfbHlhdzdCbzVNV3ZQS21lNUh4NGU5VEZnNy1RYXZ0dlgtYUVyblBNcWJna2Y4UXg1b3VlbWtaZnBNM2lIaFlkcU1VN0pqRUc1anZPcUZ4UUlCU1dRWU9JTDJGa1ExRVdvaF9sR2hnamlGWEV5dw?oc=5",
+     "title": "Eatman: Stop if you\u2019ve \u2018third\u2019 this story before",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSElFVVJ3c1FiNklkR1RKTVNXcXJNLXVTbFRRZTRPaWRUMTJJUUh0SEZPd1JCUlllVEJxQU5ITjNxaEYweC1XLVNQZlZCV0loZlN6Vm1wc0hRTWROYWVtZ2dVc0MwR1RXQmoxeHFjVVMwblpvT0xHVzI5WHg1TlJtdEdZbmtKakk?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Mon, 14 Dec 2026 08:00:00 GMT"
+     "pub": "Mon, 21 Dec 2026 03:11:59 GMT"
     }
    ],
    "fti_count": 2
@@ -354,8 +363,17 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 12,
-     "index": 38,
+     "mentions": 11,
+     "index": 31,
+     "status": "trending",
+     "gap": true,
+     "shoppable": false,
+     "collection": "green-bay-packers"
+    },
+    {
+     "name": "josh jacobs",
+     "mentions": 3,
+     "index": 8,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -365,12 +383,12 @@
    "top_terms": [
     "packers",
     "green",
+    "miami",
     "matt",
     "lafleur",
-    "miami",
     "christmas",
-    "watch",
-    "playoff"
+    "playoff",
+    "micah"
    ],
    "headline_count": 100,
    "headlines": [
@@ -399,10 +417,10 @@
      "pub": "Sun, 20 Dec 2026 16:50:08 GMT"
     },
     {
-     "title": "Packers.com, the official website of the Green Bay Packers",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mbHlNeVNwaUxsNUozcnlyM0ZKSkRFeDctQmlrZGhKd185RG5xNDBkQ1d0c3l5QmFOYXpuZ2s2a25naTNFdXdWUjRESEVQZlVMaXBOSUwwdmVpYXZoRk1CQWtLRzc4cWIyVUFOSHIwV3JFd3l4d2VRTA?oc=5",
+     "title": "Inbox: Win and find out",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvLV9FOTNzVnpUOFZKLVRISDRLNHNJb2pYVld6cktoejhjcWY1cDZ2a3FLY3JZUUFtM1FmTTZGYXM3TTV6Tl9aUHBzd3ZiOGdZTDhidExPbWhXRTlSTS1VT2p0WWRPeHktSE9VdmRVYkE?oc=5",
      "source": "Green Bay Packers \u2013 packers.com",
-     "pub": "Tue, 15 Dec 2026 15:05:23 GMT"
+     "pub": "Thu, 17 Dec 2026 14:33:43 GMT"
     }
    ],
    "fti_count": 5
@@ -431,22 +449,16 @@
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Jay Hill close to hiring former Michigan assistants at Cincinnati",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdWN0TGMxcThYNmpGQm1ManZabTMydHBWYXVCT2JCR29HeXJ2TE1GUmlTaTVVaEZXcG1uNHY0azVLdHNPdV8xLWRPYjFlTVp5eFQzZGp4dmUxV3h6aTh2QS1GS1paSTV1M2wza2E4dkZmbWFScmh2ZUltVmxGN2FEX0pTMElTNDFpZFBOVDVmZmRSejBUVGRaQW0temZ5ZXRpdlRHbE5oRm00VHFYR2J6MXVMRlJfWXA0dE80cNIB0AFBVV95cUxPcC0wSms5UTlRbnpqX0hPWUxSUzBsR0tHSG92dllybWtvU0t5akp0NmlPZm5TZHNLYlFzR2ZESHAwdVM3NnVEWkZLRW5LQ2tPSlIzQ3JsQVJkNDY4OFJmYlhBMUtEVS1HOUp1RTl6dmxjR2thdmxhY294bldzcDN1MFVZdzNsaWo3TnlZQXFCV3FPaG1uLWNrdUxTV2Z0NzVCQkQydllhREoxM0hDak5sNGk0Q0RSckFXOGZsMG5PSXdfV2M1eXFDVnV6QXhiQlNt?oc=5",
-     "source": "MLive.com",
-     "pub": "Mon, 14 Dec 2026 13:21:00 GMT"
-    },
-    {
      "title": "Michigan Football Seniors Whose Returns Would Change the 2027 Roster",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTRPMVpLNGFhazNfS0l4YkdWS1AxOTJydU5KQXlMVDdWR2NiaV9FTGFITVFxVXlRdE5Ydnk0bzR6eWVFbFRiVDhDQTE3OFB4ZkowV2Z6V1N4SE1CNnZHYXRtbWNGVm1TUTM5VHZscGlfbnNCQXRzLUEyanlDWWFLWW9HVndFaUpUaENsM3ZtLWpyUFZQdDJNQ0N0Rk5sWjFRdWpkSlVkb1dkYWh6dzJDUnhoUQ?oc=5",
      "source": "Sports Illustrated",
      "pub": "Mon, 14 Dec 2026 17:00:00 GMT"
     },
     {
-     "title": "Michigan football schedule for 2027",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVhtcDQ5dXVhaGx0bmRPN0NBNWcydTZQTEh4dVE4UHlQSzFMNkJMTDFBdUJjSy03cUxCYU80c3BWVTEtbm15Z2FZa200R0JkTHRsMUpSZDBWb2dkTHBsS3RremFHX2xiYkxRODBvRXJ5UGc3YXVHSjJZZmJ2MlZ5VGp2akFURXBvUHhqaURRdjZCdUl5dkhwWkVqM3RKRVJxdjRJV19kY25Mc0VmaUhCSXVfSEtWa2Z3X0hTRmZvUkF1UzlnUXptMU1CZXdTRUcy?oc=5",
-     "source": "The Detroit News",
-     "pub": "Fri, 18 Dec 2026 01:02:00 GMT"
+     "title": "Ron Bellamy leaving Michigan for another Big Ten school",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdndvNWg0MnFkb29waXJteEFudGN0cGVOckZzc3JEVW9zeWtRNFREX0h6dUNzTjdyT3N0RFY2MmVHMTMtWmw3ZmdmUWd4aHVpM2NRc2sxcmdxYjM5eHpkcFVQb2d6Y2VRWnM3NmhRVUFudmNuOFFGRUhjTzJIOXg3WmVBWmVzVUFESmVmeWJ6MUFOTVRYd051Q011WUpWbGhJQjlHbXR0dHhZY2pya2ww0gHDAUFVX3lxTFAtTVNZR2FFaDNsZHZtSVQ5QlNQcUxlYjVTYVY5S3FxaTBYa2p0TUxtU1U0aHY0ZFVNMTNPaUp6RW9Od1lpd1JoU1pfQ1NPSEt6ZzNKNFFwSDVfcHJ4S2JRdGI5MGF2WE5DSXl4el9TMlliVzE1MExfX3NQOGFyaGZ1blZQdG91Q2FTaWpwSURzM1g4V3dkcVdIczFKcjhPcDREVDB0SmY1VmE5bFpmR0FMOXdkbVFqR2xEZkdVUVo2T2gwQQ?oc=5",
+     "source": "MLive.com",
+     "pub": "Tue, 15 Dec 2026 08:00:00 GMT"
     },
     {
      "title": "Michigan Wolverines Defender Announces Sudden Transfer Decision",
@@ -455,10 +467,16 @@
      "pub": "Tue, 22 Dec 2026 22:07:05 GMT"
     },
     {
-     "title": "10 Michigan Football players we hope the new coaching staff retains in 2027",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOXzR5Y1k4dXNvbFFmWWhwRDVpbG92bFduVDlDZ2RrOUJ4VlVrMTgwZVdVdzNjY2syb1lZZmN6dmZnVTZ2NnlnYjhqYlRWeDdobTJ4MFVvRkRENl91SkhWZFVGNDhYZVhaOEhpcjFoemxXVHlLZ2tiNUYtMW1LZm1aVEZ6WlEtNk5BR1dyYUM1OGpLZ3VxaGtkUnN2T1ZWeExEMHdVdnVTa1lVZnN0ZWFaVHJFUmhnMU9SZ0pMWXA0aERPU3BheWI1c3NMVUpXLUdXZ1pJbms0QUY4ems?oc=5",
-     "source": "Maize n Brew",
-     "pub": "Mon, 14 Dec 2026 08:00:00 GMT"
+     "title": "Michigan football schedule for 2027",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVhtcDQ5dXVhaGx0bmRPN0NBNWcydTZQTEh4dVE4UHlQSzFMNkJMTDFBdUJjSy03cUxCYU80c3BWVTEtbm15Z2FZa200R0JkTHRsMUpSZDBWb2dkTHBsS3RremFHX2xiYkxRODBvRXJ5UGc3YXVHSjJZZmJ2MlZ5VGp2akFURXBvUHhqaURRdjZCdUl5dkhwWkVqM3RKRVJxdjRJV19kY25Mc0VmaUhCSXVfSEtWa2Z3X0hTRmZvUkF1UzlnUXptMU1CZXdTRUcy?oc=5",
+     "source": "The Detroit News",
+     "pub": "Fri, 18 Dec 2026 01:02:00 GMT"
+    },
+    {
+     "title": "Rob Ezell's arrival plus Bryce Underwood's exit at Michigan football make it seem inevitable that Wake Forest QB Gio Lopez is on his way. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Brett Davis, IMAGN IMAGES via Reuters Connect",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3B3YkMxcWJ3OU1rOWl5ZEpEcEJ0SHY0UmdzR3pwTG9NcE9MSm1Hb241N3JOeTBDdnVrSXlpalFLR0VUZTJ1d2NzQ3RCZm9DOE9LWlVsMHVkc3F1UU5QYjNmRGFIMGwwSnVoUnY3cnBZOVVwUGsyWnhMVkNpM211MFB0TGxMeFVUYmhfRDhaOFlFNHI4eFdISUhpQUR6MFhFRWtlM0dnalNGWExEZldRajFjQXJoV0huOE1obHp4d0pPamE1WE9uOWVsWWVIRl9DNkk0ZW1zSGdTVk85Qnc?oc=5",
+     "source": "Facebook",
+     "pub": "Tue, 22 Dec 2026 12:30:07 GMT"
     }
    ],
    "fti_count": 4
@@ -808,16 +826,6 @@
    ]
   },
   {
-   "title": "Shedeur Sanders and the Cleveland Browns Are Soaring. Really.",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdm5DekxJN1FrSmM0Y3FaaVJFUTg2Z3dqNTZNcTRILXhPdXZHOE9vR2puME8tM28zQ3Z5Szd0NXN1U3FhSndMSEREeW52S0hxdzlNRWZiOHlkdGJtOXdRX3FrZnptOXVVVXZLVDRRTVJvZTQtdHhxejFGX3Vta3p0UnFWWQ?oc=5",
-   "source": "WSJ",
-   "pub": "Mon, 14 Dec 2026 08:00:00 GMT",
-   "collection": "cleveland-browns",
-   "entities": [
-    "shedeur sanders"
-   ]
-  },
-  {
    "title": "Todd Monken doesn't want Cleveland Browns players to be like Patrick Star",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNW1tbFlTaFZCWEhpeVQtZWpqWnFFNjRqazhEWm9zXzhQdmNrdzZuamlYOXR3aGIxTzJrT2VLOWZsSDNYWVVZd0t0aEFQRjRSY214TGczcmFCaXllR0RwbEl1TlcwUGtkbTFfYTc1ZnozUkNZUVJZN2ZmYUo1Z1VDeW5FdW9kUXdJRU1V?oc=5",
    "source": "ESPN",
@@ -828,10 +836,10 @@
    ]
   },
   {
-   "title": "Cleveland Browns running back Raheim Sanders punches ball into end zone with 1-yard run vs. New York Giants",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGhxbjVUMjdKU2JOUGJ4RV9meUtfNU1DZ3puUDVySXJWRzdYWjU2eHFkU0oxS3c1SGtpNDh2cndrNldfY2taTUxUUG16M0szNjVrNGF4Z1dSYlVHUXdUSHZXcWx4Q1plallTc2U2d0RXSUw3V3NoUHdXMjh1NlZuWU1raXdmRzQzcTNMWHNvTndUWEFZMS1wQkl3?oc=5",
-   "source": "NFL.com",
-   "pub": "Sun, 20 Dec 2026 19:08:03 GMT",
+   "title": "Shedeur Sanders and the Cleveland Browns Are Soaring. Really.",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdm5DekxJN1FrSmM0Y3FaaVJFUTg2Z3dqNTZNcTRILXhPdXZHOE9vR2puME8tM28zQ3Z5Szd0NXN1U3FhSndMSEREeW52S0hxdzlNRWZiOHlkdGJtOXdRX3FrZnptOXVVVXZLVDRRTVJvZTQtdHhxejFGX3Vta3p0UnFWWQ?oc=5",
+   "source": "WSJ",
+   "pub": "Mon, 14 Dec 2026 08:00:00 GMT",
    "collection": "cleveland-browns",
    "entities": [
     "shedeur sanders"
