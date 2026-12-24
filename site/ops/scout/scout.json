@@ -12,7 +12,7 @@
   "throwback": 0,
   "steady": 86,
   "gaps": 2,
-  "moments": 4,
+  "moments": 3,
   "tracked_names": 18,
   "dead_campaigns": 66
  },
@@ -28,8 +28,8 @@
   },
   {
    "name": "shedeur sanders",
-   "mentions": 27,
-   "index": 75,
+   "mentions": 26,
+   "index": 72,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -37,8 +37,8 @@
   },
   {
    "name": "micah parsons",
-   "mentions": 16,
-   "index": 44,
+   "mentions": 14,
+   "index": 39,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -46,8 +46,8 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 8,
-   "index": 22,
+   "mentions": 7,
+   "index": 19,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -90,15 +90,6 @@
    "collection": "cleveland-browns"
   },
   {
-   "name": "josh jacobs",
-   "mentions": 2,
-   "index": 6,
-   "status": "steady",
-   "gap": false,
-   "shoppable": false,
-   "collection": "green-bay-packers"
-  },
-  {
    "name": "kyle whittingham",
    "mentions": 2,
    "index": 6,
@@ -106,15 +97,6 @@
    "gap": false,
    "shoppable": false,
    "collection": "michigan"
-  },
-  {
-   "name": "myles garrett",
-   "mentions": 2,
-   "index": 6,
-   "status": "steady",
-   "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
   },
   {
    "name": "todd monken",
@@ -133,6 +115,15 @@
    "gap": false,
    "shoppable": true,
    "collection": "cleveland-browns"
+  },
+  {
+   "name": "josh jacobs",
+   "mentions": 1,
+   "index": 3,
+   "status": "steady",
+   "gap": false,
+   "shoppable": false,
+   "collection": "green-bay-packers"
   },
   {
    "name": "jj mccarthy",
@@ -171,6 +162,15 @@
    "collection": "cleveland-browns"
   },
   {
+   "name": "myles garrett",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "robert tonyan",
    "mentions": 0,
    "index": 0,
@@ -183,8 +183,8 @@
  "gaps": [
   {
    "name": "matt lafleur",
-   "mentions": 8,
-   "index": 22,
+   "mentions": 7,
+   "index": 19,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -216,19 +216,19 @@
     "browns",
     "cleveland",
     "playoff",
-    "sanders",
     "shedeur",
+    "sanders",
     "watch",
-    "york",
-    "stadium"
+    "stadium",
+    "york"
    ],
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Browns announce unofficial depth chart for Week 16 vs. the Ravens",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPakQ4RnJyRjU0cWxCYVNqWUwyZW82djlxWHA2ZjJVQ0Fmd3VmemlCQ2J0ZG05UHVacmtWU253Z0FSM182SG9hdWU3aXQ2Um5yazJfc2UyMGFvQmJmOGtYLUljdlNSY1ZrSWVFamI1MG5hUTlPdmQtdk9EN296R2tmWXo4dGRWSklIczhaTDhkRTZSUWxJS2dxSExUanpnT08zOHV3?oc=5",
+     "title": "Giants 21, Browns 13 | Final Score, Stats & Game Recap",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTZReVU0U1FJZXE1MGM5R1hVVW8wOEtLSUFzSjRwcHQtRG1tVnA5VzRWNUFFSUFieVlVdGw0RWUtNC1Ec3J5SVoxNzl5MENKNS1pQ21sRm9IVnlrdDNaRUJGZHdpVmRBSl9NdVhzR3cta2h0bGlwVjVLeFFlLS1mdjNpNkE5UlNPWFRjSThR?oc=5",
      "source": "Cleveland Browns",
-     "pub": "Tue, 22 Dec 2026 18:46:20 GMT"
+     "pub": "Sun, 20 Dec 2026 21:16:20 GMT"
     },
     {
      "title": "Where the Browns stand in the AFC North and playoff race after the Steelers\u2019 loss to the Jaguars on Monday Night Football",
@@ -284,9 +284,9 @@
     "jones",
     "playoff",
     "schottenheimer",
-    "pickens",
     "brian",
-    "george"
+    "pickens",
+    "jerry"
    ],
    "headline_count": 100,
    "headlines": [
@@ -336,8 +336,8 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 8,
-     "index": 22,
+     "mentions": 7,
+     "index": 19,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -349,18 +349,18 @@
     "green",
     "christmas",
     "chicago",
+    "playoff",
     "injury",
-    "micah",
-    "parsons",
-    "matt"
+    "watch",
+    "micah"
    ],
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Packers beat Dolphins, 28-7",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WM0dQeWY2c2Z3djNJM2oyUGQ0RFloeVFhUGVZT2tZTnhoWldHQUNpOTRBVnhqOC1lUFFLZkxMTWp5MDdLdFlURkxwREEtNG1TWUZTaEI1Y252WWppazdvTDYyRzNVQzZSRmRlZjNiRlAyQmlZ?oc=5",
+     "title": "WR Skyy Moore active for Green Bay | Packers-Dolphins inactives",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmNSanRzc0xQeXNqcUpWVTUtanVzZjBaOVNqNEtjTjg0Z3VJYzZidDBXb2FvZ2k2S2dCbXZQWkdtZ2RCdW5VVWRld1pMcFZFT1AzakZCUmlYaS0xWUJXcS1RSmwxUDZQenBZZ2M4SFBTYnZHSnJJWWZWdmx3ZGNKeQ?oc=5",
      "source": "Green Bay Packers \u2013 packers.com",
-     "pub": "Sun, 20 Dec 2026 22:16:12 GMT"
+     "pub": "Sun, 20 Dec 2026 16:50:08 GMT"
     },
     {
      "title": "Kyle Brandt unpacks Packers-Bears rivalry ahead of Christmas Day matchup",
@@ -369,16 +369,16 @@
      "pub": "Wed, 23 Dec 2026 15:29:31 GMT"
     },
     {
-     "title": "WR Skyy Moore active for Green Bay | Packers-Dolphins inactives",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmNSanRzc0xQeXNqcUpWVTUtanVzZjBaOVNqNEtjTjg0Z3VJYzZidDBXb2FvZ2k2S2dCbXZQWkdtZ2RCdW5VVWRld1pMcFZFT1AzakZCUmlYaS0xWUJXcS1RSmwxUDZQenBZZ2M4SFBTYnZHSnJJWWZWdmx3ZGNKeQ?oc=5",
-     "source": "Green Bay Packers \u2013 packers.com",
-     "pub": "Sun, 20 Dec 2026 16:50:08 GMT"
-    },
-    {
      "title": "Inbox: Win and find out",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvLV9FOTNzVnpUOFZKLVRISDRLNHNJb2pYVld6cktoejhjcWY1cDZ2a3FLY3JZUUFtM1FmTTZGYXM3TTV6Tl9aUHBzd3ZiOGdZTDhidExPbWhXRTlSTS1VT2p0WWRPeHktSE9VdmRVYkE?oc=5",
      "source": "Green Bay Packers \u2013 packers.com",
      "pub": "Thu, 17 Dec 2026 14:33:43 GMT"
+    },
+    {
+     "title": "Packers beat Dolphins, 28-7",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WM0dQeWY2c2Z3djNJM2oyUGQ0RFloeVFhUGVZT2tZTnhoWldHQUNpOTRBVnhqOC1lUFFLZkxMTWp5MDdLdFlURkxwREEtNG1TWUZTaEI1Y252WWppazdvTDYyRzNVQzZSRmRlZjNiRlAyQmlZ?oc=5",
+     "source": "Green Bay Packers \u2013 packers.com",
+     "pub": "Sun, 20 Dec 2026 22:16:12 GMT"
     },
     {
      "title": "Packers.com, the official website of the Green Bay Packers",
@@ -413,10 +413,10 @@
    "headline_count": 100,
    "headlines": [
     {
-     "title": "7 Potential Early Transfer Portal Fits For Michigan Football",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMUtqSFluSDRBR1hPaTN5ZjI5WGFoUkszU3lqbTlPMXF6VG4tYlBsNmpJRnFnS3VDRW9iWS1OSUljczlVN1RXZlJyaFNHSGJfSDNKN19WZXMxbTh2U2ZJYnM4NWh1NFNzeHdfdHNiV1VpQ2c3Y2pDU2Z2X3YxSnJheEt1dlZEZFlGSVNWZzA4YV8wRVFtRlBmRGN2NU5ibVdOV3dTVjhhUUM?oc=5",
+     "title": "Michigan Football 2027 Coaching Staff Tracker: Who's Out & Who's In",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3dqcXlhWTkzeHVxbGFtYTdkSGJmVHI0blF6bExBQU11N1dUbFNXTWZuSW9sT2VrZklMYlNyOG9fRWIwM293d2U1WVFNb3V5UURQbzEwa2ZjdlNsLXEyckhRWkNnTmxHWUdQbmZfMEhDS005aUFKVl9qUFlGYWpFMzBKRW1fc2ZSZmlOWWthaTNFZ1gz?oc=5",
      "source": "Sports Illustrated",
-     "pub": "Wed, 23 Dec 2026 18:00:00 GMT"
+     "pub": "Tue, 15 Dec 2026 08:00:00 GMT"
     },
     {
      "title": "Ron Bellamy leaving Michigan for another Big Ten school",
@@ -431,16 +431,16 @@
      "pub": "Tue, 22 Dec 2026 22:07:05 GMT"
     },
     {
-     "title": "Michigan football schedule for 2027",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVhtcDQ5dXVhaGx0bmRPN0NBNWcydTZQTEh4dVE4UHlQSzFMNkJMTDFBdUJjSy03cUxCYU80c3BWVTEtbm15Z2FZa200R0JkTHRsMUpSZDBWb2dkTHBsS3RremFHX2xiYkxRODBvRXJ5UGc3YXVHSjJZZmJ2MlZ5VGp2akFURXBvUHhqaURRdjZCdUl5dkhwWkVqM3RKRVJxdjRJV19kY25Mc0VmaUhCSXVfSEtWa2Z3X0hTRmZvUkF1UzlnUXptMU1CZXdTRUcy?oc=5",
-     "source": "The Detroit News",
-     "pub": "Fri, 18 Dec 2026 01:02:00 GMT"
-    },
-    {
      "title": "Rob Ezell's arrival plus Bryce Underwood's exit at Michigan football make it seem inevitable that Wake Forest QB Gio Lopez is on his way. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Brett Davis, IMAGN IMAGES via Reuters Connect",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3B3YkMxcWJ3OU1rOWl5ZEpEcEJ0SHY0UmdzR3pwTG9NcE9MSm1Hb241N3JOeTBDdnVrSXlpalFLR0VUZTJ1d2NzQ3RCZm9DOE9LWlVsMHVkc3F1UU5QYjNmRGFIMGwwSnVoUnY3cnBZOVVwUGsyWnhMVkNpM211MFB0TGxMeFVUYmhfRDhaOFlFNHI4eFdISUhpQUR6MFhFRWtlM0dnalNGWExEZldRajFjQXJoV0huOE1obHp4d0pPamE1WE9uOWVsWWVIRl9DNkk0ZW1zSGdTVk85Qnc?oc=5",
      "source": "Facebook",
      "pub": "Tue, 22 Dec 2026 12:30:07 GMT"
+    },
+    {
+     "title": "Recruiting Roundup: Michigan Football signees react to Jake Dickert hire",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXpwZEpTRDJtLTVReFREd0xoX2RGeDVHajZkRnNUTmVYWGdKMkZhZ2xWT1VpZE04WUNDRF9fT3pGRkVNYjYwejRHeHdOeGtRUkVPbDBObmlOWUJ0RlJIYk9CcTNfZXFNRTQ2ejJhbmhteFpINFZuYlM2VjhiWkJyUElEcUFZX1h0cGhHMlBGQThEQk55X3pkdlQxMmVTUl90Yk1ZT2ZjeHVudUlkZ21QV2UyMmw0VlhUbk5GeVRPczlRamRpckg2MDd3a21mZXRiY1ZpTmRMdGhBbkx3Ymdseks3R0NrUXkxZ1hzRXphZElFcHFXS0dJaw?oc=5",
+     "source": "Maize n Brew",
+     "pub": "Tue, 15 Dec 2026 08:00:00 GMT"
     }
    ],
    "fti_count": 4
@@ -787,16 +787,6 @@
    "collection": "cleveland-browns",
    "entities": [
     "todd monken"
-   ]
-  },
-  {
-   "title": "Cleveland Browns' Biggest Playoff Concern Isn't Shedeur Sanders",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOTliWkpYcGY0dVQ2NG9ncHlwVnZtbFloSE5qbmtzVUxiWkczWHFPeXpLbk5KSXpkamwwTDdQRUtES0VkbkMtZzNzTzdCUXgwWlM1eU9XQm9BcHBKYkpYNEpmY2Y2V0tIVGgxRm9EOEdoOExISDNDbkNRM05EcWtFX3VvN3R5N2gxOVZCbS1jcXczMzBuMFVTUUVCMlFvUTRPdjI0YjlVeC1USnNXdnBHMGlMZw?oc=5",
-   "source": "247Sports",
-   "pub": "Tue, 22 Dec 2026 02:27:00 GMT",
-   "collection": "cleveland-browns",
-   "entities": [
-    "shedeur sanders"
    ]
   },
   {
