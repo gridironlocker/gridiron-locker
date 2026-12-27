@@ -348,7 +348,11 @@ if re.search(r'fonts\.(googleapis|gstatic)\.com', allhtml):
         "DNS/TLS on first paint; self-host with font-display:swap")
 
 # ================================================ H5 silently dropped drops
-ld = os.path.join(ROOT, "data", "live_drops.json")
+# live_drops.json lives under marketing/ since the 2026-12-27 migration;
+# the data/ path is the legacy pre-migration copy.
+ld = os.path.join(ROOT, "marketing", "live_drops.json")
+if not os.path.exists(ld):
+    ld = os.path.join(ROOT, "data", "live_drops.json")
 if os.path.exists(ld):
     d = json.load(open(ld, encoding="utf-8"))
     items = d.get("drops") or d.get("items") or []

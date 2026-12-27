@@ -51,6 +51,24 @@ class CommercialBrief(unittest.TestCase):
         self.assertEqual(self.brief["source_registry"]["pinterest_trends"]["status"], "not_connected")
         self.assertEqual(self.brief["source_registry"]["nfl_news"]["status"], "wired")
 
+    def test_top5_are_sellable_with_storefront_urls(self):
+        """CODEX-TASKS.md Task 1: top_5_products_today must be purchasable.
+
+        Before the fix the top 3 were retired sanders-*-special-edition
+        designs scored off the stale crawl, with no published page."""
+        contract = read_json(self.sandbox / "data" / "catalogue-live.json")
+        live = {p["slug"] for p in contract["products"] if p.get("site_published")}
+        for row in self.brief["top_5_products_today"]:
+            self.assertIn(row["slug"], live, row["slug"])
+            self.assertTrue(
+                row["product_url"].startswith("https://gridironlocker.store/shop/"),
+                row["product_url"],
+            )
+            self.assertEqual(row["url"], row["product_url"])
+        gate = self.brief["meta"]["catalogue_gate"]
+        self.assertTrue(gate["live_slugs_validated"])
+        self.assertEqual(gate["rejected_count"], len(gate["rejected"]))
+
     def test_runway_and_experiment_engine_present(self):
         self.assertEqual(len(self.brief["event_runway"]), 4)
         self.assertEqual([row["horizon"] for row in self.brief["event_runway"][0]["horizons"]], ["today", "tomorrow", "3 days", "7 days", "30 days"])

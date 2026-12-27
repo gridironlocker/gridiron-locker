@@ -304,17 +304,58 @@ class PinterestTagConsent(unittest.TestCase):
 
 
 class LiveEngineStorefrontLinks(unittest.TestCase):
-    """marketing/live_engine.py must hand Pinterest / drops the storefront URL,
-    not the supplier campaign URL from the crawl."""
+    """The marketing emitters must hand Pinterest / drops the storefront URL,
+    not the supplier campaign URL from the crawl.
+
+    Since CODEX-TASKS.md Task 1 (2026-12-27) marketing/plan.py is the single
+    planner and stamps each queue row's product_url from the catalogue
+    contract; marketing/live_engine.py is no longer a planner at all - it
+    reads plan.json and emits live_drops.json + pinterest_feed.csv. The
+    invariant under test is unchanged: every emitted link is a
+    gridironlocker.store /shop/<slug>/ URL."""
 
     def test_storefront_url(self):
         sys.path.insert(0, os.path.join(ROOT, "marketing"))
         import live_engine  # noqa: E402  (import is read-only)
         self.assertEqual(live_engine.DOMAIN, build.DOMAIN)
         self.assertEqual(live_engine.storefront_url("the-wall"), f"{build.DOMAIN}/shop/the-wall/")
-        src = open(os.path.join(ROOT, "marketing", "live_engine.py"), encoding="utf-8").read()
-        self.assertIn('"product_url": storefront_url(slug)', src)
-        self.assertNotIn('"product_url": product.get("url"', src)
+
+    def test_pinterest_feed_and_drops_use_storefront_urls(self):
+        sys.path.insert(0, os.path.join(ROOT, "marketing"))
+        import live_engine  # noqa: E402  (import is read-only)
+        design = {
+            "slug": "the-wall",
+            "name": "The Wall",
+            "collection": "cleveland-browns",
+            "collection_label": "Cleveland Browns",
+            "theme": "classic",
+            "price_usd": 21.0,
+            "image_url": "https://example.invalid/the-wall.png",
+            # a supplier URL on the input must never leak into the output
+            "product_url": "https://viralstyle.example/shop/the-wall",
+            "design_text": "THE WALL",
+            "score": 80,
+            "reasons": ["evergreen catalogue fit"],
+            "live_headline": "",
+            "score_breakdown": {"headline_name_bonus": 0},
+            "platforms": {
+                "instagram": {"caption": "ig caption", "hashtags": [], "prompt": ""},
+                "pinterest": {"caption": "pin caption", "hashtags": ["#browns"], "prompt": ""},
+            },
+        }
+        pins = live_engine.build_pinterest_feed([design])
+        self.assertEqual(pins[0]["link"], f"{build.DOMAIN}/shop/the-wall/")
+        drops = live_engine.build_live_drops([design], {})
+        self.assertEqual(drops["drops"][0]["url"], f"{build.DOMAIN}/shop/the-wall/")
+
+    def test_live_engine_is_not_a_planner_anymore(self):
+        with open(os.path.join(ROOT, "marketing", "live_engine.py"), encoding="utf-8") as fh:
+            src = fh.read()
+        self.assertNotIn("def build_plan", src)
+        # the single planner stamps product_url from the catalogue contract
+        with open(os.path.join(ROOT, "marketing", "plan.py"), encoding="utf-8") as fh:
+            plan_src = fh.read()
+        self.assertIn("catalogue-live.json", plan_src)
 
 
 if __name__ == "__main__":

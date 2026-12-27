@@ -196,13 +196,17 @@ jobs:
           # data/catalogue-live.json is the single authoritative list of sellable
           # designs, derived from build.ALL - the merged master catalogue.
           #
-          # It exists because marketing/plan.py and marketing/live_engine.py both
-          # read data/products.json, a STALE 113-slug Viralstyle crawl artefact,
-          # as "the catalogue". The real catalogue is 84 designs after applying
-          # data/delisted.json and data/fulfillment.json's hold list. The result
-          # was 55 of 96 queue rows pointing at designs with no published page,
-          # and three unpurchasable products at the top of commercial-brief.json.
-          # See CODEX-TASKS.md Task 1 and AGENTS.md section 5.
+          # It exists because the marketing planners used to read
+          # data/products.json, a STALE 113-slug Viralstyle crawl artefact, as
+          # "the catalogue" - which put 55 of 96 queue rows on designs with no
+          # published page and three unpurchasable products at the top of
+          # commercial-brief.json. Fixed 2026-12-27 (CODEX-TASKS.md Task 1):
+          # marketing/plan.py is now the single planner and scores ONLY this
+          # contract; marketing/live_engine.py no longer plans at all, it
+          # reads plan.json and emits live_drops.json + pinterest_feed.csv
+          # (validating every slug against this contract, one-cycle lag:
+          # the marketing block above reads the contract committed by the
+          # previous refresh). See AGENTS.md section 5.
           #
           # Run here - after the rebuild and its sanity gate, before the test
           # suite - so the committed contract always matches the committed site,

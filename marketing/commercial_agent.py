@@ -8,8 +8,8 @@ an inspectable decision brief, and labels every unavailable signal so a future
 connector can be added without pretending it already exists.
 
 Inputs:
-  data/trends.json, src/collections_data.py, marketing/plan.json,
-  marketing/performance-memory.json (optional)
+  data/trends.json, data/catalogue-live.json, src/collections_data.py,
+  marketing/plan.json, marketing/performance-memory.json (optional)
 
 Output:
   marketing/commercial-brief.json
@@ -376,6 +376,11 @@ def top_opportunities(plan: dict[str, Any], trends: dict[str, Any]) -> list[dict
         rows.append({
             "product": item.get("name"),
             "slug": item.get("slug"),
+            # The storefront product page (from the catalogue contract via
+            # plan.py), never a supplier campaign URL: the brief's top 5 must
+            # be purchasable designs a reader can actually open.
+            "product_url": item.get("product_url", ""),
+            "url": item.get("product_url", ""),
             "team": item.get("collection_label"),
             "trend": trend["signal"],
             "trend_stage": trend["stage"],
@@ -470,12 +475,52 @@ def funnel_diagnostics() -> dict[str, Any]:
     }
 
 
+CATALOGUE_PATH = ROOT / "data" / "catalogue-live.json"
+
+
+def load_live_slugs() -> set[str] | None:
+    """Sellable slugs from the storefront contract, or None when unavailable.
+
+    plan.py already scores only contract slugs; filtering again here is
+    defence in depth so a stale plan.json can never put an unpublished
+    design into top_5_products_today unreported.
+    """
+    contract = read_json(CATALOGUE_PATH, {})
+    if not contract.get("products"):
+        return None
+    return {
+        p["slug"]
+        for p in contract["products"]
+        if p.get("slug") and p.get("site_published")
+    }
+
+
 def main() -> None:
     plan = read_json(PLAN_PATH, {})
     trends = read_json(TRENDS_PATH, {})
     memory = read_json(MEMORY_PATH, {"schema_version": 1, "learnings": [], "observations": []})
     if not plan.get("queue"):
         raise SystemExit("marketing/plan.json is missing or has no queue; run python3 marketing/plan.py first")
+
+    rejected: list[dict[str, Any]] = []
+    live_slugs = load_live_slugs()
+    if live_slugs is not None:
+        kept = []
+        for item in plan.get("queue", []):
+            if item.get("slug") in live_slugs:
+                kept.append(item)
+            else:
+                rejected.append({
+                    "slug": item.get("slug"),
+                    "reason": "absent from data/catalogue-live.json "
+                              "(no published storefront page)",
+                })
+        if rejected:
+            print(
+                f"catalogue gate: rejected {len(rejected)} queue row(s) with no "
+                f"published page: {', '.join(str(r['slug']) for r in rejected)}"
+            )
+        plan = {**plan, "queue": kept}
 
     opportunities = top_opportunities(plan, trends)
     brief = {
@@ -486,7 +531,12 @@ def main() -> None:
             "role_name": ROLE_NAME,
             "human_approval_required": True,
             "auto_publish": False,
-            "inputs": ["marketing/plan.json", "data/trends.json", "src/collections_data.py:SEASON", "marketing/performance-memory.json"],
+            "inputs": ["marketing/plan.json", "data/catalogue-live.json", "data/trends.json", "src/collections_data.py:SEASON", "marketing/performance-memory.json"],
+            "catalogue_gate": {
+                "live_slugs_validated": live_slugs is not None,
+                "rejected_count": len(rejected),
+                "rejected": rejected,
+            },
         },
         "mission": "Find the football moment a fan wants to wear, match it to an existing product, adapt the creative to the platform, and prove attention became profitable action.",
         "operating_loop": ["NFL events", "trend detection", "fan sentiment", "search demand", "design/product match", "commercial opportunity score", "creative angle", "platform adaptation", "human approval", "traffic", "sales", "performance data", "learning"],

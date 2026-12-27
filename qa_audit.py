@@ -227,12 +227,21 @@ for path, d in DOCS.items():
     # signal that kept these URLs stuck under Search Console's "Alternate page
     # with proper canonical tag". So a missing canonical is only a defect on an
     # INDEXABLE page; a stub that still canonicalises away is the new defect.
+    # The same noindex logic covers the other two intentional cases: /search/
+    # (noindex since 2026-11-09 - also out of the sitemap, so a canonical
+    # would contradict itself) and /404.html. Both carry noindex,follow and
+    # no canonical BY DESIGN; flagging them here was the audit contradicting
+    # its own rule above, which is fixed by actually checking `indexable`.
     expect = DOMAIN + path
     is_stub = "data-gl-redirect" in d["text"]
     if is_stub:
         if d["canonical"] and d["canonical"] != expect:
             issue("seo-canonical",
                   f"{path}: redirect stub must not canonicalise away: {d['canonical']}")
+    elif not indexable:
+        if d["canonical"] and d["canonical"] != expect:
+            issue("seo-canonical",
+                  f"{path}: noindex page canonicalises elsewhere: {d['canonical']}")
     elif not d["canonical"]:
         issue("seo-canonical", f"{path}: no canonical")
     elif d["canonical"] != expect:

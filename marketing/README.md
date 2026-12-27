@@ -11,21 +11,25 @@ creative at the licensing gate.
 
 ## Separation contract
 
-- `plan.py` reads `data/products.json`, `data/facts.json`, `data/order.json`, `data/trends.json`, and `SEASON` from `src/collections_data.py`.
-- `plan.py` writes one generated file: `marketing/plan.json`.
-- `commercial_agent.py` reads the plan and writes one generated file: `marketing/commercial-brief.json`.
+- `plan.py` is the **single planner** (delivered 2026-12-27, CODEX-TASKS.md Task 1). It reads the sellable catalogue from **`data/catalogue-live.json`** — the contract the storefront publishes from `build.ALL` — plus per-design copy merged from `data/facts.json` under `src/catalog.py`, `data/trends.json`, `data/people.json`, and `SEASON` from `src/collections_data.py`. It never reads `data/products.json` / `data/products_live.json` (stale crawl artefacts, not catalogues) or `data/order.json`. If the contract is missing it fails loudly rather than falling back to a crawl. Platform captions come from `copy_vault.py`.
+- `plan.py` writes one generated file: `marketing/plan.json` — exactly one queue row per sellable design, each with its absolute gridironlocker.store product URL.
+- `live_engine.py` is **not a planner** (its former second `build_plan()` was deleted). It reads `marketing/plan.json`, validates every slug against `data/catalogue-live.json`, and writes `marketing/live_drops.json` (the `/drops/` page data — the storefront build reads it from here) and `marketing/pinterest_feed.csv`. Rows that fail validation are reported in `live_drops.json` under `discarded` (count + slugs + reason), never silently dropped.
+- `commercial_agent.py` reads the plan + `data/catalogue-live.json` and writes one generated file: `marketing/commercial-brief.json`. Rejected queue rows are reported under `meta.catalogue_gate`.
+- `three_day_pulse.py` reads the plan + social signals, validates every candidate row against `data/catalogue-live.json`, and reports rejects under `meta.catalogue_gate` (Task 2). It writes `marketing/three-day-pulse.json`.
+- Marketing scripts write **only under `marketing/`** — never `data/`, never `site/`. The one-directional exception runs the other way: the storefront writes `data/catalogue-live.json` and marketing reads it.
 - `performance-memory.json` is a human-maintained input, not an automatically invented analytics feed.
-- Neither marketing script imports the website generator or writes anything under `site/`.
+- Neither marketing script imports the website generator (`src/build.py`) or writes anything under `site/`.
 - GitHub Pages publishes the storefront in `site/` and the marketing planner at `/marketing/dashboard.html`.
 - Scene prompts describe only mood, light, texture, composition, and environment. They do not request logos, team marks, player likenesses, or recognizable people.
 
 ## Run it
 
-From the repository root:
+From the repository root, in this order:
 
 ```bash
 python3 marketing/social_watch.py
-python3 marketing/plan.py
+python3 marketing/plan.py            # the single planner (from catalogue-live.json)
+python3 marketing/live_engine.py     # drops + Pinterest feed from plan.json
 python3 marketing/commercial_agent.py
 python3 marketing/three_day_pulse.py
 python3 marketing/publisher.py       # dry-run by default
@@ -39,7 +43,7 @@ Google Search/Trends, Pinterest Trends, competitor feeds, analytics, orders,
 and POD cost data as unavailable until real connectors are added; it never
 fabricates those signals.
 
-The script validates the ordered catalogue and regenerates `marketing/plan.json` with every live design. It has no third-party Python dependencies.
+`plan.py` validates the catalogue contract and regenerates `marketing/plan.json` with every sellable design (one queue row per contract slug with `site_published=true`). In `refresh.yml` it reads the contract committed by the *previous* refresh — the rebuild later in the same run republishes it — so a design captured by this run's crawl becomes promotable next run. It has no third-party Python dependencies.
 
 To view the dashboard locally, serve the folder so the browser can fetch its sibling JSON file:
 
@@ -131,3 +135,24 @@ The generated JSON contains:
 - `compliance` — licensing status and the social-blocked / social-safe design counts.
 
 Run the generator again after refreshing the four data snapshots or the season context. The output stays inside `marketing/` so planning updates cannot change the deployable storefront.
+
+## feed.xml spec for Arena (CODEX-TASKS.md Task 4, Codex half)
+
+`site/feed.xml` is emitted by `src/build.py` (Arena's file). Today it carries
+a single collection-level item, so every WebSub ping announces "a collection
+changed". What it should carry instead, per design, in this order:
+
+1. **The day's drops first** — the slugs in `marketing/live_drops.json`
+   (already headline-scored), in drops order. These are the designs the
+   Fan Trend Index is actively pushing today.
+2. **Then the top of the plan queue** — `marketing/plan.json` queue order
+   (score, then raw score), skipping slugs already listed as drops, capped
+   at ~20 items total so the feed stays a "what's hot" signal, not a sitemap.
+
+Per item: `<title>` = design name; `<link>` = the storefront
+`https://gridironlocker.store/shop/<slug>/` URL; `<pubDate>` = the drops/plan
+`generated` date; `<description>` = one fan-made, independent-framing line
+(design art + garment, no team/player likeness claims); `<enclosure>` =
+the design's front image. Never include a slug absent from
+`data/catalogue-live.json`, and never a supplier URL. Arena: implementing
+this in `src/build.py` against this spec is the Arena half of Task 4.

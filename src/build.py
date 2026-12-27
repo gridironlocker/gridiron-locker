@@ -33,6 +33,24 @@ def read_json(*parts):
         return json.load(fh)
 
 
+def read_live_drops():
+    """The marketing drops artefact, from its marketing/-owned home.
+
+    marketing/live_drops.json is written by marketing/live_engine.py (the
+    2026-12-27 migration moved it out of data/ so marketing never writes to
+    data/ - AGENTS.md sections 3.2/4.2). The legacy data/ path is a fallback
+    for checkouts that still carry the old copy. Per section 3.4 a missing
+    artefact degrades /drops/ to empty rather than failing the build, so
+    this returns {} when neither file can be read.
+    """
+    for parts in (("marketing", "live_drops.json"), ("data", "live_drops.json")):
+        try:
+            return read_json(*parts)
+        except Exception:
+            continue
+    return {}
+
+
 CFG = read_json("src", "config.json")
 import base64 as _base64
 # The storefront's real contact address. It is base64-carried in config.json so
@@ -5945,7 +5963,7 @@ def page_team_gift_guides():
             "slug": "guides/green-bay-packers-gift-ideas",
             "title": "Green Bay Packers Gift Ideas",
             "meta": ("Green Bay Packers gift ideas - cheesehead humor, Sunday "
-                     "Funday tailgate tees and vintage 1919 designs. Fan-made, "
+                     "Funday tailgate tees and vintage 1919-era designs. Fan-made, "
                      "printed on demand, sizes S-5XL."),
             "team": "Packers",
             "intro": ("Packers fandom is a lifestyle with its own food groups - "
@@ -6471,7 +6489,7 @@ def page_guides():
              "personality."),
             ("green-bay-packers-gift-ideas",
              "Green Bay Packers Gift Ideas",
-             "Cheesehead humor, tailgate picks and vintage 1919 designs for "
+             "Cheesehead humor, tailgate picks and vintage 1919-era designs for "
              "every kind of Packers fan."),
             ("dallas-cowboys-gift-ideas",
              "Dallas Cowboys Gift Ideas",
@@ -6825,7 +6843,7 @@ def page_drops():
     # whose product page the build actually published may enter the ItemList —
     # schema URLs must never point at delisted pages that 404.
     try:
-        drops_data = read_json("data", "live_drops.json")
+        drops_data = read_live_drops()
         queued = drops_data.get("drops", [])
         drops_list = [d for d in queued if d.get("slug") in lookup][:12]
         # Make the silent loss LOUD. drops_page.py guards against dead links by
@@ -7223,7 +7241,7 @@ def sitemap_lastmod(url):
         return record_content_date(TRENDS) or SITEMAP_DATE_FALLBACK
     if path == "/drops/":
         try:
-            drops = read_json("data", "live_drops.json")
+            drops = read_live_drops()
         except Exception:
             drops = {}
         return record_content_date(drops) or SITEMAP_DATE_FALLBACK

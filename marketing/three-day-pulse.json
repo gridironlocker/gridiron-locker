@@ -8,7 +8,11 @@
       "google_news"
     ],
     "human_approval_required": true,
-    "auto_publish_enabled": false
+    "auto_publish_enabled": false,
+    "catalogue_gate": {
+      "rejected_count": 0,
+      "rejected": []
+    }
   },
   "mission": "Find what fans are talking about now, match it to an existing product, and prepare only the next three days of platform-native copy.",
   "days": [
@@ -17,69 +21,71 @@
       "label": "today",
       "opportunities": [
         {
-          "product": "Shedeur Sanders 12 They Forgot Who I Am Shirt",
-          "slug": "sanders-13-special-edition",
-          "product_url": "https://gridironlocker.store/shop/sanders-13-special-edition/",
-          "team": "Cleveland Browns",
+          "product": "Bryce 19",
+          "slug": "bryce-19",
+          "product_url": "https://gridironlocker.store/shop/bryce-19/",
+          "team": "Michigan Wolverines",
           "trend": {
-            "team": "cleveland-browns",
-            "story": "Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports",
+            "team": "michigan",
+            "story": "Former Michigan QB Bryce Underwood Gets Ideal Fit After Transfer Portal Decision - Heavy.com",
             "emotion": "worried",
             "stage": "ACCELERATING",
             "signal_count": 28,
             "sources": [
               {
                 "source": "google_news",
-                "text": "Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports",
-                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3lmUDFkbzJ1ME9MamF2YTk0X2piZGluY3c0QXJoV0drSzc5OWxSYlJ2R1lISERzQmRqd2QydTd1U05KcFRPTWc2eGFINDJTbnFoMVA3eVJsbWtCYmZhWXlZN3FmN0NGTzUyM0xwZk9VZzBEMmxLV0FORTZjaXJXeG5admNHSWRYZHg4ZQ?oc=5"
+                "text": "Devin Gardner Teases Impending 'Great News for Michigan' Tied to Transfer Portal - Sports Illustrated",
+                "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmtncVlnSl9tWEt5VFhzcjJ3Zjg0RUtuRTlHZXpUb2JmNFFmRVdhb3kwenVoOVpQTjJjSkNmclpRUDVPaFRYOWwtTnRaMGNtNmZCZHI3ODFLbmEwY3lkNnpwb0RPTld4VzdRV2t4UmN5dWdVWTltV0hDU0ItdnhucWNRN1RfWk5ILXd4LXpRcmVuVTl6YkRCQ25rbm1RNDBGb3dBNmJnc2Q5QTFWWFpZc1J2a3FhajR2NFhDaFNWTGI?oc=5"
               },
               {
                 "source": "google_news",
-                "text": "Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News",
-                "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kMTl0Mm1ld2pkM2R1TXVDUU9VdjJjQ3ZCVmx4czNkRDN1anhZZ2YwQ0J3TGdnc05JcGxqek9vR1ZndjNMVTdES1FhRTFRaXpvNlZxWF84N19xdWtsOHBNSTlmeHc0OGN5Snh1WC1sZXNRZW5CTDl1atIBfkFVX3lxTE8ySF9nbmNTUFNPME82RkV0bm96MlVGamRMM3dsUTRYaUtBWE42OWpLZWhrS3daeEMtS0RhWVJHdmRpNmtsd21qeG9meHdjVHNRMkxFNGZ1NlI3ejNXem0wUFFQR0s1ZkdsUTZJb1V2c09GcGNISVRGenh6U2xrQQ?oc=5"
+                "text": "Who's leaving and who's joining: Michigan football's 2027 transfer portal tracker - GBMWolverine",
+                "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVng0MDVYUHgya2hRUE94VXAtTUxfY3p5U3F0T0pqaVFBckRWY3VuelRQVk5mYlFiMnI2cS1ZelJLM1VOTUdpa1FxUmNGalBlb1pURnI5TzhoWU01ajJzT2hSRHVQREZ3bXdjck45MDFrazNoZFZUNXlYWEZOMGZjUDZBY1dBU1Fad2FOYXhXUWJ3MnBQamlGejZrRVF4cjRuWUg2WnZLOWM?oc=5"
               },
               {
                 "source": "google_news",
-                "text": "Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports",
-                "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOREhIU21lUUtibDBzUm80TUpLQlc2Z3FJR0hZUF9rNVUwbzlEZDV6dkdZSk4tVGt4eFVDYUhFRUo1WEsxZExDZE0xTWlkOUdXTWFHUGp5ZXNTZTZwRjlLSVptNVQtVUExMkhrYXlsR3lxUzkyZllsNWRuQTR1QWczUXFCMVJrNG9TMU9hR3RvNFotb3VCMl9jZzhrXzFJSWxXcy1VZWdZSnoyVUk?oc=5"
+                "text": "Ex-Michigan QB breaks Andrew Luck’s Stanford bowl record - MLive.com",
+                "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmdYOTVSSW1hRUpQN2s2QlUtampBQTFERXdIejg1Nl9Zb0ZaNGdzSWFJRE9TNnlyUUpCQlphVkFHWFhRRzBGSmIxbTVRRnh5czhKN0tZU01JaFBDdGpDY2F6VkZyeWV4S0V3Mm8zSGIyazYyeEN5RVowRHJyWVpIUVloSEwtWmdtLUhhb3RuRGFnN0ZobW1KUXNvMWJWOU0tTDVWdENVUjJqN19nYlVZ0gHDAUFVX3lxTFAwQU94WVJzZ2dDbDF1a2N6b1g2VW1iR0RRMzBFckswOUo3bzhOaFVEOHQtV2xxY0hUSE0xSWpjSHl2SW1lbGFZQ1V2TzZoYzlhNXRuZ3ZlMFhVQmFjS3YtZnlNNGlDLVM4Nk1QNU1STjdrcl9wemJucVMzS1hwQ1M4aWVnMkJwSHRTN09kTGdVbWstN2dmT0d3YUxldEl3LVozVHRWR1NKY3lsRkUzbUJEeE1kbTNLWDNFdmlrNldOTTRLdw?oc=5"
               },
               {
                 "source": "google_news",
-                "text": "Browns not overreacting to Shedeur Sanders’ rough outing vs. Giants; Rams’ 1st round picking looking good: Insider - Cleveland.com",
-                "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTmxNS29aX0l4aVdKQ0M0REExODFsNW5CSUEzQlZZSE43WW1hYWJtT205cnByZk1PQ2FLLXAtTkJOa0t5aExxNTFuSXJUSjFUY0UtV2hWNHptOERDRkNqazhmSWkwLWVjUnFUcmJKV0JfT0dBQzFvS0tFTGhucXdsOE1ZUUlUWUQ3WWlETWd5RTJSSVlRUTMxcnNXYVROSnhXUGZlWUhSTlpLOTlXRXptNS1zZkZVSXlvQ1hnS3B4d3cwbjZ3MXpqS3B5Z0FlQjM2VjNTX1ZNZmZ3TFdXRHRuYVVSUGV5bjRqUDNj?oc=5"
+                "text": "Former Michigan QB Bryce Underwood Gets Ideal Fit After Transfer Portal Decision - Heavy.com",
+                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFpSR0piY3JFSDFjZ2VZNTUxYUVnSzA0VVIzYWdESjh6NHVta3g1akpxMkxzNWlsWEFmNFktQWZNenI3emxaQVJJR1h0Q0U2amg5VGJlRFZpNmZ6WG5lREJWTzdPdDR5bUp6UGtiZFdLVW1PQlUySXZ6MnBKamcyR3gzVlpIaFoxZkNsN0RLWm95S3U4U2xabEFaVnNkX3loVzZITDZJd04tMC11?oc=5"
               },
               {
                 "source": "google_news",
-                "text": "Rams' traded draft picks have only grown in value: you're welcome, Browns and Chiefs - Ramblin' Fan",
-                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPclp4RGZvNnpjTUZsMldpeU0xd2NETGY5dTgyOVlOcGJKOW5YSUpIeFFraktNVmRsY0FqZUtVRnhjajByQVJRamJ4NFhmeGEwSmZaN0c5d0FwSjRyakE2TzBLa3I2NEgtcDd0LVAyWEN5ekVCV0YtVzVJbnZoX2V5UnJhMjFmSUU?oc=5"
+                "text": "Michigan Football: 5 biggest surprises from the 2026 season - Yahoo Sports",
+                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWxEb1VIV3J0M2tGbVo3S2stZTZ0cDhub3paeXBNLVRndl9MQU9fRUFNclRiZDhMOXdjWTR4ZUtaZWVYaGJ0ZE5XcHFJbC1WOURIbThpTEVGdkJSTW5vOTFacEIxYTJJTzg0bUVjNWFJalFQeHVsd3pLYU1XRHRwWUNVTW5BSnFPQlhCSGpWR3VZYWxxRWdrWnREQk9fX3RTLXV5cGhB?oc=5"
               }
             ],
             "evidence": "public signal collector"
           },
           "fan_emotion": "worried",
-          "creative_angle": "News reaction",
-          "product_signal_score": 146.0,
+          "creative_angle": "Inside-joke humor",
+          "product_signal_score": 147.1,
           "copy": {
-            "angle": "news_react",
-            "hook_template": "The storyline moved this morning; the merch shelf did not. {line}",
-            "angle_label": "News reaction",
-            "hook": "The storyline moved this morning; the merch shelf did not. “THEY FORGOT WHO I AM” on a tee at $22.99.",
-            "ad_copy": "The storyline moved this morning; the merch shelf did not. “THEY FORGOT WHO I AM” on a tee at $22.99. Angle: news reaction. Signal driving it: Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports Product: Shedeur Sanders 12 They Forgot Who I Am Shirt (shedeur sanders shirt). Verify licensing and the live listing before promotion.",
+            "angle": "humor",
+            "hook_template": "Made for the {team} group chat that never behaves. {line}",
+            "angle_label": "Inside-joke humor",
+            "hook": "Made for the Michigan Wolverines group chat that never behaves. “BRYCE 19” on a t-shirt at $23.00.",
+            "ad_copy": "Made for the Michigan Wolverines group chat that never behaves. “BRYCE 19” on a t-shirt at $23.00. Angle: inside-joke humor. Signal driving it: Former Michigan QB Bryce Underwood Gets Ideal Fit After Transfer Portal Decision - Heavy.com Product: Bryce 19 (bryce 19 shirt). Verify licensing and the live listing before promotion.",
             "captions": {
-              "instagram": "Closet upgrade. The storyline moved this morning; the merch shelf did not. “THEY FORGOT WHO I AM” on a tee at $22.99. Why now: Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports Tap through to the product page. #clevelandbrowns #shedeursandersshirt #sandersbrownsqbtee",
-              "facebook": "The storyline moved this morning; the merch shelf did not. “THEY FORGOT WHO I AM” on a tee at $22.99. Context for Cleveland Browns fans: Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports It is a tee at $22.99 from the Cleveland Browns collection. Tap through to the product page. https://gridironlocker.store/shop/sanders-13-special-edition/",
-              "x": "The storyline moved this morning; the merch shelf did not. “THEY FORGOT WHO I AM” on a tee at $22.99. Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports https://gridironlocker.store/shop/sanders-13-special-edition/",
-              "tiktok": "Fit check: The storyline moved this morning; the merch shelf did not. “THEY FORGOT WHO I AM” on a tee at $22.99. Script beat: React to the storyline that is moving right now. Show the print, then the fit, then the price.",
-              "pinterest": "Shedeur Sanders 12 They Forgot Who I Am Shirt - shedeur sanders shirt idea for Cleveland Browns fans. React to the storyline that is moving right now. Tee at $22.99."
+              "instagram": "One piece, whole mood. Made for the Michigan Wolverines group chat that never behaves. “BRYCE 19” on a t-shirt at $23.00. Why now: Former Michigan QB Bryce Underwood Gets Ideal Fit After Transfer Portal Decision - Heavy.com Sizes and colours are on the product page. #michiganwolverines #bryce19shirt #bryceunderwoodmichiganshirt",
+              "facebook": "Made for the Michigan Wolverines group chat that never behaves. “BRYCE 19” on a t-shirt at $23.00. Context for Michigan Wolverines fans: Former Michigan QB Bryce Underwood Gets Ideal Fit After Transfer Portal Decision - Heavy.com It is a t-shirt at $23.00 from the Michigan Wolverines collection. Sizes and colours are on the product page. https://gridironlocker.store/shop/bryce-19/",
+              "x": "Made for the Michigan Wolverines group chat that never behaves. “BRYCE 19” on a t-shirt at $23.00. Former Michigan QB Bryce Underwood Gets Ideal Fit After Transfer Portal Decision - Heavy.c https://gridironlocker.store/shop/bryce-19/",
+              "tiktok": "Three seconds of Michigan Wolverines truth: Made for the Michigan Wolverines group chat that never behaves. “BRYCE 19” on a t-shirt at $23.00. Script beat: Lean on the joke only this fanbase understands. Show the print, then the fit, then the price.",
+              "pinterest": "Bryce 19 - bryce 19 shirt idea for Michigan Wolverines fans. Lean on the joke only this fanbase understands. T-shirt at $23.00."
             },
             "pinterest": {
-              "title": "Shedeur Sanders 12 They Forgot Who I Am Shirt: Shedeur Sanders Shirt",
-              "description": "News reaction pin for Cleveland Browns fans feeling worried. “THEY FORGOT WHO I AM” on a tee at $22.99. Use only after the product and licensing review.",
+              "title": "Bryce 19: Bryce 19 Shirt",
+              "description": "Inside-joke humor pin for Michigan Wolverines fans feeling worried. “BRYCE 19” on a t-shirt at $23.00. Use only after the product and licensing review.",
               "keywords": [
-                "shedeur sanders shirt",
-                "sanders browns qb tee",
-                "cleveland quarterback 12 shirt",
-                "Cleveland Browns game day outfit",
+                "bryce 19 shirt",
+                "bryce underwood michigan shirt",
+                "michigan quarterback shirt",
+                "qb19 michigan tee",
+                "michigan 19 tee",
+                "Michigan Wolverines game day outfit",
                 "football fan apparel"
               ]
             }
@@ -96,9 +102,9 @@
           }
         },
         {
-          "product": "Jordan Love 10 Green Bay Hoodie",
-          "slug": "limited-edition-grb31",
-          "product_url": "https://gridironlocker.store/shop/limited-edition-grb31/",
+          "product": "Jordan Freaking Love Packers Beanie",
+          "slug": "limited-edition-grb34-1",
+          "product_url": "https://gridironlocker.store/shop/limited-edition-grb34-1/",
           "team": "Green Bay Packers",
           "trend": {
             "team": "green-bay-packers",
@@ -137,27 +143,29 @@
           },
           "fan_emotion": "worried",
           "creative_angle": "Fan identity statement",
-          "product_signal_score": 119.3,
+          "product_signal_score": 120.0,
           "copy": {
             "angle": "identity",
-            "hook_template": "{team} fandom is not a costume - it is a wardrobe decision. {line}",
+            "hook_template": "No slogan, no filler: {line}",
             "angle_label": "Fan identity statement",
-            "hook": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “10 LOVE WITH PLAYER AND GOLD 10” on a hoodie at $36.99.",
-            "ad_copy": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “10 LOVE WITH PLAYER AND GOLD 10” on a hoodie at $36.99. Angle: fan identity statement. Signal driving it: Chicago police investigation underway after Green Bay Packers fan assaulted following loss to Chicago Bears at Soldier Field - ABC7 Chicago Product: Jordan Love 10 Green Bay Hoodie (jordan love hoodie). Verify licensing and the live listing before promotion.",
+            "hook": "No slogan, no filler: “JORDAN FREAKING LOVE ON A PACKERS KNIT BEANIE” on a beanie at $24.99.",
+            "ad_copy": "No slogan, no filler: “JORDAN FREAKING LOVE ON A PACKERS KNIT BEANIE” on a beanie at $24.99. Angle: fan identity statement. Signal driving it: Chicago police investigation underway after Green Bay Packers fan assaulted following loss to Chicago Bears at Soldier Field - ABC7 Chicago Product: Jordan Freaking Love Packers Beanie (jordan love beanie). Verify licensing and the live listing before promotion.",
             "captions": {
-              "instagram": "Read the shirt. Green Bay Packers fandom is not a costume - it is a wardrobe decision. “10 LOVE WITH PLAYER AND GOLD 10” on a hoodie at $36.99. Why now: Chicago police investigation underway after Green Bay Packers fan assaulted following loss to Chicago Bears at Soldier Field - ABC7 Chicago Link in bio for the listing. #greenbaypackers #jordanlovehoodie #packers10sweatshirt",
-              "facebook": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “10 LOVE WITH PLAYER AND GOLD 10” on a hoodie at $36.99. Context for Green Bay Packers fans: Chicago police investigation underway after Green Bay Packers fan assaulted following loss to Chicago Bears at Soldier Field - ABC7 Chicago It is a hoodie at $36.99 from the Green Bay Packers collection. Link in bio for the listing. https://gridironlocker.store/shop/limited-edition-grb31/",
-              "x": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “10 LOVE WITH PLAYER AND GOLD 10” on a hoodie at $36.99. Chicago police investigation underway after Green Bay Packers fan assaulted following loss https://gridironlocker.store/shop/limited-edition-grb31/",
-              "tiktok": "POV: Green Bay Packers fandom is not a costume - it is a wardrobe decision. “10 LOVE WITH PLAYER AND GOLD 10” on a hoodie at $36.99. Script beat: Say who you root for before you say a word. Show the print, then the fit, then the price.",
-              "pinterest": "Jordan Love 10 Green Bay Hoodie - jordan love hoodie idea for Green Bay Packers fans. Say who you root for before you say a word. Hoodie at $36.99."
+              "instagram": "Saved for Sunday. No slogan, no filler: “JORDAN FREAKING LOVE ON A PACKERS KNIT BEANIE” on a beanie at $24.99. Why now: Chicago police investigation underway after Green Bay Packers fan assaulted following loss to Chicago Bears at Soldier Field - ABC7 Chicago See it on the shop page. #greenbaypackers #jordanlovebeanie #packersbeanie",
+              "facebook": "No slogan, no filler: “JORDAN FREAKING LOVE ON A PACKERS KNIT BEANIE” on a beanie at $24.99. Context for Green Bay Packers fans: Chicago police investigation underway after Green Bay Packers fan assaulted following loss to Chicago Bears at Soldier Field - ABC7 Chicago It is a beanie at $24.99 from the Green Bay Packers collection. See it on the shop page. https://gridironlocker.store/shop/limited-edition-grb34-1/",
+              "x": "No slogan, no filler: “JORDAN FREAKING LOVE ON A PACKERS KNIT BEANIE” on a beanie at $24.99. Chicago police investigation underway after Green Bay Packers fan assaulted following loss https://gridironlocker.store/shop/limited-edition-grb34-1/",
+              "tiktok": "Nobody asked, but: No slogan, no filler: “JORDAN FREAKING LOVE ON A PACKERS KNIT BEANIE” on a beanie at $24.99. Script beat: Say who you root for before you say a word. Show the print, then the fit, then the price.",
+              "pinterest": "Jordan Freaking Love Packers Beanie - jordan love beanie idea for Green Bay Packers fans. Say who you root for before you say a word. Beanie at $24.99."
             },
             "pinterest": {
-              "title": "Jordan Love 10 Green Bay Hoodie: Jordan Love Hoodie",
-              "description": "Fan identity statement pin for Green Bay Packers fans feeling worried. “10 LOVE WITH PLAYER AND GOLD 10” on a hoodie at $36.99. Use only after the product and licensing review.",
+              "title": "Jordan Freaking Love Packers Beanie: Jordan Love Beanie",
+              "description": "Fan identity statement pin for Green Bay Packers fans feeling worried. “JORDAN FREAKING LOVE ON A PACKERS KNIT BEANIE” on a beanie at $24.99. Use only after the product and licensing review.",
               "keywords": [
-                "jordan love hoodie",
-                "packers 10 sweatshirt",
-                "green bay qb hoodie",
+                "jordan love beanie",
+                "packers beanie",
+                "green bay winter hat",
+                "jordan freaking love hat",
+                "packers fan gift",
                 "Green Bay Packers game day outfit",
                 "football fan apparel"
               ]
@@ -175,9 +183,9 @@
           }
         },
         {
-          "product": "This Girl Loves Cowboys Women's Shirt",
-          "slug": "girly-vintage-texas-pride",
-          "product_url": "https://gridironlocker.store/shop/girly-vintage-texas-pride/",
+          "product": "Dallas Football 1960 Helmet Vintage Shirt",
+          "slug": "dallas-football-vintage-athletic-style-f",
+          "product_url": "https://gridironlocker.store/shop/dallas-football-vintage-athletic-style-f/",
           "team": "Dallas Cowboys",
           "trend": {
             "team": "dallas-cowboys",
@@ -215,28 +223,28 @@
             "evidence": "public signal collector"
           },
           "fan_emotion": "hopeful",
-          "creative_angle": "Gift / relationship",
-          "product_signal_score": 111.4,
+          "creative_angle": "Outfit styling",
+          "product_signal_score": 113.0,
           "copy": {
-            "angle": "gift",
-            "hook_template": "Buy it for them and they will wear it every Sunday. {line}",
-            "angle_label": "Gift / relationship",
-            "hook": "Buy it for them and they will wear it every Sunday. “THIS GIRL LOVES COWBOYS WITH FOOTBALL AND STARS” on a women's tee at $21.99.",
-            "ad_copy": "Buy it for them and they will wear it every Sunday. “THIS GIRL LOVES COWBOYS WITH FOOTBALL AND STARS” on a women's tee at $21.99. Angle: gift / relationship. Signal driving it: ‘He's the gold standard’: Brad Sham’s 1,000-game milestone puts Cowboys’ voice in elite company - Dallas News Product: This Girl Loves Cowboys Women's Shirt (this girl loves cowboys). Verify licensing and the live listing before promotion.",
+            "angle": "styling",
+            "hook_template": "How {team} fans are actually dressing this season: {line}",
+            "angle_label": "Outfit styling",
+            "hook": "How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a t-shirt at $21.99.",
+            "ad_copy": "How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a t-shirt at $21.99. Angle: outfit styling. Signal driving it: ‘He's the gold standard’: Brad Sham’s 1,000-game milestone puts Cowboys’ voice in elite company - Dallas News Product: Dallas Football 1960 Helmet Vintage Shirt (dallas 1960 shirt). Verify licensing and the live listing before promotion.",
             "captions": {
-              "instagram": "One piece, whole mood. Buy it for them and they will wear it every Sunday. “THIS GIRL LOVES COWBOYS WITH FOOTBALL AND STARS” on a women's tee at $21.99. Why now: ‘He's the gold standard’: Brad Sham’s 1,000-game milestone puts Cowboys’ voice in elite company - Dallas News Sizes and colours are on the product page. #dallascowboys #thisgirllovescowboys #dallaswomensshirt",
-              "facebook": "Buy it for them and they will wear it every Sunday. “THIS GIRL LOVES COWBOYS WITH FOOTBALL AND STARS” on a women's tee at $21.99. Context for Dallas Cowboys fans: ‘He's the gold standard’: Brad Sham’s 1,000-game milestone puts Cowboys’ voice in elite company - Dallas News It is a women's tee at $21.99 from the Dallas Cowboys collection. Sizes and colours are on the product page. https://gridironlocker.store/shop/girly-vintage-texas-pride/",
-              "x": "Buy it for them and they will wear it every Sunday. “THIS GIRL LOVES COWBOYS WITH FOOTBALL AND STARS” on a women's tee at $21.99. ‘He's the gold standard’: Brad Sham’s 1,000-game milestone puts Cowboys’ voice in elite co https://gridironlocker.store/shop/girly-vintage-texas-pr…",
-              "tiktok": "Three seconds of Dallas Cowboys truth: Buy it for them and they will wear it every Sunday. “THIS GIRL LOVES COWBOYS WITH FOOTBALL AND STARS” on a women's tee at $21.99. Script beat: Frame the product as a gift for a specific person. Show the print, then the fit, then the price.",
-              "pinterest": "This Girl Loves Cowboys Women's Shirt - this girl loves cowboys idea for Dallas Cowboys fans. Frame the product as a gift for a specific person. Women's tee at $21.99."
+              "instagram": "Saved for Sunday. How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a t-shirt at $21.99. Why now: ‘He's the gold standard’: Brad Sham’s 1,000-game milestone puts Cowboys’ voice in elite company - Dallas News See it on the shop page. #dallascowboys #dallas1960shirt #vintagedallasfootballtee",
+              "facebook": "How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a t-shirt at $21.99. Context for Dallas Cowboys fans: ‘He's the gold standard’: Brad Sham’s 1,000-game milestone puts Cowboys’ voice in elite company - Dallas News It is a t-shirt at $21.99 from the Dallas Cowboys collection. See it on the shop page. https://gridironlocker.store/shop/dallas-football-vintage-athletic-style-f/",
+              "x": "How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a t-shirt at $21.99. ‘He's the gold standard’: Brad Sham’s 1,000-game milestone puts Cowboys’ voice in elite co https://gridironlocker.store/shop/dallas-football-vintage-athletic-style-f/",
+              "tiktok": "Nobody asked, but: How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a t-shirt at $21.99. Script beat: Show how the piece is worn, not just what it says. Show the print, then the fit, then the price.",
+              "pinterest": "Dallas Football 1960 Helmet Vintage Shirt - dallas 1960 shirt idea for Dallas Cowboys fans. Show how the piece is worn, not just what it says. T-shirt at $21.99."
             },
             "pinterest": {
-              "title": "This Girl Loves Cowboys Women's Shirt: This Girl Loves Cowboys",
-              "description": "Gift / relationship pin for Dallas Cowboys fans feeling hopeful. “THIS GIRL LOVES COWBOYS WITH FOOTBALL AND STARS” on a women's tee at $21.99. Use only after the product and licensing review.",
+              "title": "Dallas Football 1960 Helmet Vintage Shirt: Dallas 1960 Shirt",
+              "description": "Outfit styling pin for Dallas Cowboys fans feeling hopeful. “DALLAS FOOTBALL 1960 DALLAS” on a t-shirt at $21.99. Use only after the product and licensing review.",
               "keywords": [
-                "this girl loves cowboys",
-                "dallas womens shirt",
-                "cowboys girlfriend gift",
+                "dallas 1960 shirt",
+                "vintage dallas football tee",
+                "texas football shirt",
                 "Dallas Cowboys game day outfit",
                 "football fan apparel"
               ]
@@ -252,21 +260,15 @@
             "allow_auto_publish": false,
             "reason": "Requires approved image, official platform connection, and human approval."
           }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "label": "tomorrow",
-      "opportunities": [
+        },
         {
-          "product": "Sanders QB 12 Signature Shirt",
-          "slug": "sanders-12-special-edition",
-          "product_url": "https://gridironlocker.store/shop/sanders-12-special-edition/",
+          "product": "Playoffs",
+          "slug": "playoffs",
+          "product_url": "https://gridironlocker.store/shop/playoffs/",
           "team": "Cleveland Browns",
           "trend": {
             "team": "cleveland-browns",
-            "story": "Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News",
+            "story": "Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports",
             "emotion": "worried",
             "stage": "ACCELERATING",
             "signal_count": 28,
@@ -301,28 +303,115 @@
           },
           "fan_emotion": "worried",
           "creative_angle": "News reaction",
-          "product_signal_score": 144.4,
+          "product_signal_score": 92.1,
           "copy": {
             "angle": "news_react",
-            "hook_template": "One headline, one {team} reaction piece: {line}",
+            "hook_template": "Everyone in the {team} timeline is arguing about the same thing today. {line}",
             "angle_label": "News reaction",
-            "hook": "One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 WITH SIGNATURE” on a tee at $22.99.",
-            "ad_copy": "One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 WITH SIGNATURE” on a tee at $22.99. Angle: news reaction. Signal driving it: Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News Product: Sanders QB 12 Signature Shirt (sanders qb shirt). Verify licensing and the live listing before promotion.",
+            "hook": "Everyone in the Cleveland Browns timeline is arguing about the same thing today. “PLAYOFFS” on a t-shirt at $23.00.",
+            "ad_copy": "Everyone in the Cleveland Browns timeline is arguing about the same thing today. “PLAYOFFS” on a t-shirt at $23.00. Angle: news reaction. Signal driving it: Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports Product: Playoffs (browns playoffs shirt). Verify licensing and the live listing before promotion.",
             "captions": {
-              "instagram": "Read the shirt. One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 WITH SIGNATURE” on a tee at $22.99. Why now: Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News Link in bio for the listing. #clevelandbrowns #sandersqbshirt #browns12quarterbacktee",
-              "facebook": "One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 WITH SIGNATURE” on a tee at $22.99. Context for Cleveland Browns fans: Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News It is a tee at $22.99 from the Cleveland Browns collection. Link in bio for the listing. https://gridironlocker.store/shop/sanders-12-special-edition/",
-              "x": "One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 WITH SIGNATURE” on a tee at $22.99. Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News https://gridironlocker.store/shop/sanders-12-special-edition/",
-              "tiktok": "POV: One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 WITH SIGNATURE” on a tee at $22.99. Script beat: React to the storyline that is moving right now. Show the print, then the fit, then the price.",
-              "pinterest": "Sanders QB 12 Signature Shirt - sanders qb shirt idea for Cleveland Browns fans. React to the storyline that is moving right now. Tee at $22.99."
+              "instagram": "Locked in. Everyone in the Cleveland Browns timeline is arguing about the same thing today. “PLAYOFFS” on a t-shirt at $23.00. Why now: Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports Full details on the listing. #clevelandbrowns #brownsplayoffsshirt #clevelandplayofftee",
+              "facebook": "Everyone in the Cleveland Browns timeline is arguing about the same thing today. “PLAYOFFS” on a t-shirt at $23.00. Context for Cleveland Browns fans: Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports It is a t-shirt at $23.00 from the Cleveland Browns collection. Full details on the listing. https://gridironlocker.store/shop/playoffs/",
+              "x": "Everyone in the Cleveland Browns timeline is arguing about the same thing today. “PLAYOFFS” on a t-shirt at $23.00. Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports https://gridironlocker.store/shop/playoffs/",
+              "tiktok": "Storytime, short version: Everyone in the Cleveland Browns timeline is arguing about the same thing today. “PLAYOFFS” on a t-shirt at $23.00. Script beat: React to the storyline that is moving right now. Show the print, then the fit, then the price.",
+              "pinterest": "Playoffs - browns playoffs shirt idea for Cleveland Browns fans. React to the storyline that is moving right now. T-shirt at $23.00."
             },
             "pinterest": {
-              "title": "Sanders QB 12 Signature Shirt: Sanders Qb Shirt",
-              "description": "News reaction pin for Cleveland Browns fans feeling worried. “SANDERS QB 12 WITH SIGNATURE” on a tee at $22.99. Use only after the product and licensing review.",
+              "title": "Playoffs: Browns Playoffs Shirt",
+              "description": "News reaction pin for Cleveland Browns fans feeling worried. “PLAYOFFS” on a t-shirt at $23.00. Use only after the product and licensing review.",
               "keywords": [
-                "sanders qb shirt",
-                "browns 12 quarterback tee",
-                "cleveland rookie qb shirt",
+                "browns playoffs shirt",
+                "cleveland playoff tee",
+                "dawg pound playoff shirt",
                 "Cleveland Browns game day outfit",
+                "football fan apparel"
+              ]
+            }
+          },
+          "risk": {
+            "level": "medium",
+            "blocked": true,
+            "decision": "HOLD_LICENSE_REVIEW"
+          },
+          "image": {},
+          "publish": {
+            "allow_auto_publish": false,
+            "reason": "Requires approved image, official platform connection, and human approval."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "label": "tomorrow",
+      "opportunities": [
+        {
+          "product": "Second Act QB19 Vintage Football",
+          "slug": "second-act-qb19-vintage-football",
+          "product_url": "https://gridironlocker.store/shop/second-act-qb19-vintage-football/",
+          "team": "Michigan Wolverines",
+          "trend": {
+            "team": "michigan",
+            "story": "Michigan Football: 5 biggest surprises from the 2026 season - Yahoo Sports",
+            "emotion": "worried",
+            "stage": "ACCELERATING",
+            "signal_count": 28,
+            "sources": [
+              {
+                "source": "google_news",
+                "text": "Devin Gardner Teases Impending 'Great News for Michigan' Tied to Transfer Portal - Sports Illustrated",
+                "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmtncVlnSl9tWEt5VFhzcjJ3Zjg0RUtuRTlHZXpUb2JmNFFmRVdhb3kwenVoOVpQTjJjSkNmclpRUDVPaFRYOWwtTnRaMGNtNmZCZHI3ODFLbmEwY3lkNnpwb0RPTld4VzdRV2t4UmN5dWdVWTltV0hDU0ItdnhucWNRN1RfWk5ILXd4LXpRcmVuVTl6YkRCQ25rbm1RNDBGb3dBNmJnc2Q5QTFWWFpZc1J2a3FhajR2NFhDaFNWTGI?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Who's leaving and who's joining: Michigan football's 2027 transfer portal tracker - GBMWolverine",
+                "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVng0MDVYUHgya2hRUE94VXAtTUxfY3p5U3F0T0pqaVFBckRWY3VuelRQVk5mYlFiMnI2cS1ZelJLM1VOTUdpa1FxUmNGalBlb1pURnI5TzhoWU01ajJzT2hSRHVQREZ3bXdjck45MDFrazNoZFZUNXlYWEZOMGZjUDZBY1dBU1Fad2FOYXhXUWJ3MnBQamlGejZrRVF4cjRuWUg2WnZLOWM?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Ex-Michigan QB breaks Andrew Luck’s Stanford bowl record - MLive.com",
+                "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmdYOTVSSW1hRUpQN2s2QlUtampBQTFERXdIejg1Nl9Zb0ZaNGdzSWFJRE9TNnlyUUpCQlphVkFHWFhRRzBGSmIxbTVRRnh5czhKN0tZU01JaFBDdGpDY2F6VkZyeWV4S0V3Mm8zSGIyazYyeEN5RVowRHJyWVpIUVloSEwtWmdtLUhhb3RuRGFnN0ZobW1KUXNvMWJWOU0tTDVWdENVUjJqN19nYlVZ0gHDAUFVX3lxTFAwQU94WVJzZ2dDbDF1a2N6b1g2VW1iR0RRMzBFckswOUo3bzhOaFVEOHQtV2xxY0hUSE0xSWpjSHl2SW1lbGFZQ1V2TzZoYzlhNXRuZ3ZlMFhVQmFjS3YtZnlNNGlDLVM4Nk1QNU1STjdrcl9wemJucVMzS1hwQ1M4aWVnMkJwSHRTN09kTGdVbWstN2dmT0d3YUxldEl3LVozVHRWR1NKY3lsRkUzbUJEeE1kbTNLWDNFdmlrNldOTTRLdw?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Former Michigan QB Bryce Underwood Gets Ideal Fit After Transfer Portal Decision - Heavy.com",
+                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFpSR0piY3JFSDFjZ2VZNTUxYUVnSzA0VVIzYWdESjh6NHVta3g1akpxMkxzNWlsWEFmNFktQWZNenI3emxaQVJJR1h0Q0U2amg5VGJlRFZpNmZ6WG5lREJWTzdPdDR5bUp6UGtiZFdLVW1PQlUySXZ6MnBKamcyR3gzVlpIaFoxZkNsN0RLWm95S3U4U2xabEFaVnNkX3loVzZITDZJd04tMC11?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Michigan Football: 5 biggest surprises from the 2026 season - Yahoo Sports",
+                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWxEb1VIV3J0M2tGbVo3S2stZTZ0cDhub3paeXBNLVRndl9MQU9fRUFNclRiZDhMOXdjWTR4ZUtaZWVYaGJ0ZE5XcHFJbC1WOURIbThpTEVGdkJSTW5vOTFacEIxYTJJTzg0bUVjNWFJalFQeHVsd3pLYU1XRHRwWUNVTW5BSnFPQlhCSGpWR3VZYWxxRWdrWnREQk9fX3RTLXV5cGhB?oc=5"
+              }
+            ],
+            "evidence": "public signal collector"
+          },
+          "fan_emotion": "worried",
+          "creative_angle": "Throwback / heritage",
+          "product_signal_score": 146.7,
+          "copy": {
+            "angle": "throwback",
+            "hook_template": "Throwback energy, current fit: {line}",
+            "angle_label": "Throwback / heritage",
+            "hook": "Throwback energy, current fit: “SECOND ACT QB19 VINTAGE FOOTBALL” on a t-shirt at $23.00.",
+            "ad_copy": "Throwback energy, current fit: “SECOND ACT QB19 VINTAGE FOOTBALL” on a t-shirt at $23.00. Angle: throwback / heritage. Signal driving it: Michigan Football: 5 biggest surprises from the 2026 season - Yahoo Sports Product: Second Act QB19 Vintage Football (second act qb19 vintage football shirt). Verify licensing and the live listing before promotion.",
+            "captions": {
+              "instagram": "One piece, whole mood. Throwback energy, current fit: “SECOND ACT QB19 VINTAGE FOOTBALL” on a t-shirt at $23.00. Why now: Michigan Football: 5 biggest surprises from the 2026 season - Yahoo Sports Sizes and colours are on the product page. #michiganwolverines #secondactqb19vintagefootballshirt #michiganqb19vintagetee",
+              "facebook": "Throwback energy, current fit: “SECOND ACT QB19 VINTAGE FOOTBALL” on a t-shirt at $23.00. Context for Michigan Wolverines fans: Michigan Football: 5 biggest surprises from the 2026 season - Yahoo Sports It is a t-shirt at $23.00 from the Michigan Wolverines collection. Sizes and colours are on the product page. https://gridironlocker.store/shop/second-act-qb19-vintage-football/",
+              "x": "Throwback energy, current fit: “SECOND ACT QB19 VINTAGE FOOTBALL” on a t-shirt at $23.00. Michigan Football: 5 biggest surprises from the 2026 season - Yahoo Sports https://gridironlocker.store/shop/second-act-qb19-vintage-football/",
+              "tiktok": "Three seconds of Michigan Wolverines truth: Throwback energy, current fit: “SECOND ACT QB19 VINTAGE FOOTBALL” on a t-shirt at $23.00. Script beat: Anchor the product in the era fans keep bringing up. Show the print, then the fit, then the price.",
+              "pinterest": "Second Act QB19 Vintage Football - second act qb19 vintage football shirt idea for Michigan Wolverines fans. Anchor the product in the era fans keep bringing up. T-shirt at $23.00."
+            },
+            "pinterest": {
+              "title": "Second Act QB19 Vintage Football: Second Act Qb19 Vintage Football Shirt",
+              "description": "Throwback / heritage pin for Michigan Wolverines fans feeling worried. “SECOND ACT QB19 VINTAGE FOOTBALL” on a t-shirt at $23.00. Use only after the product and licensing review.",
+              "keywords": [
+                "second act qb19 vintage football shirt",
+                "michigan qb19 vintage tee",
+                "bryce underwood michigan shirt",
+                "go blue qb19 tee",
+                "ann arbor football shirt",
+                "Michigan Wolverines game day outfit",
                 "football fan apparel"
               ]
             }
@@ -339,9 +428,9 @@
           }
         },
         {
-          "product": "Jordan Freaking Love Shirt",
-          "slug": "limited-edition-grb30",
-          "product_url": "https://gridironlocker.store/shop/limited-edition-grb30/",
+          "product": "Jordan Love Is All You Need Shirt",
+          "slug": "limited-edition-grb11",
+          "product_url": "https://gridironlocker.store/shop/limited-edition-grb11/",
           "team": "Green Bay Packers",
           "trend": {
             "team": "green-bay-packers",
@@ -383,24 +472,24 @@
           "product_signal_score": 119.3,
           "copy": {
             "angle": "identity",
-            "hook_template": "You can spot a real {team} fan before kickoff. {line}",
+            "hook_template": "{team} fandom is not a costume - it is a wardrobe decision. {line}",
             "angle_label": "Fan identity statement",
-            "hook": "You can spot a real Green Bay Packers fan before kickoff. “JORDAN FREAKING LOVE” on a tee at $24.99.",
-            "ad_copy": "You can spot a real Green Bay Packers fan before kickoff. “JORDAN FREAKING LOVE” on a tee at $24.99. Angle: fan identity statement. Signal driving it: Young wideout gives Green Bay Packers a major reason for optimism after crushing Bears loss - Yahoo Sports Product: Jordan Freaking Love Shirt (jordan love shirt). Verify licensing and the live listing before promotion.",
+            "hook": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “JORDAN LOVE IS ALL YOU NEED WITH PLAYER” on a t-shirt at $24.99.",
+            "ad_copy": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “JORDAN LOVE IS ALL YOU NEED WITH PLAYER” on a t-shirt at $24.99. Angle: fan identity statement. Signal driving it: Young wideout gives Green Bay Packers a major reason for optimism after crushing Bears loss - Yahoo Sports Product: Jordan Love Is All You Need Shirt (jordan love shirt). Verify licensing and the live listing before promotion.",
             "captions": {
-              "instagram": "One piece, whole mood. You can spot a real Green Bay Packers fan before kickoff. “JORDAN FREAKING LOVE” on a tee at $24.99. Why now: Young wideout gives Green Bay Packers a major reason for optimism after crushing Bears loss - Yahoo Sports Sizes and colours are on the product page. #greenbaypackers #jordanloveshirt #packersqbtee",
-              "facebook": "You can spot a real Green Bay Packers fan before kickoff. “JORDAN FREAKING LOVE” on a tee at $24.99. Context for Green Bay Packers fans: Young wideout gives Green Bay Packers a major reason for optimism after crushing Bears loss - Yahoo Sports It is a tee at $24.99 from the Green Bay Packers collection. Sizes and colours are on the product page. https://gridironlocker.store/shop/limited-edition-grb30/",
-              "x": "You can spot a real Green Bay Packers fan before kickoff. “JORDAN FREAKING LOVE” on a tee at $24.99. Young wideout gives Green Bay Packers a major reason for optimism after crushing Bears los https://gridironlocker.store/shop/limited-edition-grb30/",
-              "tiktok": "Three seconds of Green Bay Packers truth: You can spot a real Green Bay Packers fan before kickoff. “JORDAN FREAKING LOVE” on a tee at $24.99. Script beat: Say who you root for before you say a word. Show the print, then the fit, then the price.",
-              "pinterest": "Jordan Freaking Love Shirt - jordan love shirt idea for Green Bay Packers fans. Say who you root for before you say a word. Tee at $24.99."
+              "instagram": "Saved for Sunday. Green Bay Packers fandom is not a costume - it is a wardrobe decision. “JORDAN LOVE IS ALL YOU NEED WITH PLAYER” on a t-shirt at $24.99. Why now: Young wideout gives Green Bay Packers a major reason for optimism after crushing Bears loss - Yahoo Sports See it on the shop page. #greenbaypackers #jordanloveshirt #loveisallyouneedpackers",
+              "facebook": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “JORDAN LOVE IS ALL YOU NEED WITH PLAYER” on a t-shirt at $24.99. Context for Green Bay Packers fans: Young wideout gives Green Bay Packers a major reason for optimism after crushing Bears loss - Yahoo Sports It is a t-shirt at $24.99 from the Green Bay Packers collection. See it on the shop page. https://gridironlocker.store/shop/limited-edition-grb11/",
+              "x": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “JORDAN LOVE IS ALL YOU NEED WITH PLAYER” on a t-shirt at $24.99. Young wideout gives Green Bay Packers a major reason for optimism after crushing Bears los https://gridironlocker.store/shop/limited-edition…",
+              "tiktok": "Nobody asked, but: Green Bay Packers fandom is not a costume - it is a wardrobe decision. “JORDAN LOVE IS ALL YOU NEED WITH PLAYER” on a t-shirt at $24.99. Script beat: Say who you root for before you say a word. Show the print, then the fit, then the price.",
+              "pinterest": "Jordan Love Is All You Need Shirt - jordan love shirt idea for Green Bay Packers fans. Say who you root for before you say a word. T-shirt at $24.99."
             },
             "pinterest": {
-              "title": "Jordan Freaking Love Shirt: Jordan Love Shirt",
-              "description": "Fan identity statement pin for Green Bay Packers fans feeling worried. “JORDAN FREAKING LOVE” on a tee at $24.99. Use only after the product and licensing review.",
+              "title": "Jordan Love Is All You Need Shirt: Jordan Love Shirt",
+              "description": "Fan identity statement pin for Green Bay Packers fans feeling worried. “JORDAN LOVE IS ALL YOU NEED WITH PLAYER” on a t-shirt at $24.99. Use only after the product and licensing review.",
               "keywords": [
                 "jordan love shirt",
-                "packers qb tee",
-                "green bay love shirt",
+                "love is all you need packers",
+                "green bay 10 tee",
                 "Green Bay Packers game day outfit",
                 "football fan apparel"
               ]
@@ -418,9 +507,9 @@
           }
         },
         {
-          "product": "Dallas Football 1960 Helmet Vintage Shirt",
-          "slug": "dallas-football-vintage-athletic-style-f",
-          "product_url": "https://gridironlocker.store/shop/dallas-football-vintage-athletic-style-f/",
+          "product": "Dallas 1960 Football Helmet White Shirt",
+          "slug": "dallas-texas-vintage-athletic-style-t-sh",
+          "product_url": "https://gridironlocker.store/shop/dallas-texas-vintage-athletic-style-t-sh/",
           "team": "Dallas Cowboys",
           "trend": {
             "team": "dallas-cowboys",
@@ -459,27 +548,27 @@
           },
           "fan_emotion": "hopeful",
           "creative_angle": "Outfit styling",
-          "product_signal_score": 111.4,
+          "product_signal_score": 113.0,
           "copy": {
             "angle": "styling",
-            "hook_template": "How {team} fans are actually dressing this season: {line}",
+            "hook_template": "Game day fit, weekday wearable. {line}",
             "angle_label": "Outfit styling",
-            "hook": "How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a tee at $21.99.",
-            "ad_copy": "How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a tee at $21.99. Angle: outfit styling. Signal driving it: Bill Belichick Deflects NFL Return Speculation Amid Dallas Cowboys Rumors - Sports Illustrated Product: Dallas Football 1960 Helmet Vintage Shirt (dallas 1960 shirt). Verify licensing and the live listing before promotion.",
+            "hook": "Game day fit, weekday wearable. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a t-shirt at $21.99.",
+            "ad_copy": "Game day fit, weekday wearable. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a t-shirt at $21.99. Angle: outfit styling. Signal driving it: Bill Belichick Deflects NFL Return Speculation Amid Dallas Cowboys Rumors - Sports Illustrated Product: Dallas 1960 Football Helmet White Shirt (dallas white tee). Verify licensing and the live listing before promotion.",
             "captions": {
-              "instagram": "Saved for Sunday. How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a tee at $21.99. Why now: Bill Belichick Deflects NFL Return Speculation Amid Dallas Cowboys Rumors - Sports Illustrated See it on the shop page. #dallascowboys #dallas1960shirt #vintagedallasfootballtee",
-              "facebook": "How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a tee at $21.99. Context for Dallas Cowboys fans: Bill Belichick Deflects NFL Return Speculation Amid Dallas Cowboys Rumors - Sports Illustrated It is a tee at $21.99 from the Dallas Cowboys collection. See it on the shop page. https://gridironlocker.store/shop/dallas-football-vintage-athletic-style-f/",
-              "x": "How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a tee at $21.99. Bill Belichick Deflects NFL Return Speculation Amid Dallas Cowboys Rumors - Sports Illustr https://gridironlocker.store/shop/dallas-football-vintage-athletic-style-f/",
-              "tiktok": "Nobody asked, but: How Dallas Cowboys fans are actually dressing this season: “DALLAS FOOTBALL 1960 DALLAS” on a tee at $21.99. Script beat: Show how the piece is worn, not just what it says. Show the print, then the fit, then the price.",
-              "pinterest": "Dallas Football 1960 Helmet Vintage Shirt - dallas 1960 shirt idea for Dallas Cowboys fans. Show how the piece is worn, not just what it says. Tee at $21.99."
+              "instagram": "Saved for Sunday. Game day fit, weekday wearable. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a t-shirt at $21.99. Why now: Bill Belichick Deflects NFL Return Speculation Amid Dallas Cowboys Rumors - Sports Illustrated See it on the shop page. #dallascowboys #dallaswhitetee #vintage1960dallasshirt",
+              "facebook": "Game day fit, weekday wearable. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a t-shirt at $21.99. Context for Dallas Cowboys fans: Bill Belichick Deflects NFL Return Speculation Amid Dallas Cowboys Rumors - Sports Illustrated It is a t-shirt at $21.99 from the Dallas Cowboys collection. See it on the shop page. https://gridironlocker.store/shop/dallas-texas-vintage-athletic-style-t-sh/",
+              "x": "Game day fit, weekday wearable. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a t-shirt at $21.99. Bill Belichick Deflects NFL Return Speculation Amid Dallas Cowboys Rumors - Sports Illustr https://gridironlocker.store/shop/dallas-texas-vintage-athletic-style-t-sh/",
+              "tiktok": "Nobody asked, but: Game day fit, weekday wearable. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a t-shirt at $21.99. Script beat: Show how the piece is worn, not just what it says. Show the print, then the fit, then the price.",
+              "pinterest": "Dallas 1960 Football Helmet White Shirt - dallas white tee idea for Dallas Cowboys fans. Show how the piece is worn, not just what it says. T-shirt at $21.99."
             },
             "pinterest": {
-              "title": "Dallas Football 1960 Helmet Vintage Shirt: Dallas 1960 Shirt",
-              "description": "Outfit styling pin for Dallas Cowboys fans feeling hopeful. “DALLAS FOOTBALL 1960 DALLAS” on a tee at $21.99. Use only after the product and licensing review.",
+              "title": "Dallas 1960 Football Helmet White Shirt: Dallas White Tee",
+              "description": "Outfit styling pin for Dallas Cowboys fans feeling hopeful. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a t-shirt at $21.99. Use only after the product and licensing review.",
               "keywords": [
-                "dallas 1960 shirt",
-                "vintage dallas football tee",
-                "texas football shirt",
+                "dallas white tee",
+                "vintage 1960 dallas shirt",
+                "texas football helmet shirt",
                 "Dallas Cowboys game day outfit",
                 "football fan apparel"
               ]
@@ -495,21 +584,15 @@
             "allow_auto_publish": false,
             "reason": "Requires approved image, official platform connection, and human approval."
           }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "label": "+2 days",
-      "opportunities": [
+        },
         {
-          "product": "Sanders QB Signature White Shirt",
-          "slug": "sanders-special-edition",
-          "product_url": "https://gridironlocker.store/shop/sanders-special-edition/",
+          "product": "The Wall",
+          "slug": "the-wall",
+          "product_url": "https://gridironlocker.store/shop/the-wall/",
           "team": "Cleveland Browns",
           "trend": {
             "team": "cleveland-browns",
-            "story": "Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports",
+            "story": "Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News",
             "emotion": "worried",
             "stage": "ACCELERATING",
             "signal_count": 28,
@@ -544,27 +627,29 @@
           },
           "fan_emotion": "worried",
           "creative_angle": "News reaction",
-          "product_signal_score": 144.4,
+          "product_signal_score": 92.1,
           "copy": {
             "angle": "news_react",
-            "hook_template": "No slogan, no filler: {line}",
+            "hook_template": "One headline, one {team} reaction piece: {line}",
             "angle_label": "News reaction",
-            "hook": "No slogan, no filler: “SANDERS QB 12 SIGNATURE” on a tee at $22.99.",
-            "ad_copy": "One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 SIGNATURE” on a tee at $22.99. Angle: news reaction. Signal driving it: Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports Product: Sanders QB Signature White Shirt (sanders white tee). Verify licensing and the live listing before promotion.",
+            "hook": "One headline, one Cleveland Browns reaction piece: “THE WALL” on a t-shirt at $23.00.",
+            "ad_copy": "One headline, one Cleveland Browns reaction piece: “THE WALL” on a t-shirt at $23.00. Angle: news reaction. Signal driving it: Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News Product: The Wall (the wall shirt). Verify licensing and the live listing before promotion.",
             "captions": {
-              "instagram": "Saved for Sunday. One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 SIGNATURE” on a tee at $22.99. Why now: Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports See it on the shop page. #clevelandbrowns #sanderswhitetee #brownsquarterbackshirt",
-              "facebook": "One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 SIGNATURE” on a tee at $22.99. Context for Cleveland Browns fans: Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports It is a tee at $22.99 from the Cleveland Browns collection. See it on the shop page. https://gridironlocker.store/shop/sanders-special-edition/",
-              "x": "One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 SIGNATURE” on a tee at $22.99. Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports https://gridironlocker.store/shop/sanders-special-edition/",
-              "tiktok": "Nobody asked, but: One headline, one Cleveland Browns reaction piece: “SANDERS QB 12 SIGNATURE” on a tee at $22.99. Script beat: React to the storyline that is moving right now. Show the print, then the fit, then the price.",
-              "pinterest": "Sanders QB Signature White Shirt - sanders white tee idea for Cleveland Browns fans. React to the storyline that is moving right now. Tee at $22.99."
+              "instagram": "Closet upgrade. One headline, one Cleveland Browns reaction piece: “THE WALL” on a t-shirt at $23.00. Why now: Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News Tap through to the product page. #clevelandbrowns #thewallshirt #brownsthewalltee",
+              "facebook": "One headline, one Cleveland Browns reaction piece: “THE WALL” on a t-shirt at $23.00. Context for Cleveland Browns fans: Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News It is a t-shirt at $23.00 from the Cleveland Browns collection. Tap through to the product page. https://gridironlocker.store/shop/the-wall/",
+              "x": "One headline, one Cleveland Browns reaction piece: “THE WALL” on a t-shirt at $23.00. Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News https://gridironlocker.store/shop/the-wall/",
+              "tiktok": "Fit check: One headline, one Cleveland Browns reaction piece: “THE WALL” on a t-shirt at $23.00. Script beat: React to the storyline that is moving right now. Show the print, then the fit, then the price.",
+              "pinterest": "The Wall - the wall shirt idea for Cleveland Browns fans. React to the storyline that is moving right now. T-shirt at $23.00."
             },
             "pinterest": {
-              "title": "Sanders QB Signature White Shirt: Sanders White Tee",
-              "description": "News reaction pin for Cleveland Browns fans feeling worried. “SANDERS QB 12 SIGNATURE” on a tee at $22.99. Use only after the product and licensing review.",
+              "title": "The Wall: The Wall Shirt",
+              "description": "News reaction pin for Cleveland Browns fans feeling worried. “THE WALL” on a t-shirt at $23.00. Use only after the product and licensing review.",
               "keywords": [
-                "sanders white tee",
-                "browns quarterback shirt",
-                "cleveland qb signature tee",
+                "the wall shirt",
+                "browns the wall tee",
+                "mason graham the wall shirt",
+                "cleveland defense shirt",
+                "browns football fan apparel",
                 "Cleveland Browns game day outfit",
                 "football fan apparel"
               ]
@@ -580,11 +665,17 @@
             "allow_auto_publish": false,
             "reason": "Requires approved image, official platform connection, and human approval."
           }
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "label": "+2 days",
+      "opportunities": [
         {
-          "product": "Jordan Love 10 Flag Number Shirt",
-          "slug": "limited-edition-grb36",
-          "product_url": "https://gridironlocker.store/shop/limited-edition-grb36/",
+          "product": "Love 10 Jersey Back Shirt",
+          "slug": "limited-edition-grb24",
+          "product_url": "https://gridironlocker.store/shop/limited-edition-grb24/",
           "team": "Green Bay Packers",
           "trend": {
             "team": "green-bay-packers",
@@ -622,28 +713,28 @@
             "evidence": "public signal collector"
           },
           "fan_emotion": "worried",
-          "creative_angle": "Fan identity statement",
+          "creative_angle": "News reaction",
           "product_signal_score": 119.3,
           "copy": {
-            "angle": "identity",
-            "hook_template": "Everyone in the {team} timeline is arguing about the same thing today. {line}",
-            "angle_label": "Fan identity statement",
-            "hook": "Everyone in the Green Bay Packers timeline is arguing about the same thing today. “PLAYER WITH A STARS AND STRIPES NUMBER 10” on a tee at $24.99.",
-            "ad_copy": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “PLAYER WITH A STARS AND STRIPES NUMBER 10” on a tee at $24.99. Angle: fan identity statement. Signal driving it: Bears clinch playoff berth with wild win over Packers - ESPN Product: Jordan Love 10 Flag Number Shirt (jordan love flag shirt). Verify licensing and the live listing before promotion.",
+            "angle": "news_react",
+            "hook_template": "The storyline moved this morning; the merch shelf did not. {line}",
+            "angle_label": "News reaction",
+            "hook": "The storyline moved this morning; the merch shelf did not. “LOVE 10 JERSEY BACK WITH PLAYER” on a t-shirt at $24.99.",
+            "ad_copy": "The storyline moved this morning; the merch shelf did not. “LOVE 10 JERSEY BACK WITH PLAYER” on a t-shirt at $24.99. Angle: news reaction. Signal driving it: Bears clinch playoff berth with wild win over Packers - ESPN Product: Love 10 Jersey Back Shirt (jordan love jersey shirt). Verify licensing and the live listing before promotion.",
             "captions": {
-              "instagram": "Read the shirt. Green Bay Packers fandom is not a costume - it is a wardrobe decision. “PLAYER WITH A STARS AND STRIPES NUMBER 10” on a tee at $24.99. Why now: Bears clinch playoff berth with wild win over Packers - ESPN Link in bio for the listing. #greenbaypackers #jordanloveflagshirt #packers10tee",
-              "facebook": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “PLAYER WITH A STARS AND STRIPES NUMBER 10” on a tee at $24.99. Context for Green Bay Packers fans: Bears clinch playoff berth with wild win over Packers - ESPN It is a tee at $24.99 from the Green Bay Packers collection. Link in bio for the listing. https://gridironlocker.store/shop/limited-edition-grb36/",
-              "x": "Green Bay Packers fandom is not a costume - it is a wardrobe decision. “PLAYER WITH A STARS AND STRIPES NUMBER 10” on a tee at $24.99. Bears clinch playoff berth with wild win over Packers - ESPN https://gridironlocker.store/shop/limited-edition-grb36/",
-              "tiktok": "POV: Green Bay Packers fandom is not a costume - it is a wardrobe decision. “PLAYER WITH A STARS AND STRIPES NUMBER 10” on a tee at $24.99. Script beat: Say who you root for before you say a word. Show the print, then the fit, then the price.",
-              "pinterest": "Jordan Love 10 Flag Number Shirt - jordan love flag shirt idea for Green Bay Packers fans. Say who you root for before you say a word. Tee at $24.99."
+              "instagram": "Read the shirt. The storyline moved this morning; the merch shelf did not. “LOVE 10 JERSEY BACK WITH PLAYER” on a t-shirt at $24.99. Why now: Bears clinch playoff berth with wild win over Packers - ESPN Link in bio for the listing. #greenbaypackers #jordanlovejerseyshirt #packers10backtee",
+              "facebook": "The storyline moved this morning; the merch shelf did not. “LOVE 10 JERSEY BACK WITH PLAYER” on a t-shirt at $24.99. Context for Green Bay Packers fans: Bears clinch playoff berth with wild win over Packers - ESPN It is a t-shirt at $24.99 from the Green Bay Packers collection. Link in bio for the listing. https://gridironlocker.store/shop/limited-edition-grb24/",
+              "x": "The storyline moved this morning; the merch shelf did not. “LOVE 10 JERSEY BACK WITH PLAYER” on a t-shirt at $24.99. Bears clinch playoff berth with wild win over Packers - ESPN https://gridironlocker.store/shop/limited-edition-grb24/",
+              "tiktok": "POV: The storyline moved this morning; the merch shelf did not. “LOVE 10 JERSEY BACK WITH PLAYER” on a t-shirt at $24.99. Script beat: React to the storyline that is moving right now. Show the print, then the fit, then the price.",
+              "pinterest": "Love 10 Jersey Back Shirt - jordan love jersey shirt idea for Green Bay Packers fans. React to the storyline that is moving right now. T-shirt at $24.99."
             },
             "pinterest": {
-              "title": "Jordan Love 10 Flag Number Shirt: Jordan Love Flag Shirt",
-              "description": "Fan identity statement pin for Green Bay Packers fans feeling worried. “PLAYER WITH A STARS AND STRIPES NUMBER 10” on a tee at $24.99. Use only after the product and licensing review.",
+              "title": "Love 10 Jersey Back Shirt: Jordan Love Jersey Shirt",
+              "description": "News reaction pin for Green Bay Packers fans feeling worried. “LOVE 10 JERSEY BACK WITH PLAYER” on a t-shirt at $24.99. Use only after the product and licensing review.",
               "keywords": [
-                "jordan love flag shirt",
-                "packers 10 tee",
-                "green bay patriotic shirt",
+                "jordan love jersey shirt",
+                "packers 10 back tee",
+                "green bay jersey shirt",
                 "Green Bay Packers game day outfit",
                 "football fan apparel"
               ]
@@ -661,9 +752,9 @@
           }
         },
         {
-          "product": "Dallas 1960 Football Helmet White Shirt",
-          "slug": "dallas-texas-vintage-athletic-style-t-sh",
-          "product_url": "https://gridironlocker.store/shop/dallas-texas-vintage-athletic-style-t-sh/",
+          "product": "Dallas Football Star Lightning Vintage Shirt",
+          "slug": "dallas-football-vintage-style-tee",
+          "product_url": "https://gridironlocker.store/shop/dallas-football-vintage-style-tee/",
           "team": "Dallas Cowboys",
           "trend": {
             "team": "dallas-cowboys",
@@ -707,23 +798,185 @@
             "angle": "styling",
             "hook_template": "Pair it with denim and forget it is fan gear. {line}",
             "angle_label": "Outfit styling",
-            "hook": "Pair it with denim and forget it is fan gear. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a tee at $21.99.",
-            "ad_copy": "Pair it with denim and forget it is fan gear. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a tee at $21.99. Angle: outfit styling. Signal driving it: Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN Product: Dallas 1960 Football Helmet White Shirt (dallas white tee). Verify licensing and the live listing before promotion.",
+            "hook": "Pair it with denim and forget it is fan gear. “DALLAS FOOTBALL WITH STAR” on a t-shirt at $21.99.",
+            "ad_copy": "Pair it with denim and forget it is fan gear. “DALLAS FOOTBALL WITH STAR” on a t-shirt at $21.99. Angle: outfit styling. Signal driving it: Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN Product: Dallas Football Star Lightning Vintage Shirt (dallas football shirt). Verify licensing and the live listing before promotion.",
             "captions": {
-              "instagram": "Closet upgrade. Pair it with denim and forget it is fan gear. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a tee at $21.99. Why now: Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN Tap through to the product page. #dallascowboys #dallaswhitetee #vintage1960dallasshirt",
-              "facebook": "Pair it with denim and forget it is fan gear. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a tee at $21.99. Context for Dallas Cowboys fans: Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN It is a tee at $21.99 from the Dallas Cowboys collection. Tap through to the product page. https://gridironlocker.store/shop/dallas-texas-vintage-athletic-style-t-sh/",
-              "x": "Pair it with denim and forget it is fan gear. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a tee at $21.99. Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN https://gridironlocker.store/shop/dallas-texas-vintage-athletic-style-t-sh/",
-              "tiktok": "Fit check: Pair it with denim and forget it is fan gear. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a tee at $21.99. Script beat: Show how the piece is worn, not just what it says. Show the print, then the fit, then the price.",
-              "pinterest": "Dallas 1960 Football Helmet White Shirt - dallas white tee idea for Dallas Cowboys fans. Show how the piece is worn, not just what it says. Tee at $21.99."
+              "instagram": "Saved for Sunday. Pair it with denim and forget it is fan gear. “DALLAS FOOTBALL WITH STAR” on a t-shirt at $21.99. Why now: Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN See it on the shop page. #dallascowboys #dallasfootballshirt #vintagedallastee",
+              "facebook": "Pair it with denim and forget it is fan gear. “DALLAS FOOTBALL WITH STAR” on a t-shirt at $21.99. Context for Dallas Cowboys fans: Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN It is a t-shirt at $21.99 from the Dallas Cowboys collection. See it on the shop page. https://gridironlocker.store/shop/dallas-football-vintage-style-tee/",
+              "x": "Pair it with denim and forget it is fan gear. “DALLAS FOOTBALL WITH STAR” on a t-shirt at $21.99. Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN https://gridironlocker.store/shop/dallas-football-vintage-style-tee/",
+              "tiktok": "Nobody asked, but: Pair it with denim and forget it is fan gear. “DALLAS FOOTBALL WITH STAR” on a t-shirt at $21.99. Script beat: Show how the piece is worn, not just what it says. Show the print, then the fit, then the price.",
+              "pinterest": "Dallas Football Star Lightning Vintage Shirt - dallas football shirt idea for Dallas Cowboys fans. Show how the piece is worn, not just what it says. T-shirt at $21.99."
             },
             "pinterest": {
-              "title": "Dallas 1960 Football Helmet White Shirt: Dallas White Tee",
-              "description": "Outfit styling pin for Dallas Cowboys fans feeling hopeful. “DALLAS 1960 FOOTBALL WITH RETRO HELMET” on a tee at $21.99. Use only after the product and licensing review.",
+              "title": "Dallas Football Star Lightning Vintage Shirt: Dallas Football Shirt",
+              "description": "Outfit styling pin for Dallas Cowboys fans feeling hopeful. “DALLAS FOOTBALL WITH STAR” on a t-shirt at $21.99. Use only after the product and licensing review.",
               "keywords": [
-                "dallas white tee",
-                "vintage 1960 dallas shirt",
-                "texas football helmet shirt",
+                "dallas football shirt",
+                "vintage dallas tee",
+                "cowboys star shirt",
                 "Dallas Cowboys game day outfit",
+                "football fan apparel"
+              ]
+            }
+          },
+          "risk": {
+            "level": "medium",
+            "blocked": true,
+            "decision": "HOLD_LICENSE_REVIEW"
+          },
+          "image": {},
+          "publish": {
+            "allow_auto_publish": false,
+            "reason": "Requires approved image, official platform connection, and human approval."
+          }
+        },
+        {
+          "product": "BET M",
+          "slug": "bet-m",
+          "product_url": "https://gridironlocker.store/shop/bet-m/",
+          "team": "Michigan Wolverines",
+          "trend": {
+            "team": "michigan",
+            "story": "The 3-2-1: Michigan coaching staff moves, Bryce Underwood and QB thoughts, more - On3",
+            "emotion": "worried",
+            "stage": "ACCELERATING",
+            "signal_count": 28,
+            "sources": [
+              {
+                "source": "google_news",
+                "text": "Devin Gardner Teases Impending 'Great News for Michigan' Tied to Transfer Portal - Sports Illustrated",
+                "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmtncVlnSl9tWEt5VFhzcjJ3Zjg0RUtuRTlHZXpUb2JmNFFmRVdhb3kwenVoOVpQTjJjSkNmclpRUDVPaFRYOWwtTnRaMGNtNmZCZHI3ODFLbmEwY3lkNnpwb0RPTld4VzdRV2t4UmN5dWdVWTltV0hDU0ItdnhucWNRN1RfWk5ILXd4LXpRcmVuVTl6YkRCQ25rbm1RNDBGb3dBNmJnc2Q5QTFWWFpZc1J2a3FhajR2NFhDaFNWTGI?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Who's leaving and who's joining: Michigan football's 2027 transfer portal tracker - GBMWolverine",
+                "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVng0MDVYUHgya2hRUE94VXAtTUxfY3p5U3F0T0pqaVFBckRWY3VuelRQVk5mYlFiMnI2cS1ZelJLM1VOTUdpa1FxUmNGalBlb1pURnI5TzhoWU01ajJzT2hSRHVQREZ3bXdjck45MDFrazNoZFZUNXlYWEZOMGZjUDZBY1dBU1Fad2FOYXhXUWJ3MnBQamlGejZrRVF4cjRuWUg2WnZLOWM?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Ex-Michigan QB breaks Andrew Luck’s Stanford bowl record - MLive.com",
+                "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmdYOTVSSW1hRUpQN2s2QlUtampBQTFERXdIejg1Nl9Zb0ZaNGdzSWFJRE9TNnlyUUpCQlphVkFHWFhRRzBGSmIxbTVRRnh5czhKN0tZU01JaFBDdGpDY2F6VkZyeWV4S0V3Mm8zSGIyazYyeEN5RVowRHJyWVpIUVloSEwtWmdtLUhhb3RuRGFnN0ZobW1KUXNvMWJWOU0tTDVWdENVUjJqN19nYlVZ0gHDAUFVX3lxTFAwQU94WVJzZ2dDbDF1a2N6b1g2VW1iR0RRMzBFckswOUo3bzhOaFVEOHQtV2xxY0hUSE0xSWpjSHl2SW1lbGFZQ1V2TzZoYzlhNXRuZ3ZlMFhVQmFjS3YtZnlNNGlDLVM4Nk1QNU1STjdrcl9wemJucVMzS1hwQ1M4aWVnMkJwSHRTN09kTGdVbWstN2dmT0d3YUxldEl3LVozVHRWR1NKY3lsRkUzbUJEeE1kbTNLWDNFdmlrNldOTTRLdw?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Former Michigan QB Bryce Underwood Gets Ideal Fit After Transfer Portal Decision - Heavy.com",
+                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFpSR0piY3JFSDFjZ2VZNTUxYUVnSzA0VVIzYWdESjh6NHVta3g1akpxMkxzNWlsWEFmNFktQWZNenI3emxaQVJJR1h0Q0U2amg5VGJlRFZpNmZ6WG5lREJWTzdPdDR5bUp6UGtiZFdLVW1PQlUySXZ6MnBKamcyR3gzVlpIaFoxZkNsN0RLWm95S3U4U2xabEFaVnNkX3loVzZITDZJd04tMC11?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Michigan Football: 5 biggest surprises from the 2026 season - Yahoo Sports",
+                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWxEb1VIV3J0M2tGbVo3S2stZTZ0cDhub3paeXBNLVRndl9MQU9fRUFNclRiZDhMOXdjWTR4ZUtaZWVYaGJ0ZE5XcHFJbC1WOURIbThpTEVGdkJSTW5vOTFacEIxYTJJTzg0bUVjNWFJalFQeHVsd3pLYU1XRHRwWUNVTW5BSnFPQlhCSGpWR3VZYWxxRWdrWnREQk9fX3RTLXV5cGhB?oc=5"
+              }
+            ],
+            "evidence": "public signal collector"
+          },
+          "fan_emotion": "worried",
+          "creative_angle": "Gift / relationship",
+          "product_signal_score": 111.1,
+          "copy": {
+            "angle": "gift",
+            "hook_template": "Gift-ready {team} pick: {line}",
+            "angle_label": "Gift / relationship",
+            "hook": "Gift-ready Michigan Wolverines pick: “BET M” on a t-shirt at $23.00.",
+            "ad_copy": "Gift-ready Michigan Wolverines pick: “BET M” on a t-shirt at $23.00. Angle: gift / relationship. Signal driving it: The 3-2-1: Michigan coaching staff moves, Bryce Underwood and QB thoughts, more - On3 Product: BET M (bet m michigan shirt). Verify licensing and the live listing before promotion.",
+            "captions": {
+              "instagram": "Locked in. Gift-ready Michigan Wolverines pick: “BET M” on a t-shirt at $23.00. Why now: The 3-2-1: Michigan coaching staff moves, Bryce Underwood and QB thoughts, more - On3 Full details on the listing. #michiganwolverines #betmmichiganshirt #michiganbetmtee",
+              "facebook": "Gift-ready Michigan Wolverines pick: “BET M” on a t-shirt at $23.00. Context for Michigan Wolverines fans: The 3-2-1: Michigan coaching staff moves, Bryce Underwood and QB thoughts, more - On3 It is a t-shirt at $23.00 from the Michigan Wolverines collection. Full details on the listing. https://gridironlocker.store/shop/bet-m/",
+              "x": "Gift-ready Michigan Wolverines pick: “BET M” on a t-shirt at $23.00. The 3-2-1: Michigan coaching staff moves, Bryce Underwood and QB thoughts, more - On3 https://gridironlocker.store/shop/bet-m/",
+              "tiktok": "Storytime, short version: Gift-ready Michigan Wolverines pick: “BET M” on a t-shirt at $23.00. Script beat: Frame the product as a gift for a specific person. Show the print, then the fit, then the price.",
+              "pinterest": "BET M - bet m michigan shirt idea for Michigan Wolverines fans. Frame the product as a gift for a specific person. T-shirt at $23.00."
+            },
+            "pinterest": {
+              "title": "BET M: Bet M Michigan Shirt",
+              "description": "Gift / relationship pin for Michigan Wolverines fans feeling worried. “BET M” on a t-shirt at $23.00. Use only after the product and licensing review.",
+              "keywords": [
+                "bet m michigan shirt",
+                "michigan bet m tee",
+                "go blue bet shirt",
+                "michigan wolverines fan gear",
+                "ann arbor football shirt",
+                "Michigan Wolverines game day outfit",
+                "football fan apparel"
+              ]
+            }
+          },
+          "risk": {
+            "level": "medium",
+            "blocked": true,
+            "decision": "HOLD_LICENSE_REVIEW"
+          },
+          "image": {},
+          "publish": {
+            "allow_auto_publish": false,
+            "reason": "Requires approved image, official platform connection, and human approval."
+          }
+        },
+        {
+          "product": "Limited Edition Cleveland Football Beware of the Dawgs Shirt",
+          "slug": "limited-edition-cleveland-football-beware-of-the-dawgs",
+          "product_url": "https://gridironlocker.store/shop/limited-edition-cleveland-football-beware-of-the-dawgs/",
+          "team": "Cleveland Browns",
+          "trend": {
+            "team": "cleveland-browns",
+            "story": "Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports",
+            "emotion": "worried",
+            "stage": "ACCELERATING",
+            "signal_count": 28,
+            "sources": [
+              {
+                "source": "google_news",
+                "text": "Ben Sauls remains Giants kicker for Week 16 against Lions - Yahoo Sports",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3lmUDFkbzJ1ME9MamF2YTk0X2piZGluY3c0QXJoV0drSzc5OWxSYlJ2R1lISERzQmRqd2QydTd1U05KcFRPTWc2eGFINDJTbnFoMVA3eVJsbWtCYmZhWXlZN3FmN0NGTzUyM0xwZk9VZzBEMmxLV0FORTZjaXJXeG5admNHSWRYZHg4ZQ?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Playoff hunt: Browns hope to beat Ravens Sunday - FOX 8 News",
+                "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kMTl0Mm1ld2pkM2R1TXVDUU9VdjJjQ3ZCVmx4czNkRDN1anhZZ2YwQ0J3TGdnc05JcGxqek9vR1ZndjNMVTdES1FhRTFRaXpvNlZxWF84N19xdWtsOHBNSTlmeHc0OGN5Snh1WC1sZXNRZW5CTDl1atIBfkFVX3lxTE8ySF9nbmNTUFNPME82RkV0bm96MlVGamRMM3dsUTRYaUtBWE42OWpLZWhrS3daeEMtS0RhWVJHdmRpNmtsd21qeG9meHdjVHNRMkxFNGZ1NlI3ejNXem0wUFFQR0s1ZkdsUTZJb1V2c09GcGNISVRGenh6U2xrQQ?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports",
+                "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOREhIU21lUUtibDBzUm80TUpLQlc2Z3FJR0hZUF9rNVUwbzlEZDV6dkdZSk4tVGt4eFVDYUhFRUo1WEsxZExDZE0xTWlkOUdXTWFHUGp5ZXNTZTZwRjlLSVptNVQtVUExMkhrYXlsR3lxUzkyZllsNWRuQTR1QWczUXFCMVJrNG9TMU9hR3RvNFotb3VCMl9jZzhrXzFJSWxXcy1VZWdZSnoyVUk?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Browns not overreacting to Shedeur Sanders’ rough outing vs. Giants; Rams’ 1st round picking looking good: Insider - Cleveland.com",
+                "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTmxNS29aX0l4aVdKQ0M0REExODFsNW5CSUEzQlZZSE43WW1hYWJtT205cnByZk1PQ2FLLXAtTkJOa0t5aExxNTFuSXJUSjFUY0UtV2hWNHptOERDRkNqazhmSWkwLWVjUnFUcmJKV0JfT0dBQzFvS0tFTGhucXdsOE1ZUUlUWUQ3WWlETWd5RTJSSVlRUTMxcnNXYVROSnhXUGZlWUhSTlpLOTlXRXptNS1zZkZVSXlvQ1hnS3B4d3cwbjZ3MXpqS3B5Z0FlQjM2VjNTX1ZNZmZ3TFdXRHRuYVVSUGV5bjRqUDNj?oc=5"
+              },
+              {
+                "source": "google_news",
+                "text": "Rams' traded draft picks have only grown in value: you're welcome, Browns and Chiefs - Ramblin' Fan",
+                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPclp4RGZvNnpjTUZsMldpeU0xd2NETGY5dTgyOVlOcGJKOW5YSUpIeFFraktNVmRsY0FqZUtVRnhjajByQVJRamJ4NFhmeGEwSmZaN0c5d0FwSjRyakE2TzBLa3I2NEgtcDd0LVAyWEN5ekVCV0YtVzVJbnZoX2V5UnJhMjFmSUU?oc=5"
+              }
+            ],
+            "evidence": "public signal collector"
+          },
+          "fan_emotion": "worried",
+          "creative_angle": "Inside-joke humor",
+          "product_signal_score": 86.7,
+          "copy": {
+            "angle": "humor",
+            "hook_template": "If you know, you know. {line}",
+            "angle_label": "Inside-joke humor",
+            "hook": "If you know, you know. “CLEVELAND FOOTBALL” on a t-shirt at $28.00.",
+            "ad_copy": "If you know, you know. “CLEVELAND FOOTBALL” on a t-shirt at $28.00. Angle: inside-joke humor. Signal driving it: Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports Product: Limited Edition Cleveland Football Beware of the Dawgs Shirt (beware of the dawgs shirt). Verify licensing and the live listing before promotion.",
+            "captions": {
+              "instagram": "Saved for Sunday. If you know, you know. “CLEVELAND FOOTBALL” on a t-shirt at $28.00. Why now: Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports See it on the shop page. #clevelandbrowns #bewareofthedawgsshirt #clevelandfootballbewareofthedawgstee",
+              "facebook": "If you know, you know. “CLEVELAND FOOTBALL” on a t-shirt at $28.00. Context for Cleveland Browns fans: Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports It is a t-shirt at $28.00 from the Cleveland Browns collection. See it on the shop page. https://gridironlocker.store/shop/limited-edition-cleveland-football-beware-of-the-dawgs/",
+              "x": "If you know, you know. “CLEVELAND FOOTBALL” on a t-shirt at $28.00. Cleveland Browns vs. Baltimore Ravens Week 16 Official Game Thread - 247Sports https://gridironlocker.store/shop/limited-edition-cleveland-football-beware-of-the-dawgs/",
+              "tiktok": "Nobody asked, but: If you know, you know. “CLEVELAND FOOTBALL” on a t-shirt at $28.00. Script beat: Lean on the joke only this fanbase understands. Show the print, then the fit, then the price.",
+              "pinterest": "Limited Edition Cleveland Football Beware of the Dawgs Shirt - beware of the dawgs shirt idea for Cleveland Browns fans. Lean on the joke only this fanbase understands. T-shirt at $28.00."
+            },
+            "pinterest": {
+              "title": "Limited Edition Cleveland Football Beware of the Dawgs Shirt: Beware Of The Dawgs Shirt",
+              "description": "Inside-joke humor pin for Cleveland Browns fans feeling worried. “CLEVELAND FOOTBALL” on a t-shirt at $28.00. Use only after the product and licensing review.",
+              "keywords": [
+                "beware of the dawgs shirt",
+                "cleveland football beware of the dawgs tee",
+                "browns dawgs shirt",
+                "dawg pound shirt",
+                "black browns tee",
+                "Cleveland Browns game day outfit",
                 "football fan apparel"
               ]
             }
