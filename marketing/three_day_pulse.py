@@ -20,6 +20,7 @@ PLAN_PATH = ROOT / "marketing" / "plan.json"
 SIGNALS_PATH = ROOT / "marketing" / "social-signals.json"
 OUTPUT_PATH = ROOT / "marketing" / "three-day-pulse.json"
 IMAGES_PATH = ROOT / "marketing" / "approved-images.json"
+CATALOGUE_PATH = ROOT / "data" / "catalogue-live.json"
 
 PLATFORMS = ("instagram", "facebook", "x", "tiktok", "pinterest")
 TEAM_ALIASES = {
@@ -45,6 +46,28 @@ def read(path: Path, fallback: Any) -> Any:
         return fallback
     with path.open("r", encoding="utf-8") as handle:
         return json.load(handle)
+
+
+def load_live_slugs(path: Path = CATALOGUE_PATH) -> set[str]:
+    """Sellable slugs from the storefront catalogue contract (Task 2).
+
+    The pulse must never emit a row whose copy links to an unpublished page,
+    so this fails loudly rather than falling back to an unvalidated plan
+    queue when the contract is missing.
+    """
+    if not path.exists():
+        raise FileNotFoundError(
+            f"{path} is missing. three_day_pulse.py validates every row "
+            "against the storefront catalogue contract - run "
+            "`python3 src/build.py && python3 src/catalogue_contract.py` "
+            "(or wait for the next refresh) instead of emitting unverified rows."
+        )
+    contract = read(path, {})
+    return {
+        row["slug"]
+        for row in contract.get("products", [])
+        if row.get("slug") and row.get("site_published")
+    }
 
 
 def clean(value: Any) -> str:
@@ -360,7 +383,29 @@ def main() -> None:
     plan = read(PLAN_PATH, {})
     signals = read(SIGNALS_PATH, {"items": [], "sources": {}})
     images = read(IMAGES_PATH, {})
-    products = plan.get("queue", [])
+    # Task 2 gate: validate every candidate row against the catalogue
+    # contract before selection, and report rejects in meta (below) instead
+    # of silently planning posts for pages that do not exist.
+    try:
+        live_slugs = load_live_slugs()
+    except FileNotFoundError as exc:
+        raise SystemExit(f"three_day_pulse.py: {exc}") from exc
+    rejected: list[dict[str, Any]] = []
+    products = []
+    for product in plan.get("queue", []):
+        if product.get("slug") in live_slugs:
+            products.append(product)
+        else:
+            rejected.append({
+                "slug": product.get("slug"),
+                "reason": "absent from data/catalogue-live.json "
+                          "(no published storefront page)",
+            })
+    if rejected:
+        print(
+            f"catalogue gate: rejected {len(rejected)} candidate row(s) with "
+            f"no published page: {', '.join(str(r['slug']) for r in rejected)}"
+        )
     generated = dt.date.today()
     days = []
     used_slugs: set[str] = set()
@@ -431,6 +476,10 @@ def main() -> None:
             "connected_sources": connected,
             "human_approval_required": True,
             "auto_publish_enabled": False,
+            "catalogue_gate": {
+                "rejected_count": len(rejected),
+                "rejected": rejected,
+            },
         },
         "mission": "Find what fans are talking about now, match it to an existing product, and prepare only the next three days of platform-native copy.",
         "days": days,

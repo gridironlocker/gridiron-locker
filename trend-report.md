@@ -1,6 +1,6 @@
 # Hunt Report - 2026-12-27
 
-Generated: 2026-12-27 13:10 UTC by src/hunter_intelligence.py
+Generated: 2026-12-27 13:29 UTC by src/hunter_intelligence.py
 
 Ladder: SIGNAL 4 · TREND 0 · OPPORTUNITY 1 · ACTION 0 · HEADLINE 2
 
@@ -21,7 +21,7 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 
 ### 1. Recruiting: the class built around QB19 - Michigan Wolverines
 - Level: OPPORTUNITY · Confidence: 69% · 🟢 READY (matched design, posting window open, evidence under 12 h)
-- Fan signal: "Devin Gardner Teases Impending 'Great News for Michigan' Tied to Transfer Portal" - Sports Illustrated (14 min ago)
+- Fan signal: "Devin Gardner Teases Impending 'Great News for Michigan' Tied to Transfer Portal" - Sports Illustrated (34 min ago)
 - Evidence: 7 reaction items (7.0 weighted) · 6 outlets · 0 utility listings excluded · 0 fan posts
 - Phrase velocity: new - 1 item in last 60 min, none in the window before
 - Sentiment: anxious - 'anxious' on 6/6 lexicon hits across 7 item(s)
@@ -33,8 +33,8 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Action: Threads - alternate angle (+20 min)
 - Action: Instagram - product creative after engagement confirms the angle (after the X post confirms the angle)
 - Action: Pinterest - keyword pin of the matched design (+2 h)
-  - Devin Gardner Teases Impending 'Great News for Michigan' Tied to Transfer Portal - Sports Illustrated - google_news (14 min ago) https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmtncVlnSl9tWEt5VFhzcjJ3Zjg0RUtuRTlHZXpUb2JmNFFmRVdhb3kwenVoOVpQTjJjSkNmclpRUDVPaFRYOWwtTnRaMGNtNmZCZHI3ODFLbmEwY3lkNnpwb0RPTld4VzdRV2t4UmN5dWdVWTltV0hDU0ItdnhucWNRN1RfWk5ILXd4LXpRcmVuVTl6YkRCQ25rbm1RNDBGb3dBNmJnc2Q5QTFWWFpZc1J2a3FhajR2NFhDaFNWTGI?oc=5
-  - Who's leaving and who's joining: Michigan football's 2027 transfer portal tracker - GBMWolverine - google_news (23 h ago) https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVng0MDVYUHgya2hRUE94VXAtTUxfY3p5U3F0T0pqaVFBckRWY3VuelRQVk5mYlFiMnI2cS1ZelJLM1VOTUdpa1FxUmNGalBlb1pURnI5TzhoWU01ajJzT2hSRHVQREZ3bXdjck45MDFrazNoZFZUNXlYWEZOMGZjUDZBY1dBU1Fad2FOYXhXUWJ3MnBQamlGejZrRVF4cjRuWUg2WnZLOWM?oc=5
+  - Devin Gardner Teases Impending 'Great News for Michigan' Tied to Transfer Portal - Sports Illustrated - google_news (34 min ago) https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmtncVlnSl9tWEt5VFhzcjJ3Zjg0RUtuRTlHZXpUb2JmNFFmRVdhb3kwenVoOVpQTjJjSkNmclpRUDVPaFRYOWwtTnRaMGNtNmZCZHI3ODFLbmEwY3lkNnpwb0RPTld4VzdRV2t4UmN5dWdVWTltV0hDU0ItdnhucWNRN1RfWk5ILXd4LXpRcmVuVTl6YkRCQ25rbm1RNDBGb3dBNmJnc2Q5QTFWWFpZc1J2a3FhajR2NFhDaFNWTGI?oc=5
+  - Who's leaving and who's joining: Michigan football's 2027 transfer portal tracker - GBMWolverine - google_news (24 h ago) https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVng0MDVYUHgya2hRUE94VXAtTUxfY3p5U3F0T0pqaVFBckRWY3VuelRQVk5mYlFiMnI2cS1ZelJLM1VOTUdpa1FxUmNGalBlb1pURnI5TzhoWU01ajJzT2hSRHVQREZ3bXdjck45MDFrazNoZFZUNXlYWEZOMGZjUDZBY1dBU1Fad2FOYXhXUWJ3MnBQamlGejZrRVF4cjRuWUg2WnZLOWM?oc=5
   - Former Michigan QB Bryce Underwood Gets Ideal Fit After Transfer Portal Decision - Heavy.com - google_news (2 d ago) https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFpSR0piY3JFSDFjZ2VZNTUxYUVnSzA0VVIzYWdESjh6NHVta3g1akpxMkxzNWlsWEFmNFktQWZNenI3emxaQVJJR1h0Q0U2amg5VGJlRFZpNmZ6WG5lREJWTzdPdDR5bUp6UGtiZFdLVW1PQlUySXZ6MnBKamcyR3gzVlpIaFoxZkNsN0RLWm95S3U4U2xabEFaVnNkX3loVzZITDZJd04tMC11?oc=5
   - Jake Dickert’s Michigan Overhaul Takes Ugly Turn as Former No. 1 RB Recruit’s Agent Alleges Broken Promises - Yahoo Sports - google_news (3 d ago) https://news.google.com/rss/articles/CBMipAFBVV95cUxOQU92V3lsbDdWLTctOVZkcVN0OUFGS3Z0V25GdHdtc3RmM1otdnlpSnJjN0pCVDQtcXVvRXY0WmhjMjRoaWI1S19LX01LdUtWOUFfVm5oWi1yaXVzNl91a093c21SZ1VDOWRVancwZUpjRXpSUGRucHAzTEh1d3ZGX0laelJaSno5QmV2aUxIcGhVdkY3QVIyY0JyMmRsb0MyWE5jcw?oc=5
 
@@ -50,7 +50,7 @@ Fan connectors: no fan posts observed - reddit error (HTTP Error 403: Blocked); 
 - Tracked names: shedeur sanders (17 window mentions, FTI 50)
   - Browns not overreacting to Shedeur Sanders’ rough outing vs. Giants; Rams’ 1st round picking looking good: Insider - Cleveland.com - google_news (3 h ago) https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTmxNS29aX0l4aVdKQ0M0REExODFsNW5CSUEzQlZZSE43WW1hYWJtT205cnByZk1PQ2FLLXAtTkJOa0t5aExxNTFuSXJUSjFUY0UtV2hWNHptOERDRkNqazhmSWkwLWVjUnFUcmJKV0JfT0dBQzFvS0tFTGhucXdsOE1ZUUlUWUQ3WWlETWd5RTJSSVlRUTMxcnNXYVROSnhXUGZlWUhSTlpLOTlXRXptNS1zZkZVSXlvQ1hnS3B4d3cwbjZ3MXpqS3B5Z0FlQjM2VjNTX1ZNZmZ3TFdXRHRuYVVSUGV5bjRqUDNj?oc=5
   - Browns Have Several Paths To Finding Their Franchise Quarterback - 247Sports - google_news (14 h ago) https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFVIQVlYQ3hla2g5M2ltaXNRb3pNS05JZkxwbWtObjZOZVhrd3RJQmpEUER1aDdqck1kZmRxREVUeG01SGpSd2JfczI0MmQ5UnRWbERoS2xTNm1tcUUtQ3BmSFVTeW1uQVFKbkNqUlBwRk5ldkliRnFiQW4tVVNnMGJkNkpnT1kzZnhqNW9Zd2V4T0lrX3Qyd0tQQkR6dEtxdE5JMFZteDdmUTVad2JPTFY1aHBvSnhK?oc=5
-  - How Sanders handled adversity after rough Giants outing - Cleveland.com - google_news (21 h ago) https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmxzeDBPMVlYYjl1TmxBMDZTTUJCb3ZycS1RcmxUZWNfM1RQUU1FYm9TQXhQNUFXVG9vNVJTV1dWOUdoYjJuRHhucG5pRXMwSGtJX2ZRYTlfcjUycHE4bnpKUmNya1htaTFSVUwtU2pBVHhSaWZSVmlKd3M2VlZTMGN6Q181bnlLMVpJN3RDVnNKU0l4Z3VxMUVIZUQ2RXBuaEhTTUxmcktqV2tpaWswSlVB?oc=5
+  - How Sanders handled adversity after rough Giants outing - Cleveland.com - google_news (22 h ago) https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmxzeDBPMVlYYjl1TmxBMDZTTUJCb3ZycS1RcmxUZWNfM1RQUU1FYm9TQXhQNUFXVG9vNVJTV1dWOUdoYjJuRHhucG5pRXMwSGtJX2ZRYTlfcjUycHE4bnpKUmNya1htaTFSVUwtU2pBVHhSaWZSVmlKd3M2VlZTMGN6Q181bnlLMVpJN3RDVnNKU0l4Z3VxMUVIZUQ2RXBuaEhTTUxmcktqV2tpaWswSlVB?oc=5
   - How will the Browns pressure QB Jacoby Brissett? | Burning Questions - Cleveland Browns - google_news (23 h ago) https://news.google.com/rss/articles/CBMipAFBVV95cUxOZktXY0kxY1RUbDU5VzdqWkVVaVlyQ2RJWWpHWmJIQ1o4bnYweEF0aUQ1Qjl3c2xibmZib05pNDRVcEdWVzJXRTBqS19EZndSRGpEbks5MXpjdzZ3OG1FV05vX2dMNDdONjU3OWdLc19JTUNUSkxWbk1IQWV5amRsZ1M4UjF4TFgxMzhvOTJ6ZFdwZFNSMFVjLWlnckhBMzNJcnoxQw?oc=5
 
 ### 3. Underwood era: QB19 in Ann Arbor - Michigan Wolverines

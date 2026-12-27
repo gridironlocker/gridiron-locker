@@ -1,9 +1,25 @@
 #!/usr/bin/env python3
 """Build the standalone promotion plan consumed by dashboard.html.
 
-The generator is deliberately small and dependency-free. It reads the scraped
-catalogue and the season/news snapshots, then writes exactly one generated
-artifact: marketing/plan.json.
+This is the SINGLE planner for the marketing half (CODEX-TASKS.md Task 1,
+delivered 2026-12-27). The former second planner in marketing/live_engine.py
+was deleted; that file now only emits the drops/Pinterest artefacts from the
+plan this script writes.
+
+Catalogue source of truth: data/catalogue-live.json - the contract the
+storefront publishes from build.ALL (see src/catalogue_contract.py). It is
+the ONLY list of sellable designs this planner scores. The stale Viralstyle
+crawl snapshots are never read as a catalogue here: using one was how the
+queue came to recommend 55 designs with no published page, three of which
+topped commercial-brief.json despite being unpurchasable.
+
+Per-design copy (name/art/keywords/theme) merges data/facts.json under
+src/catalog.py - hand-written copy wins, exactly as src/build.py merges
+FACTS. Platform captions come from marketing/copy_vault.py (unique per-team
+voice, absorbed from the old live_engine planner), falling back to the
+template platform_package() below if the vault cannot be imported.
+
+Writes exactly one generated artifact: marketing/plan.json.
 """
 from __future__ import annotations
 
@@ -23,7 +39,26 @@ MARKETING_DIR = Path(__file__).resolve().parent
 OUTPUT = MARKETING_DIR / "plan.json"
 SRC_DIR = ROOT / "src"
 sys.path.insert(0, str(SRC_DIR))
+# copy_vault lazily does `from marketing.plan import ENTITY_ALIASES`, so the
+# repo root and this directory both need to be importable when this file runs
+# as a script (python3 marketing/plan.py).
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(MARKETING_DIR))
 from collections_data import SEASON  # noqa: E402  (path is set immediately above)
+
+try:
+    from catalog import CATALOG as _HAND_COPY  # noqa: E402
+except Exception:  # pragma: no cover - facts.json alone still yields a plan
+    _HAND_COPY = {}
+
+try:
+    from copy_vault import (  # noqa: E402
+        generate_caption as _vault_caption,
+        generate_hashtags as _vault_hashtags,
+        get_headline_for_product as _vault_headline,
+    )
+except Exception:  # pragma: no cover - template fallback in platform_package
+    _vault_caption = _vault_hashtags = _vault_headline = None
 
 
 def load_delisted() -> set[str]:
@@ -248,6 +283,100 @@ PLATFORM_TAG_LIMITS = {
 def read_json(path: Path) -> Any:
     with path.open("r", encoding="utf-8") as handle:
         return json.load(handle)
+
+
+def utc_today() -> dt.date:
+    """UTC date, matching src/build.py's clock (AGENTS.md section 6)."""
+    return dt.datetime.now(dt.timezone.utc).date()
+
+
+CATALOGUE_PATH = ROOT / "data" / "catalogue-live.json"
+
+
+def load_catalogue(path: Path = CATALOGUE_PATH) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Load the storefront-published catalogue contract - the ONLY catalogue.
+
+    Fails loudly when the contract is missing or self-contradictory. There
+    is deliberately no fallback to a crawl snapshot: silently scoring a
+    stale crawl is the exact failure Task 1 exists to end. (In refresh.yml
+    this reads the contract committed by the previous run; the rebuild later
+    in the same run republishes it - the documented one-cycle lag.)
+
+    Returns (published_products, report) where report records every entry
+    withheld because the storefront itself says it has no page on disk.
+    """
+    if not path.exists():
+        raise FileNotFoundError(
+            f"{path} is missing. The marketing planner scores only the "
+            "storefront-published catalogue contract - run "
+            "`python3 src/build.py && python3 src/catalogue_contract.py` "
+            "(or wait for the next refresh) instead of falling back to a crawl."
+        )
+    contract = read_json(path)
+    products = contract.get("products") or []
+    if not products or contract.get("count") != len(products):
+        raise ValueError(
+            f"{path} looks wrong: count={contract.get('count')!r} but "
+            f"{len(products)} product rows - refusing to plan from a "
+            "contract that disagrees with itself."
+        )
+    published = [p for p in products if p.get("site_published")]
+    rejected = [
+        {
+            "slug": p.get("slug"),
+            "reason": "site_published=false in data/catalogue-live.json "
+                      "(no product page on the storefront)",
+        }
+        for p in products
+        if not p.get("site_published")
+    ]
+    return published, {
+        "generated": contract.get("generated"),
+        "count": len(products),
+        "rejected_unpublished": rejected,
+    }
+
+
+def load_facts() -> dict[str, dict[str, Any]]:
+    """Per-design copy: data/facts.json under src/catalog.py (hand copy wins).
+
+    Mirrors the FACTS merge in src/build.py so the planner scores the same
+    name/art/keywords/theme the storefront renders.
+    """
+    facts: dict[str, dict[str, Any]] = {}
+    facts_path = ROOT / "data" / "facts.json"
+    if facts_path.exists():
+        facts.update(read_json(facts_path))
+    facts.update(_HAND_COPY)
+    return facts
+
+
+def load_images(products: list[dict[str, Any]]) -> dict[str, str]:
+    """slug -> front-image URL for every catalogue product.
+
+    Mayzing front images live in the two Mayzing capture files under data/.
+    Viralstyle mockups ship as /img/p/<slug>-front.webp (the naming
+    src/build.py's _apparel_mockups() scans for; verified for the whole
+    Viralstyle half). The stale crawl snapshots are not consulted even for
+    images, so no code path here can resurrect an unpublished slug.
+    """
+    images: dict[str, str] = {}
+    for slug, product in ((p.get("slug"), p) for p in products):
+        if not slug:
+            continue
+        if product.get("partner") == "Mayzing":
+            images[slug] = ""  # filled from the capture files below
+        else:
+            images[slug] = f"/img/p/{slug}-front.webp"
+    for rel in ("data/mayzing_products.json", "data/mayzing_michigan.json"):
+        path = ROOT / rel
+        if not path.exists():
+            continue
+        for entry in read_json(path).get("products", []):
+            slug = entry.get("slug")
+            if slug in images and images[slug] == "":
+                images[slug] = (entry.get("img") or {}).get("front", "")
+    return images
 
 
 def normalize(value: Any) -> str:
@@ -810,43 +939,86 @@ def score_design(
     }
 
 
+def _vault_platform_package(
+    ckey: str,
+    slug: str,
+    product: dict[str, Any],
+    fact: dict[str, Any],
+    trends: dict[str, Any],
+    score: dict[str, Any],
+) -> dict[str, dict[str, Any]]:
+    """Platform copy from copy_vault (the old live_engine planner's edge):
+    unique per-team voice and headline-aware captions, with this module's
+    safe scene prompt. Falls back to the template package on any vault error
+    so a vault bug can never take the daily plan down with it."""
+    platforms: dict[str, dict[str, Any]] = {}
+    for platform in PLATFORMS:
+        try:
+            prompt = scene_prompt(
+                ckey, str(fact.get("theme", "classic")).lower(), platform,
+                bool(score["throwback"]),
+            )
+        except Exception:
+            prompt = f"{collection_info(ckey)['scene']}; game-day editorial"
+        platforms[platform] = {
+            "caption": _vault_caption(ckey, platform, product, fact, trends, slug),
+            "hashtags": _vault_hashtags(ckey, fact, platform, slug),
+            "prompt": prompt,
+        }
+    return platforms
+
+
 def build_designs(
-    products: dict[str, Any],
+    catalogue: list[dict[str, Any]],
     facts: dict[str, Any],
-    order: list[dict[str, Any]],
+    images: dict[str, str],
     trends: dict[str, Any],
     people: dict[str, Any],
 ) -> list[dict[str, Any]]:
-    people_lookup = build_people_lookup(people)
-    delisted = load_delisted()
-    skipped_delisted: list[str] = []
-    skipped_ended: list[str] = []
+    """Score every sellable design in the catalogue contract.
 
-    # Pass 1 — score every design and accumulate per-collection signal coverage
+    ``catalogue`` is the published-products list from load_catalogue() - the
+    storefront has already applied delisted/fulfillment gates and verified a
+    page exists for each slug, so every row built here is purchasable by
+    construction. A slug with no facts entry gets a minimal fact synthesised
+    from its catalogue row rather than being dropped silently.
+    """
+    people_lookup = build_people_lookup(people)
+    synthesised_facts: list[str] = []
+
+    # Pass 1 - score every design and accumulate per-collection signal coverage
     # so the content-gap and cannibalization factors are evidence-based.
     scored: list[dict[str, Any]] = []
     term_coverage: dict[str, int] = {}
     entity_coverage: dict[str, int] = {}
-    for row in order:
-        slug = row.get("slug")
-        ckey = row.get("col")
+    for source_index, entry in enumerate(catalogue):
+        slug = entry.get("slug")
+        ckey = entry.get("collection")
         if not slug or not ckey:
-            raise ValueError(f"Malformed order row: {row!r}")
-        if slug in delisted:
-            skipped_delisted.append(slug)
-            continue
-        if slug not in products or slug not in facts:
-            # The campaign is no longer live at the supplier (or never got a
-            # facts entry). Its Buy button leads to a "Campaign Ended" page,
-            # so it is de facto retired: skip it instead of crashing the
-            # daily build the first crawl after the supplier listing shrinks.
-            skipped_ended.append(slug)
-            continue
+            raise ValueError(f"Malformed catalogue row: {entry!r}")
         if ckey not in SEASON:
-            raise ValueError(f"Order row {slug!r} has no season snapshot for {ckey!r}")
-
-        product = products[slug]
-        fact = facts[slug]
+            raise ValueError(f"Catalogue row {slug!r} has no season snapshot for {ckey!r}")
+        fact = facts.get(slug)
+        if fact is None:
+            synthesised_facts.append(slug)
+            fact = {
+                "name": entry.get("name") or slug,
+                "art": entry.get("name") or slug,
+                "kw": [],
+                "theme": entry.get("theme") or "classic",
+                "type": entry.get("garment") or "Apparel",
+            }
+        # The product record the scorers join on. url is the STOREFRONT page
+        # from the contract, never a supplier campaign URL, so every caption
+        # template that embeds a link lands on our own product page.
+        product = {
+            "title": entry.get("name") or fact.get("name") or slug,
+            "url": entry.get("url", ""),
+            "price_usd": entry.get("price_usd"),
+            "front": images.get(slug, ""),
+            "desc": "",
+        }
+        row = {"slug": slug, "col": ckey, "i": source_index}
         trend = trends.get("collections", {}).get(ckey, {})
         score = score_design(row, product, fact, trend, SEASON[ckey])
         for term in score["season_search_terms"]:
@@ -854,11 +1026,11 @@ def build_designs(
         for entity in score["headline_name_matches"]:
             if int(entity["repeated_mentions"] or 0) >= 2:
                 entity_coverage[entity["name"]] = entity_coverage.get(entity["name"], 0) + 1
-        scored.append((row, ckey, slug, product, fact, trend, score))
+        scored.append((row, ckey, slug, product, fact, trend, score, entry))
 
-    # Pass 2 — assemble the full record including the TREND-MASTER opportunity.
+    # Pass 2 - assemble the full record including the TREND-MASTER opportunity.
     designs: list[dict[str, Any]] = []
-    for row, ckey, slug, product, fact, trend, score in scored:
+    for row, ckey, slug, product, fact, trend, score, entry in scored:
         info = collection_info(ckey)
         opportunity = compute_opportunity(
             ckey, fact, product, score, trend, SEASON[ckey],
@@ -873,16 +1045,30 @@ def build_designs(
             "catalogue_title": product.get("title", ""),
             "design_text": fact.get("art", ""),
             "theme": fact.get("theme", "classic"),
-            "product_type": fact.get("type", "Apparel"),
+            "product_type": fact.get("type") or entry.get("garment") or "Apparel",
             "price_usd": product.get("price_usd"),
-            "product_url": product.get("url", ""),
+            # catalogue-live `url` is the absolute storefront product page.
+            "product_url": entry.get("url", ""),
+            "buy_url": entry.get("buy_url", ""),
+            "partner": entry.get("partner", ""),
             "image_url": product.get("front", ""),
             "keywords": fact.get("kw", []),
             "score": score["score"],
             "score_breakdown": score,
             "opportunity": opportunity,
         }
-        item["platforms"] = platform_package(ckey, product, fact, score)
+        if _vault_caption is not None:
+            try:
+                item["platforms"] = _vault_platform_package(
+                    ckey, slug, product, fact, trends, score
+                )
+            except Exception:
+                item["platforms"] = platform_package(ckey, product, fact, score)
+        else:
+            item["platforms"] = platform_package(ckey, product, fact, score)
+        item["live_headline"] = (
+            _vault_headline(ckey, slug, fact, trends) if _vault_headline else ""
+        )
         designs.append(item)
 
     designs.sort(
@@ -905,18 +1091,13 @@ def build_designs(
         if breakdown["throwback"]:
             reasons.append("throwback penalty")
         item["reasons"] = reasons or ["evergreen catalogue fit"]
-    if skipped_delisted:
+    if synthesised_facts:
         print(
-            f"who's-who gate: skipped {len(skipped_delisted)} delisted design(s) "
-            f"from the marketing queue: {', '.join(sorted(skipped_delisted))}"
-        )
-    if skipped_ended:
-        print(
-            f"ended-campaign gate: skipped {len(skipped_ended)} order slug(s) with "
-            f"no live supplier campaign or facts: {', '.join(sorted(skipped_ended))}"
+            f"facts gate: synthesised minimal copy for {len(synthesised_facts)} "
+            f"catalogue design(s) with no facts entry: "
+            f"{', '.join(sorted(synthesised_facts))}"
         )
     return designs
-
 
 def make_calendar(designs: list[dict[str, Any]], start_date: dt.date) -> list[dict[str, Any]]:
     scheduled = designs[:14]
@@ -997,36 +1178,34 @@ def make_news_gaps(trends: dict[str, Any]) -> list[dict[str, Any]]:
 
 
 def build_plan(
-    products: dict[str, Any],
+    catalogue: list[dict[str, Any]],
     facts: dict[str, Any],
-    order: list[dict[str, Any]],
+    images: dict[str, str],
     trends: dict[str, Any],
     people: dict[str, Any],
+    catalogue_report: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    # order.json is a snapshot; the live catalogue moves (campaigns end at the
-    # supplier, new ones are added via sheet.py). Guard against a wiped or
-    # duplicated order file, not against a different-but-real count.
-    unique_slugs = {row.get("slug") for row in order}
-    if len(order) < 100 or len(unique_slugs) != len(order):
+    """Build the one promotion plan from the sellable catalogue.
+
+    ``catalogue`` is the published-products slice of the storefront contract
+    (see load_catalogue). Every entry yields exactly one queue row - the
+    invariant the regression tests pin - so the queue can never again point
+    at a design with no published page.
+    """
+    if not catalogue:
         raise ValueError(
-            f"data/order.json looks wrong: {len(order)} rows, {len(unique_slugs)} unique"
+            "empty catalogue: data/catalogue-live.json published no sellable "
+            "designs - refusing to build a plan from nothing"
         )
 
-    designs = build_designs(products, facts, order, trends, people)
-    # Every order row must resolve to exactly one queue entry, one skipped
-    # delisted slug, or one skipped ended/no-facts slug — the queue is the
-    # promotable catalogue, so its size moves with delisted.json and the
-    # supplier listing instead of being pinned to a magic number.
-    delisted_in_order = load_delisted() & unique_slugs
-    ended_in_order = {
-        slug for slug in unique_slugs - delisted_in_order
-        if slug not in products or slug not in facts
-    }
-    expected = len(unique_slugs) - len(delisted_in_order) - len(ended_in_order)
-    if len(designs) != expected:
-        raise ValueError(f"Expected {expected} promotable designs; found {len(designs)}")
+    designs = build_designs(catalogue, facts, images, trends, people)
+    if len(designs) != len(catalogue):
+        raise ValueError(
+            f"Expected exactly one queue row per sellable design "
+            f"({len(catalogue)}); found {len(designs)}"
+        )
 
-    generated_on = dt.date.today()
+    generated_on = utc_today()
     gaps = make_news_gaps(trends)
 
     # Per-collection strategy snapshot for the TREND-MASTER view.
@@ -1093,6 +1272,12 @@ def build_plan(
         for item in designs
     ]
 
+    report = catalogue_report or {}
+    rejected = report.get("rejected_unpublished") or []
+    synthesised = sorted(
+        entry["slug"] for entry in catalogue if entry.get("slug") not in facts
+    )
+
     return {
         "meta": {
             "generated_on": generated_on.isoformat(),
@@ -1101,16 +1286,24 @@ def build_plan(
             "design_count": len(designs),
             "platforms": list(PLATFORMS),
             "source_files": [
-                "data/products.json",
+                "data/catalogue-live.json",
                 "data/facts.json",
-                "data/order.json",
+                "src/catalog.py",
                 "data/trends.json",
                 "data/people.json",
                 "src/collections_data.py:SEASON",
+                "marketing/copy_vault.py",
             ],
             "output_file": "marketing/plan.json",
             "trend_window_days": trends.get("window_days"),
             "trends_generated_on": trends.get("generated"),
+            "catalogue_generated": report.get("generated"),
+            "catalogue_discarded": {
+                "count": len(rejected),
+                "drops": rejected,
+            },
+            "facts_synthesised": synthesised,
+            "vault_copy": _vault_caption is not None,
         },
         "score_rules": {
             "base": BASE_SCORE,
@@ -1144,6 +1337,8 @@ def build_plan(
             ),
             "headline_gap_count": sum(len(group["gaps"]) for group in gaps),
             "headline_count": sum(int(group["headline_count"] or 0) for group in gaps),
+            "unique_copy": _vault_caption is not None,
+            "vault": "team-specific voices, headline injection" if _vault_caption else "template fallback",
         },
         "queue": designs,
         "calendar": make_calendar(designs, generated_on),
@@ -1184,20 +1379,29 @@ def build_plan(
 
 
 def main() -> None:
-    products = read_json(ROOT / "data" / "products.json")
-    facts = read_json(ROOT / "data" / "facts.json")
-    order = read_json(ROOT / "data" / "order.json")
+    try:
+        catalogue, report = load_catalogue()
+    except (FileNotFoundError, ValueError) as exc:
+        raise SystemExit(f"plan.py: {exc}") from exc
+    facts = load_facts()
+    images = load_images(catalogue)
     trends = read_json(ROOT / "data" / "trends.json")
     people = read_json(ROOT / "data" / "people.json")
-    plan = build_plan(products, facts, order, trends, people)
+    plan = build_plan(catalogue, facts, images, trends, people, report)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    discarded = plan["meta"]["catalogue_discarded"]
     print(
         f"wrote {OUTPUT} · {plan['summary']['design_count']} designs · "
         f"top score {plan['summary']['top_score']} · "
         f"{plan['summary']['headline_gap_count']} news gaps"
     )
-
+    if discarded["count"]:
+        slugs = ", ".join(d["slug"] or "?" for d in discarded["drops"])
+        print(
+            f"catalogue gate: discarded {discarded['count']} unpublished "
+            f"design(s) from the contract: {slugs}"
+        )
 
 if __name__ == "__main__":
     main()

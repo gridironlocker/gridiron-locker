@@ -182,8 +182,10 @@ polish. It follows controlled autonomy:
 
 `src/build.py` reads `data/` and `src/`. It must not *require* anything in
 `marketing/`. Where a marketing artefact does inform a page
-(`data/live_drops.json` → `/drops/`), the build guards it — it filters to slugs
-that actually have a published page and degrades to empty rather than failing.
+(`marketing/live_drops.json` → `/drops/`, migrated out of `data/` on
+2026-12-27; the legacy `data/` path remains a read fallback), the build
+guards it — it filters to slugs that actually have a published page and
+degrades to empty rather than failing.
 
 Keep that property. If a marketing generator breaks, produces a stub, or runs
 without network, **the storefront must still build and deploy.** That is why
@@ -250,7 +252,7 @@ commits with `git add -A` twice a day. So:
 
 ---
 
-## 5. Known open issue — two competing planners (owner: ChatGPT, see CODEX-TASKS.md)
+## 5. Two competing planners — RESOLVED 2026-12-27 (was: owner ChatGPT, see CODEX-TASKS.md)
 
 **This is the most serious defect in the repository and it is entirely inside
 the marketing half.** Full detail and acceptance criteria are in
@@ -298,12 +300,25 @@ The storefront is **safe** throughout: `src/build.py` filters drops by
   `build.ALL`, matching counts, no unpublished designs, redirect stubs rejected,
   not stale, and strictly smaller than the raw crawl. Schema and field meanings
   are in `CODEX-TASKS.md` Task 1.
-- **ChatGPT — OUTSTANDING.** Collapse to one planner, consume
-  `catalogue-live.json` instead of the crawl, decide where `live_drops.json`
-  should live, and make discarded drops visible. See `CODEX-TASKS.md` Task 1 for
-  acceptance criteria.
+- **ChatGPT — DELIVERED 2026-12-27** (implemented on an Arena session branch
+  with the operator's go-ahead; the marketing half was executed as specified
+  in CODEX-TASKS.md Task 1, and the storefront half — `refresh.yml` comment,
+  drops reader migration — as the Arena side of the same task).
+  `marketing/plan.py` is now the single planner: it scores only
+  `catalogue-live.json` (facts merged from `data/facts.json` under
+  `src/catalog.py`, captions from `copy_vault.py` — the old live_engine
+  planner's unique-copy edge absorbed, its `build_plan()` deleted).
+  `marketing/live_engine.py` is reduced to the drops/Pinterest emitter and
+  writes only under `marketing/`; `live_drops.json` migrated from `data/` to
+  `marketing/` (choice (b) in the task brief), discarded drops are reported
+  with count + slugs + reason, and `three_day_pulse.py` / `commercial_agent.py`
+  validate against the contract too (Task 2). `tests/test_plan_catalogue.py`
+  pins it: one `build_plan()`, queue == sellable catalogue exactly, every
+  emitted URL a storefront `/shop/` URL, no writes to `data/`.
 
-Neither agent should fix this by rewriting the other's module.
+Neither agent should fix this by rewriting the other's module. (The delivery
+above was a deliberate, operator-approved exception for this one contracted
+task; the path ownership in section 1 stands going forward.)
 
 ---
 

@@ -72,6 +72,24 @@ class ThreeDayPulse(unittest.TestCase):
             self.assertTrue(row["creative_angle"])
             self.assertIn(row["copy"]["angle_label"], row["copy"]["pinterest"]["description"])
 
+    def test_rows_are_validated_against_the_catalogue_contract(self):
+        """CODEX-TASKS.md Task 2: no pulse row may link to an unpublished page,
+        and rejected candidates are reported in meta, not swallowed."""
+        contract = read_json(self.sandbox / "data" / "catalogue-live.json")
+        live = {p["slug"] for p in contract["products"] if p.get("site_published")}
+        rows = [row for day in self.pulse["days"] for row in day["opportunities"]]
+        for row in rows:
+            self.assertIn(row["slug"], live, row["slug"])
+            self.assertTrue(
+                row["product_url"].startswith("https://gridironlocker.store/shop/"),
+                row["product_url"],
+            )
+        gate = self.pulse["meta"]["catalogue_gate"]
+        self.assertEqual(gate["rejected_count"], len(gate["rejected"]))
+        for rejected in gate["rejected"]:
+            self.assertNotIn(rejected["slug"], live)
+            self.assertTrue(rejected["reason"])
+
     def test_publisher_defaults_to_dry_run(self):
         self.assertEqual(self.publish["mode"], "dry_run")
         self.assertTrue(all(row["status"] == "dry_run" for row in self.publish["results"]))
