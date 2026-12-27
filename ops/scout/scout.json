@@ -2,7 +2,7 @@
  "generated": "2026-12-27",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 34,
+ "peak_mentions": 38,
  "stats": {
   "products": 97,
   "collections": 4,
@@ -19,7 +19,7 @@
  "fti_rows": [
   {
    "name": "bryce underwood",
-   "mentions": 34,
+   "mentions": 38,
    "index": 100,
    "status": "trending",
    "gap": false,
@@ -28,8 +28,8 @@
   },
   {
    "name": "shedeur sanders",
-   "mentions": 17,
-   "index": 50,
+   "mentions": 21,
+   "index": 55,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -37,8 +37,8 @@
   },
   {
    "name": "ceedee lamb",
-   "mentions": 14,
-   "index": 41,
+   "mentions": 12,
+   "index": 32,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -46,8 +46,8 @@
   },
   {
    "name": "dak prescott",
-   "mentions": 6,
-   "index": 18,
+   "mentions": 10,
+   "index": 26,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -55,8 +55,8 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 4,
-   "index": 12,
+   "mentions": 6,
+   "index": 16,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -64,8 +64,8 @@
   },
   {
    "name": "micah parsons",
-   "mentions": 4,
-   "index": 12,
+   "mentions": 6,
+   "index": 16,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -74,7 +74,7 @@
   {
    "name": "deshaun watson",
    "mentions": 2,
-   "index": 6,
+   "index": 5,
    "status": "steady",
    "gap": false,
    "shoppable": false,
@@ -83,7 +83,7 @@
   {
    "name": "josh jacobs",
    "mentions": 2,
-   "index": 6,
+   "index": 5,
    "status": "steady",
    "gap": false,
    "shoppable": false,
@@ -92,7 +92,7 @@
   {
    "name": "kyle whittingham",
    "mentions": 2,
-   "index": 6,
+   "index": 5,
    "status": "steady",
    "gap": false,
    "shoppable": false,
@@ -101,7 +101,7 @@
   {
    "name": "myles garrett",
    "mentions": 2,
-   "index": 6,
+   "index": 5,
    "status": "steady",
    "gap": false,
    "shoppable": true,
@@ -183,8 +183,8 @@
  "gaps": [
   {
    "name": "ceedee lamb",
-   "mentions": 14,
-   "index": 41,
+   "mentions": 12,
+   "index": 32,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -192,8 +192,8 @@
   },
   {
    "name": "dak prescott",
-   "mentions": 6,
-   "index": 18,
+   "mentions": 10,
+   "index": 26,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -201,8 +201,8 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 4,
-   "index": 12,
+   "mentions": 6,
+   "index": 16,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -224,12 +224,12 @@
    "top_terms": [
     "browns",
     "cleveland",
-    "baltimore",
     "sanders",
-    "stadium",
+    "baltimore",
     "shedeur",
-    "roster",
-    "watch"
+    "playoff",
+    "watch",
+    "injury"
    ],
    "headline_count": 100,
    "headlines": [
@@ -279,8 +279,8 @@
    "gaps": [
     {
      "name": "ceedee lamb",
-     "mentions": 14,
-     "index": 41,
+     "mentions": 12,
+     "index": 32,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -288,8 +288,8 @@
     },
     {
      "name": "dak prescott",
-     "mentions": 6,
-     "index": 18,
+     "mentions": 10,
+     "index": 26,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -303,8 +303,8 @@
     "jones",
     "brian",
     "jerry",
-    "pickens",
-    "playoff"
+    "watch",
+    "pickens"
    ],
    "headline_count": 100,
    "headlines": [
@@ -312,13 +312,19 @@
      "title": "Updates: Brown to IR, Goodson back on 53",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xa18zanNFenFQcEhPYjVIeXBrT3Z5cnhHTjFnLXVqZ0phOWlDeThhb2lHVlFzMWYyU29CNV8tSUpNYlNkZjRDNUplekN0RGZHQWp6YURpZmljOUplbWIxN1loQlR5TmM?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Sun, 27 Dec 2026 07:06:20 GMT"
+     "pub": "Sat, 26 Dec 2026 08:00:00 GMT"
     },
     {
-     "title": "Joey Porter Jr. on first year in Dallas, future with Cowboys and more",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVk1ckt5U2JINlNaWjV6ZXMtbUdoNmYyMk4zekRObGhjUUVhUDhrSGF0WmdpV0FGb09Lbmp1RkMwRVZxQWhfU0lTV3pMRHJtelhnUnFhV2ZQYlk5T3lpbHBzbFU2cFRzdzk3RUFId09BcUpmS2p1MU4zT0xzV25KVTJhSUZybzFYNF9vY2ZFYlJZV29jMXFoTW1FTGh6Z01vVVMzdw?oc=5",
-     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Wed, 23 Dec 2026 23:05:56 GMT"
+     "title": "What time do the Dallas Cowboys play today against the LA Rams?",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYmxtNUVSNTBndGdpOHNXVVp1QjU4Y2FRUF8ySFdQbEp1VFJKZ2R4NzIxRFQtOW5zcnlYd1lnRUs2VmRfSXpmczBmaWZsTTFwTzJQRDBWZDk4N01KX2ZKWndUdVpZVS1fWEROakJZRE1jd3hSdW8zdWwwMXVsTEJfdktEN29rb1dkbzAzQmdEVU5oZmZyeXV4bW1tbm5MYlBYRWhLS2V4cVctbXdrSWNjODNGdjI4bl9ybHJIVUV2QWtVNXR6VFc2YnhrclBhVUZtUmc?oc=5",
+     "source": "El Paso Times",
+     "pub": "Sun, 20 Dec 2026 17:38:00 GMT"
+    },
+    {
+     "title": "Where to Watch: Jaguars vs. Cowboys, Week 16 of 2026 NFL Season",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzltUHRqMGwtekdWbFN4WlhyTVA3eVpoSGpQaXBHcE5NeGVSUUVHWlBmZVQwLUFPbXdJUFBvY2llc3A3X2p1UnVrY1BIbzdwYkdBZ0o2M3lwQnNsR0l6MEk0d2t1OWl2QVlMZ05kYk53YkZsVlBSWjM2WHpRVE9vQlJXX3hPOE5MUi1JZlFmMmVzVWM?oc=5",
+     "source": "Jacksonville Jaguars",
+     "pub": "Wed, 23 Dec 2026 16:52:03 GMT"
     },
     {
      "title": "Dak Prescott 'disappointed' by missing postseason for third straight season",
@@ -327,16 +333,10 @@
      "pub": "Mon, 21 Dec 2026 02:57:59 GMT"
     },
     {
-     "title": "Cowboys-Jaguars: How to Watch, Listen, Stream in Week 16",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQk84LVJYa0JPNzNFa0YwYzZNMVJobW9jaHA4WVh4dlJ0ekF2ZHVycDRUczRDclJlYm5DLVNNT19XX01seEhtaF9QWmtBbGNpUm1wQ3VBZW04enFkbUZlZ2RrYllPXzIyYTNCTF9NOV9MMTBJeFN5N0RZd1ZFVDd0SmE5aEdwczlLMEl0NzNqb2hlZw?oc=5",
+     "title": "Joey Porter Jr. on first year in Dallas, future with Cowboys and more",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVk1ckt5U2JINlNaWjV6ZXMtbUdoNmYyMk4zekRObGhjUUVhUDhrSGF0WmdpV0FGb09Lbmp1RkMwRVZxQWhfU0lTV3pMRHJtelhnUnFhV2ZQYlk5T3lpbHBzbFU2cFRzdzk3RUFId09BcUpmS2p1MU4zT0xzV25KVTJhSUZybzFYNF9vY2ZFYlJZV29jMXFoTW1FTGh6Z01vVVMzdw?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Fri, 25 Dec 2026 18:50:07 GMT"
-    },
-    {
-     "title": "Gut Feeling: Cowboys-Jaguars staff predictions",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRENqZy1HRzBLOFRhNWV5TkhHcUhWVVpjaUltNlNodi1RWDJpVmlzaFAwNU9neF8zX25sRnFCMW56QkhHb0JJcWhVX2JpbHM5VXZydXBkdnlsOHJGTnZYbFYwN1hTd3AtLWtjSEFsSVRnWUV6ZndtM3pnYXcyYUFFOE1JSm9qa3c?oc=5",
-     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Fri, 25 Dec 2026 22:40:56 GMT"
+     "pub": "Wed, 23 Dec 2026 23:05:56 GMT"
     }
    ],
    "fti_count": 2
@@ -354,8 +354,8 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 4,
-     "index": 12,
+     "mentions": 6,
+     "index": 16,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -367,10 +367,10 @@
     "green",
     "chicago",
     "christmas",
-    "loss",
     "watch",
+    "loss",
     "injury",
-    "playoff"
+    "matt"
    ],
    "headline_count": 100,
    "headlines": [
@@ -431,28 +431,28 @@
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Michigan Football Roster Review: Players Leaving, Biggest Questions & Transfer Needs",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ0wycWVTLTZZVWVxaXBqT1FMZ29BRnpzd3FpbzlzN0p2WFlCdnJVNHh1MjBLdUZBWXd5a1MtM1hVY1hjSFIyWGRNYmVZdWFyWUF5RGwtOGFoRjN1QkJzYkpsYzhSdS12ZXgzdUR0dThlVmZxLXZGNW1uWXVvQUYycXJwdHFHVUp6dkRYaTdqM1VoMUlBdjNaMDdmZ2NWdzMyUkFtcUdJNHh0TzBFSEF4MUxWcHdQVkhiWU5JcmxTOG5JVWVnb0RBRTRkNnVKS09zVmV3?oc=5",
+     "title": "Michigan Football No Longer Expected to Land 2028 4-Star Offensive Lineman",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT25nUlBMVWVuUWt2ZlRQSDZUMU42V1V4T3JycDR0dVFHYVhiTlZBU09fYUlWWEtRVjdtdFlnR2IyeDQ3OGxXSkk3QU1leFcwa2Z0bWxVajA4Z09QV1laMkx5aW5TN25sZ2pndFp2Y0s5dkd1UmZBR21kSjhPcUcweWVYVGttNmg5bHJEcFVmVXo3ZjVMbVZlVWdEaHZfUWVEVjJiTXoyN0hhZGtuV00wclVXdkVIMmYzUzc2dUNRZmhQR0VpWHZmTHRUZw?oc=5",
      "source": "Sports Illustrated",
-     "pub": "Wed, 23 Dec 2026 13:51:53 GMT"
+     "pub": "Sun, 27 Dec 2026 14:56:54 GMT"
+    },
+    {
+     "title": "Michigan football rumors: Gio Lopez following Jake Dickert to Wolverines is no sure thing",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOTY2MDRWWVNnMHJ1MFRiSEhJSnJxT2F3c0ZmOGhzNi1YRG1WUzlOWVpESHd4M1FUOC01aXRMLU1TVzdHYUt5cVFPakdubXAzcm1Mc2pfZ0RvRHJzN00xbFVzTGxKZXlBSlZZbnViQTFxTEh3SzVuTUwxOUJiQU1RMWFLd1UxS1RjT0hTeWxaQkJkTThkc2lDRWJ6UlJDLTMwR3c?oc=5",
+     "source": "Yahoo Sports",
+     "pub": "Sun, 27 Dec 2026 18:06:13 GMT"
+    },
+    {
+     "title": "Michigan transfer portal, coach movement tracker as Jake Dickert era begins",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSDl4b0g5cy11UW95bk9tVnE1YWpocGJnb1EzRzdzOW9KR2xVT29ZZDlfOENiZGlrNUhqakdyUXRUZmJhN1lzSVQ4SS1ySnlxOFAweTNQMDlEQm9OSEtVR05laXhGVHRHdUMtWUR6MEEzVEhFRkZadXQwVkpaazNkOFJUZlVscmhTbjlZYld2eFNPR0x3LWtRX2N4VlVHYkxmRXR3WWpGV3ZSQVNYNFNMcl82Y3FBQTNkZ1JFa1JpLVU5SnFG?oc=5",
+     "source": "On3",
+     "pub": "Thu, 24 Dec 2026 08:00:00 GMT"
     },
     {
      "title": "Two more Michigan players set to transfer, including a coach\u2019s son",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd1hpVDVXNHZucGdzVFpXV1BQMGx5QmRxSEJqaW9wV0FtaGdRdWtreVRFZzgydW5wcHNsZU1rWXdGWm1KS3JYZEEyUHFReHd5enA4RlBvM1dxTDVSTnQzVFp6N1MyTVlnN0JOdWJqSm1ZUHYzbXYxUGkyU19DS3QxRkZMYVY2THhNWHpDWDN3bHhrdWdKeWMxWHQ1MmxuMDZkQWllbFhDTnpuQ2tpdUJaNzZPenBSeEZNYWFR0gHPAUFVX3lxTE9WZTdwNXZiVUtjeGl0UmUza0VKbUFXTEVVWHFDQkFZQ1JWdzlCblNJWGhwcVZPMHdGci1KM2U3LVMtbC0tU2M5TVFJeFNpZVA3bjE2WXducllqaE5EaXM5TmRNc2ZVZXljc2pYS2ZZb2t6NjNIRU5GUHdqZExJMzFlbXJSMTBsSHA5aEFQOEFaYjBqSldsSjhPd3dId3BQWlNDUUh2ZVhYV29lbHlqY0pfUFZmaUk5dXB3eG1xbU41VDF5dHFlZDZQcFQ1dC13Yw?oc=5",
      "source": "MLive.com",
      "pub": "Wed, 23 Dec 2026 13:38:00 GMT"
-    },
-    {
-     "title": "Michigan Wolverines Defender Announces Sudden Transfer Decision",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVg1ZGRBZTd5YTE1aURjckI4eUVNaXVMSWR3MmVmcUlMR3pTbXZkTGhCbDJXX3lubE8wTW5hYWN3RzF3UnZ3T1N3TDhFa0tjOWc4Ny1FV0VyZ2dvZVUtTFhHcm1Na2k3aTQzTzlObjZualVmNnd5b3N1V01RZW45eV9MdjhIUDZMd0FwbHVsWTk4ZHgwWW41a0tBN3h4cDFiT2tEY0FrMzYzc2xzNWRBcw?oc=5",
-     "source": "Yahoo Sports",
-     "pub": "Tue, 22 Dec 2026 22:07:05 GMT"
-    },
-    {
-     "title": "Michigan is working to 'reset the numbers' on the roster, and GM Rob Schlaeger is one of the best",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUGRpWVlXMFRJVlpCZ0luWHBLVk1SQkxXSVhVWGlYbjR1VVZkM241S2N3TGd6TDlHY01vYVMzU2MtcWRuVTdsSllBUERXYTZ4UDhBSjRZVVRxUnI0VWd0aWU5aG9yUndqV3dQZGNhVm0xaThUYUw0TjVPN2k2aXJlaWhSU21kdGtmMTJLX3lOWkc3cVMtdDIxRGVIYkEtV0JPWW1xMzBJMVRmNkM1cnFzNVk2LU04QWR3YkRMWnI0NlFsSFJC?oc=5",
-     "source": "On3",
-     "pub": "Fri, 25 Dec 2026 19:04:02 GMT"
     },
     {
      "title": "Rob Ezell's arrival plus Bryce Underwood's exit at Michigan football make it seem inevitable that Wake Forest QB Gio Lopez is on his way. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Brett Davis, IMAGN IMAGES via Reuters Connect",
