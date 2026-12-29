@@ -2,7 +2,7 @@
  "generated": "2026-12-29",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 30,
+ "peak_mentions": 23,
  "stats": {
   "products": 97,
   "collections": 4,
@@ -12,33 +12,33 @@
   "throwback": 0,
   "steady": 97,
   "gaps": 4,
-  "moments": 2,
+  "moments": 0,
   "tracked_names": 18,
   "dead_campaigns": 66
  },
  "fti_rows": [
   {
-   "name": "bryce underwood",
-   "mentions": 30,
-   "index": 100,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "michigan"
-  },
-  {
    "name": "shedeur sanders",
-   "mentions": 27,
-   "index": 90,
+   "mentions": 23,
+   "index": 100,
    "status": "trending",
    "gap": false,
    "shoppable": true,
    "collection": "cleveland-browns"
   },
   {
+   "name": "bryce underwood",
+   "mentions": 22,
+   "index": 96,
+   "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "michigan"
+  },
+  {
    "name": "matt lafleur",
-   "mentions": 13,
-   "index": 43,
+   "mentions": 11,
+   "index": 48,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -46,8 +46,8 @@
   },
   {
    "name": "dak prescott",
-   "mentions": 10,
-   "index": 33,
+   "mentions": 8,
+   "index": 35,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -55,35 +55,44 @@
   },
   {
    "name": "ceedee lamb",
-   "mentions": 8,
-   "index": 27,
+   "mentions": 6,
+   "index": 26,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
   },
   {
-   "name": "myles garrett",
-   "mentions": 4,
-   "index": 13,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
-  },
-  {
    "name": "todd monken",
    "mentions": 3,
-   "index": 10,
+   "index": 13,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "cleveland-browns"
   },
   {
-   "name": "denzel ward",
+   "name": "deshaun watson",
    "mentions": 2,
-   "index": 7,
+   "index": 9,
+   "status": "steady",
+   "gap": false,
+   "shoppable": false,
+   "collection": "cleveland-browns"
+  },
+  {
+   "name": "myles garrett",
+   "mentions": 2,
+   "index": 9,
+   "status": "steady",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
+   "name": "denzel ward",
+   "mentions": 1,
+   "index": 4,
    "status": "steady",
    "gap": false,
    "shoppable": true,
@@ -91,39 +100,30 @@
   },
   {
    "name": "jordan love",
-   "mentions": 2,
-   "index": 7,
+   "mentions": 1,
+   "index": 4,
    "status": "steady",
    "gap": false,
    "shoppable": true,
    "collection": "green-bay-packers"
   },
   {
-   "name": "kyle whittingham",
-   "mentions": 2,
-   "index": 7,
-   "status": "steady",
-   "gap": false,
-   "shoppable": false,
-   "collection": "michigan"
-  },
-  {
    "name": "josh jacobs",
    "mentions": 1,
-   "index": 3,
+   "index": 4,
    "status": "steady",
    "gap": false,
    "shoppable": false,
    "collection": "green-bay-packers"
   },
   {
-   "name": "deshaun watson",
-   "mentions": 0,
-   "index": 0,
-   "status": "quiet",
+   "name": "kyle whittingham",
+   "mentions": 1,
+   "index": 4,
+   "status": "steady",
    "gap": false,
    "shoppable": false,
-   "collection": "cleveland-browns"
+   "collection": "michigan"
   },
   {
    "name": "jj mccarthy",
@@ -183,8 +183,8 @@
  "gaps": [
   {
    "name": "matt lafleur",
-   "mentions": 13,
-   "index": 43,
+   "mentions": 11,
+   "index": 48,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -192,8 +192,8 @@
   },
   {
    "name": "dak prescott",
-   "mentions": 10,
-   "index": 33,
+   "mentions": 8,
+   "index": 35,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -201,8 +201,8 @@
   },
   {
    "name": "ceedee lamb",
-   "mentions": 8,
-   "index": 27,
+   "mentions": 6,
+   "index": 26,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -211,7 +211,7 @@
   {
    "name": "todd monken",
    "mentions": 3,
-   "index": 10,
+   "index": 13,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -233,7 +233,7 @@
     {
      "name": "todd monken",
      "mentions": 3,
-     "index": 10,
+     "index": 13,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -243,11 +243,11 @@
    "top_terms": [
     "browns",
     "cleveland",
+    "baltimore",
     "playoff",
     "sanders",
-    "baltimore",
     "shedeur",
-    "loss",
+    "playoffs",
     "stadium"
    ],
    "headline_count": 100,
@@ -271,16 +271,16 @@
      "pub": "Wed, 23 Dec 2026 11:00:00 GMT"
     },
     {
-     "title": "Cleveland Browns' playoff chances take a hit after comeback bid falls short in 23-20 loss to Baltimore Ravens",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWlZOMGQ3NWVOVE9iT3FQeE5qMmhfeHhhU3kwdC1acXZvUVJYQUR0eVU1UlR0SDFSWEx1S2tmcjBpX0hSd1Z1OFFBZDlpWTVYc1AzOTZBQm1VSmc3U0RjSS1DYWE4QWxULTVGV016OGMxa0FnS1ZnSmJqelhZb1FfVjJqdHNHNDRvSlVxWHFiaWdHTXVleEJiT3hvMXU4UlQ4NTBDRm9Ob2VwcE9yVHU0VkF0TEkzcU1SUTBtQzNhR3lQbXJUWXBKU1BjaERfQW4yOXlYeEdhc2M?oc=5",
-     "source": "WKYC",
-     "pub": "Sun, 27 Dec 2026 21:42:00 GMT"
-    },
-    {
      "title": "Cleveland Browns' $600 million in state funding for new stadium is on hold",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOHo0WU1zdWViVnEwZlFpSlBXdmFYem01d21sald3ZGlKX2NwRlN1WTBYZ1NqQkVIU0NIY1hMcEl3VGhLTkZKX0lpMV9fVVBmcTYyYkx4RFZvNC11Ml9lR2l6M0ZpMEZCOVdVZmJacnM2bDVDUWpjN3kyOVhxbmNsR3hLSDQxY2dSUzhwZHJqVWdpRVVCanNfaXdxanpJYkJjaUNybmZ4NHlscTFZOXRWaUVhbTBSQXJUZzNSM25GSzktRFowRmZnMXg0VUNKdkRjM056Yw?oc=5",
      "source": "Yahoo Sports",
      "pub": "Wed, 23 Dec 2026 18:43:34 GMT"
+    },
+    {
+     "title": "Can't-Miss Play: Harold Fannin Jr.'s powerful stiff-arm sends Chandler Rivers directly downward",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUzJ0RWxVYWY5VGdrU0g5SlJSU00tUkUwcWZNR0ZTeGlhWEpsMm9vS0xTS19xUUJabG5QaUhuaE9lR016MWh2MFZidHNJY2lfa2kzR0tmWThIVmVyVWllbGw2OS1LV1Q3REtxaEZIbjRkNEtGcTBwN2NBWllyX0lacUJyamJzVm1kMDJKdkVfVGxSSFBid0l0WjNJLVBidXBMUjVhbXFjVGF3NnN2WlVLZDRmNm1UcjlsU2ZfSQ?oc=5",
+     "source": "NFL.com",
+     "pub": "Sun, 27 Dec 2026 19:29:04 GMT"
     }
    ],
    "fti_count": 7
@@ -298,8 +298,8 @@
    "gaps": [
     {
      "name": "dak prescott",
-     "mentions": 10,
-     "index": 33,
+     "mentions": 8,
+     "index": 35,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -307,8 +307,8 @@
     },
     {
      "name": "ceedee lamb",
-     "mentions": 8,
-     "index": 27,
+     "mentions": 6,
+     "index": 26,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -318,12 +318,12 @@
    "top_terms": [
     "cowboys",
     "dallas",
+    "jerry",
     "jones",
     "loss",
-    "jerry",
     "schottenheimer",
     "brian",
-    "lamb"
+    "christmas"
    ],
    "headline_count": 100,
    "headlines": [
@@ -332,12 +332,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xa18zanNFenFQcEhPYjVIeXBrT3Z5cnhHTjFnLXVqZ0phOWlDeThhb2lHVlFzMWYyU29CNV8tSUpNYlNkZjRDNUplekN0RGZHQWp6YURpZmljOUplbWIxN1loQlR5TmM?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
      "pub": "Sun, 27 Dec 2026 08:00:00 GMT"
-    },
-    {
-     "title": "Game Report, 2026 Week 16: Jaguars 30, Cowboys 24",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRzJXRjY2aTlfVUVKUEFuR044ZnVkS29lUjJtRm5Tdm5kc0lnZjc1dkNFbjJnalR1dkJiX2pzMHowUGdwR3otVEJxU1dhaVNpd0tVSnNQWkRZMmpwdWR5SUFHMjRnbWFXNl9mMEI5U1B2UGNkTDJVMjhHZk1SZUN2Ng?oc=5",
-     "source": "Jacksonville Jaguars",
-     "pub": "Mon, 28 Dec 2026 06:22:21 GMT"
     },
     {
      "title": "Jerry Jones vows to 'do things differently' when offseason approaches",
@@ -352,10 +346,16 @@
      "pub": "Mon, 28 Dec 2026 23:24:42 GMT"
     },
     {
-     "title": "Jerry Jones, Dak Prescott reiterate desire to keep George Pickens with Cowboys long-term",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWHNxNTYwSVVwZHk3QkttdzlTaW45LWhEcDJ4NGo5dlhlZmZ2S0tCZUtESUpJTWJmMWxtaVNuOEpWOEtval9yekZjaTQ5ZGpNYUlnaG9yRkJNcVNvSmlEMU92eUxtVG1SeXJiVnctRS0wbnpnN290RlVPYlM4blF0Y1BwM1kyX1FPNEtRUDVWamRheThwdU5KNmtaYTROLWRITm9uUGNkdjFLbU0yU09GMXdfVGNsZlNXUnp2Zmlhbw?oc=5",
+     "title": "Joey Porter Jr. on first year in Dallas, future with Cowboys and more",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVk1ckt5U2JINlNaWjV6ZXMtbUdoNmYyMk4zekRObGhjUUVhUDhrSGF0WmdpV0FGb09Lbmp1RkMwRVZxQWhfU0lTV3pMRHJtelhnUnFhV2ZQYlk5T3lpbHBzbFU2cFRzdzk3RUFId09BcUpmS2p1MU4zT0xzV25KVTJhSUZybzFYNF9vY2ZFYlJZV29jMXFoTW1FTGh6Z01vVVMzdw?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "pub": "Mon, 28 Dec 2026 06:40:05 GMT"
+     "pub": "Wed, 23 Dec 2026 23:05:56 GMT"
+    },
+    {
+     "title": "Brian Schottenheimer: Cowboys still 'playing to win' despite playoff elimination",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX05oc2t6ZkNIUGluaTMyaVNRNEs3M1duclQ4U2dFVUl5VVJjVXUyWTJIdmd0T2htVXhVWm8zVXZLNHVnMmY3cWxGSzJvVXpmZjloc1ZqX3FyOER0UklGb1Z5akNySWFGOGRkaWk0X2hHem9QbW11UndobjVfSGZ4d3lyUXhRSUFQOHlzOVRYUG9mSmprMXd5S2pqSGFTTmVUbTBDdmxnNVJhTHNTUXJ1V1Jn?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "pub": "Mon, 21 Dec 2026 23:19:49 GMT"
     }
    ],
    "fti_count": 2
@@ -373,8 +373,8 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 13,
-     "index": 43,
+     "mentions": 11,
+     "index": 48,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -388,8 +388,8 @@
     "christmas",
     "matt",
     "lafleur",
-    "loss",
-    "playoff"
+    "playoff",
+    "loss"
    ],
    "headline_count": 100,
    "headlines": [
@@ -406,12 +406,6 @@
      "pub": "Fri, 25 Dec 2026 11:30:00 GMT"
     },
     {
-     "title": "Packers-Bears Matchups: Green Bay Must Overcome Clear Disadvantages",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0RrekdwVDdHUjZUcXJINV82WWx3RF9ISjFQSFBFUU5FN3NNSFRIWVFhcnZlMGt4Znl5dW96ZURLZjlpT3BNQzJ0UlVXNG5wVWNuUV9TZ3JLS2xNRXZMNEYxS2x3cGY4ekIwcDQ5SnRGSTlNbGxiMnB3WVFsX1R3THRVdGg5TnBJaklUWE1HYzZGbVRPeHB0REJYVzZkbVpObjY1Qg?oc=5",
-     "source": "Sports Illustrated",
-     "pub": "Wed, 23 Dec 2026 14:30:37 GMT"
-    },
-    {
      "title": "Grading the Chicago Bears vs. the Green Bay Packers",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGk2X2dBWldIQktMcEdweENGVEYyempvSE5pbVZnUGdtaUktbnYxME9lak9UQzRpWVdBQlZoMDFVZ3ptY2RFWW1iUkEtU0twOURETzVEcUE4VWl6NG41SjZ6UWRoWWZBcFlNb2tfYnFSSFFWNFhWZDNzem5SXzNtWjBDOHXSAYoBQVVfeXFMTmNwMGM0Z3A5Rk1KakN3ZFVRcHhmcXN2QkxQREdjUGFaRHVYQTBUbVNkalBmYm04YTVZWlZleC1VTWhsYlExV19TVmQxRXF1M3JEVW1nSE4tTjdtdUZDQVRjRG9SNFg3dXFvYXlVbW5DcnAwTURfc2FMWXZpMjVhMG9ScFlTeE5UalVR?oc=5",
      "source": "FOX 32 Chicago",
@@ -422,6 +416,12 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2puWm9KeXBERl9LbldLSUhyMDVhbUJ2SHY1WlEwb0hRTjJaX3hHTmNOajd6RV9odmxkenB5R1JaRGhKOEhkcTJEb0ZqaG52NWVic2JXWTZ2SjN3OXFMOXlaWTBzLUpYQnFxRmFuVEE1LXBZUElKdmNSUU5qWXVtVUJFcS1scjh0bXVRX3o4dHNFNHktczUwc3ZkeldBb2xETlY3U2hKYm5WOUY3aDZldWlWSkdDRmRUd01GWURacFkyMWJPc1HSAcsBQVVfeXFMTUVOTzZpa2pBbDRUN2pXY0NpRmNvcFdHbHp3SHdfbGYzeWd5THhmVFhybW9fSmpuUVFCRjRicmxITXBFRzNwYjRRUkZ0UGVkSFBBQmRjbnVWRUFDR24tVmZGUUU3cFdHanZQaGF5MHBxXzZxdmVIWUNwZUFFUFNoYjQtR3ExUzE5aHoyWVhLNW0xcnFCckd3Skxndm5kZ1BNcWs3T2paMnBweDZ6ZG9xMk0xTFFna19oSm85QmV2UERRakhBdXkwd2Z4c3c?oc=5",
      "source": "ABC7 Chicago",
      "pub": "Fri, 25 Dec 2026 17:02:41 GMT"
+    },
+    {
+     "title": "Packers-Bears Matchups: Green Bay Must Overcome Clear Disadvantages",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0RrekdwVDdHUjZUcXJINV82WWx3RF9ISjFQSFBFUU5FN3NNSFRIWVFhcnZlMGt4Znl5dW96ZURLZjlpT3BNQzJ0UlVXNG5wVWNuUV9TZ3JLS2xNRXZMNEYxS2x3cGY4ekIwcDQ5SnRGSTlNbGxiMnB3WVFsX1R3THRVdGg5TnBJaklUWE1HYzZGbVRPeHB0REJYVzZkbVpObjY1Qg?oc=5",
+     "source": "Sports Illustrated",
+     "pub": "Wed, 23 Dec 2026 14:30:37 GMT"
     }
    ],
    "fti_count": 5
@@ -444,8 +444,8 @@
     "portal",
     "dickert",
     "jake",
-    "bryce",
-    "underwood"
+    "enter",
+    "bryce"
    ],
    "headline_count": 100,
    "headlines": [
@@ -474,10 +474,10 @@
      "pub": "Fri, 25 Dec 2026 19:04:02 GMT"
     },
     {
-     "title": "Rob Ezell's arrival plus Bryce Underwood's exit at Michigan football make it seem inevitable that Wake Forest QB Gio Lopez is on his way. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Brett Davis, IMAGN IMAGES via Reuters Connect",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3B3YkMxcWJ3OU1rOWl5ZEpEcEJ0SHY0UmdzR3pwTG9NcE9MSm1Hb241N3JOeTBDdnVrSXlpalFLR0VUZTJ1d2NzQ3RCZm9DOE9LWlVsMHVkc3F1UU5QYjNmRGFIMGwwSnVoUnY3cnBZOVVwUGsyWnhMVkNpM211MFB0TGxMeFVUYmhfRDhaOFlFNHI4eFdISUhpQUR6MFhFRWtlM0dnalNGWExEZldRajFjQXJoV0huOE1obHp4d0pPamE1WE9uOWVsWWVIRl9DNkk0ZW1zSGdTVk85Qnc?oc=5",
+     "title": "Michigan football coach Jake Dickert said his approach to player retention and transfer portal acquisition centers around a \"production-based model.\" See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Junfu Han, Detroit Free Press",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3NpNEx2ZnZ6STlSTklhcEYwR19FTU1Na2p2dno4NXZjTmluN09ucVY0aHZRZDR6UTJZSXZrZFdTc1pSQXd4OVg0MUNMT2JLUjV1MXhhcUgtODdqMU1YaHVWeVBkQk9WWXotOVZvaHV6QXFpRXl5a1M4RzJkUmh1X2hOd0o0R1pRLWkxdVRfRTR5cW1ZbHZVVk9jWmNFSGR3ZkN5Slk4WTF1c1pWRjVhWjRtN2NTQXI0WnFTem53MlJIV2d3MTFRSHBBNXVvWVlyMjkxd1JIb0tQd0tWX1NF?oc=5",
      "source": "Facebook",
-     "pub": "Tue, 22 Dec 2026 12:30:07 GMT"
+     "pub": "Wed, 23 Dec 2026 01:00:18 GMT"
     }
    ],
    "fti_count": 4
@@ -815,26 +815,5 @@
    "url": "https://viralstyle.com/kebystore/winter-hat-beanie-go-browns"
   }
  ],
- "moments": [
-  {
-   "title": "Rob Ezell's arrival plus Bryce Underwood's exit at Michigan football make it seem inevitable that Wake Forest QB Gio Lopez is on his way. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Brett Davis, IMAGN IMAGES via Reuters Connect",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3B3YkMxcWJ3OU1rOWl5ZEpEcEJ0SHY0UmdzR3pwTG9NcE9MSm1Hb241N3JOeTBDdnVrSXlpalFLR0VUZTJ1d2NzQ3RCZm9DOE9LWlVsMHVkc3F1UU5QYjNmRGFIMGwwSnVoUnY3cnBZOVVwUGsyWnhMVkNpM211MFB0TGxMeFVUYmhfRDhaOFlFNHI4eFdISUhpQUR6MFhFRWtlM0dnalNGWExEZldRajFjQXJoV0huOE1obHp4d0pPamE1WE9uOWVsWWVIRl9DNkk0ZW1zSGdTVk85Qnc?oc=5",
-   "source": "Facebook",
-   "pub": "Tue, 22 Dec 2026 12:30:07 GMT",
-   "collection": "michigan",
-   "entities": [
-    "bryce underwood"
-   ]
-  },
-  {
-   "title": "Jerry Jones, Dak Prescott reiterate desire to keep George Pickens with Cowboys long-term",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWHNxNTYwSVVwZHk3QkttdzlTaW45LWhEcDJ4NGo5dlhlZmZ2S0tCZUtESUpJTWJmMWxtaVNuOEpWOEtval9yekZjaTQ5ZGpNYUlnaG9yRkJNcVNvSmlEMU92eUxtVG1SeXJiVnctRS0wbnpnN290RlVPYlM4blF0Y1BwM1kyX1FPNEtRUDVWamRheThwdU5KNmtaYTROLWRITm9uUGNkdjFLbU0yU09GMXdfVGNsZlNXUnp2Zmlhbw?oc=5",
-   "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-   "pub": "Mon, 28 Dec 2026 06:40:05 GMT",
-   "collection": "dallas-cowboys",
-   "entities": [
-    "dak prescott"
-   ]
-  }
- ]
+ "moments": []
 }
