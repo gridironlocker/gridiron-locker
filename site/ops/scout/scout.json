@@ -2,7 +2,7 @@
  "generated": "2026-12-30",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 20,
+ "peak_mentions": 26,
  "stats": {
   "products": 97,
   "collections": 4,
@@ -11,7 +11,7 @@
   "hot": 0,
   "throwback": 11,
   "steady": 86,
-  "gaps": 3,
+  "gaps": 4,
   "moments": 1,
   "tracked_names": 18,
   "dead_campaigns": 66
@@ -19,7 +19,7 @@
  "fti_rows": [
   {
    "name": "bryce underwood",
-   "mentions": 20,
+   "mentions": 26,
    "index": 100,
    "status": "trending",
    "gap": false,
@@ -28,8 +28,8 @@
   },
   {
    "name": "shedeur sanders",
-   "mentions": 20,
-   "index": 100,
+   "mentions": 19,
+   "index": 73,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -37,8 +37,8 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 14,
-   "index": 70,
+   "mentions": 16,
+   "index": 62,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -47,7 +47,7 @@
   {
    "name": "dak prescott",
    "mentions": 10,
-   "index": 50,
+   "index": 38,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -55,62 +55,62 @@
   },
   {
    "name": "ceedee lamb",
-   "mentions": 8,
-   "index": 40,
+   "mentions": 6,
+   "index": 23,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
   },
   {
-   "name": "denzel ward",
-   "mentions": 2,
-   "index": 10,
-   "status": "steady",
-   "gap": false,
-   "shoppable": true,
+   "name": "todd monken",
+   "mentions": 4,
+   "index": 15,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
    "collection": "cleveland-browns"
   },
   {
    "name": "deshaun watson",
    "mentions": 2,
-   "index": 10,
+   "index": 8,
    "status": "steady",
    "gap": false,
    "shoppable": false,
    "collection": "cleveland-browns"
-  },
-  {
-   "name": "micah parsons",
-   "mentions": 2,
-   "index": 10,
-   "status": "steady",
-   "gap": false,
-   "shoppable": true,
-   "collection": "green-bay-packers"
   },
   {
    "name": "myles garrett",
    "mentions": 2,
-   "index": 10,
+   "index": 8,
    "status": "steady",
    "gap": false,
    "shoppable": true,
    "collection": "cleveland-browns"
   },
   {
-   "name": "todd monken",
-   "mentions": 2,
-   "index": 10,
+   "name": "denzel ward",
+   "mentions": 1,
+   "index": 4,
+   "status": "steady",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
+   "name": "jordan marshall",
+   "mentions": 1,
+   "index": 4,
    "status": "steady",
    "gap": false,
    "shoppable": false,
-   "collection": "cleveland-browns"
+   "collection": "michigan"
   },
   {
    "name": "josh jacobs",
    "mentions": 1,
-   "index": 5,
+   "index": 4,
    "status": "steady",
    "gap": false,
    "shoppable": false,
@@ -144,15 +144,6 @@
    "collection": "green-bay-packers"
   },
   {
-   "name": "jordan marshall",
-   "mentions": 0,
-   "index": 0,
-   "status": "quiet",
-   "gap": false,
-   "shoppable": false,
-   "collection": "michigan"
-  },
-  {
    "name": "kevin stefanski",
    "mentions": 0,
    "index": 0,
@@ -171,6 +162,15 @@
    "collection": "michigan"
   },
   {
+   "name": "micah parsons",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
+   "gap": false,
+   "shoppable": true,
+   "collection": "green-bay-packers"
+  },
+  {
    "name": "robert tonyan",
    "mentions": 0,
    "index": 0,
@@ -183,8 +183,8 @@
  "gaps": [
   {
    "name": "matt lafleur",
-   "mentions": 14,
-   "index": 70,
+   "mentions": 16,
+   "index": 62,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -193,7 +193,7 @@
   {
    "name": "dak prescott",
    "mentions": 10,
-   "index": 50,
+   "index": 38,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -201,12 +201,21 @@
   },
   {
    "name": "ceedee lamb",
-   "mentions": 8,
-   "index": 40,
+   "mentions": 6,
+   "index": 23,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
+  },
+  {
+   "name": "todd monken",
+   "mentions": 4,
+   "index": 15,
+   "status": "trending",
+   "gap": true,
+   "shoppable": false,
+   "collection": "cleveland-browns"
   }
  ],
  "collections": [
@@ -220,16 +229,26 @@
    "avg_price": 23.3,
    "hot": 0,
    "throwback": 0,
-   "gaps": [],
+   "gaps": [
+    {
+     "name": "todd monken",
+     "mentions": 4,
+     "index": 15,
+     "status": "trending",
+     "gap": true,
+     "shoppable": false,
+     "collection": "cleveland-browns"
+    }
+   ],
    "top_terms": [
     "browns",
     "cleveland",
     "playoff",
     "baltimore",
     "sanders",
+    "shedeur",
     "stadium",
-    "playoffs",
-    "shedeur"
+    "playoffs"
    ],
    "headline_count": 100,
    "headlines": [
@@ -246,16 +265,16 @@
      "pub": "Mon, 28 Dec 2026 16:23:36 GMT"
     },
     {
-     "title": "Cleveland Browns news: Turning the page to Baltimore",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaHlKaDFXSGVKQloydFJlTXBEbXlmcFVIM0FjbzVJanYzSG5tRVBQQ0xQYUd5dEMzRTN0WkhLQ2tpaVNqc2x4OTBqVXMtNmp2SkRHMDE3UzdlMXJyelFDWldZWGhibEtBOVpDV3lhLWFpdWJXdUE2MHdrZVhKVDVVeXhLaWNxakk4QS1xQmhHVWhadFVBcW5hQ1ZjSURSMEp3eU1CMWxPanpVRVoxS3pF?oc=5",
-     "source": "Dawgs By Nature",
-     "pub": "Wed, 23 Dec 2026 11:00:00 GMT"
-    },
-    {
      "title": "Cleveland Browns' $600 million in state funding for new stadium is on hold",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOHo0WU1zdWViVnEwZlFpSlBXdmFYem01d21sald3ZGlKX2NwRlN1WTBYZ1NqQkVIU0NIY1hMcEl3VGhLTkZKX0lpMV9fVVBmcTYyYkx4RFZvNC11Ml9lR2l6M0ZpMEZCOVdVZmJacnM2bDVDUWpjN3kyOVhxbmNsR3hLSDQxY2dSUzhwZHJqVWdpRVVCanNfaXdxanpJYkJjaUNybmZ4NHlscTFZOXRWaUVhbTBSQXJUZzNSM25GSzktRFowRmZnMXg0VUNKdkRjM056Yw?oc=5",
      "source": "Yahoo Sports",
      "pub": "Wed, 23 Dec 2026 18:43:34 GMT"
+    },
+    {
+     "title": "It's Getting More Difficult to See These 3 Browns Return to Cleveland in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUGhva2lVNk9sQUlRb0J6c3FYSlZVOWNwaHRjRlpaVTU0UlpRSlZFRXFoY3FPS21kVGNCWFg0NERhV2RGSFVKNmEteEp1TEtuN2tPY2t4NVZuMC0tSjUyR09DMzR3VlpyQVAwTHlsVjZ0NDhFZXIwdnBfQlNaSU4zQWttRXlMZVdmcmxzMm9wVmt0M1oyOE1fSDFoMUFGT3ZUdWVIbjEtVmFITzc3ekQ5WjRlUmVndzdLTHFCbElNM09kV2c?oc=5",
+     "source": "Sports Illustrated",
+     "pub": "Wed, 30 Dec 2026 19:00:05 GMT"
     },
     {
      "title": "Cleveland Browns' playoff chances take a hit after comeback bid falls short in 23-20 loss to Baltimore Ravens",
@@ -280,7 +299,7 @@
     {
      "name": "dak prescott",
      "mentions": 10,
-     "index": 50,
+     "index": 38,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -288,8 +307,8 @@
     },
     {
      "name": "ceedee lamb",
-     "mentions": 8,
-     "index": 40,
+     "mentions": 6,
+     "index": 23,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -301,15 +320,15 @@
     "dallas",
     "jerry",
     "jones",
-    "loss",
     "schottenheimer",
     "brian",
+    "loss",
     "coach"
    ],
    "headline_count": 100,
    "headlines": [
     {
-     "title": "Updates: Injury status on Schoon, Lamb; more",
+     "title": "Updates: Cowboys WR to undergo surgery",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xa18zanNFenFQcEhPYjVIeXBrT3Z5cnhHTjFnLXVqZ0phOWlDeThhb2lHVlFzMWYyU29CNV8tSUpNYlNkZjRDNUplekN0RGZHQWp6YURpZmljOUplbWIxN1loQlR5TmM?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
      "pub": "Sun, 27 Dec 2026 08:00:00 GMT"
@@ -354,8 +373,8 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 14,
-     "index": 70,
+     "mentions": 16,
+     "index": 62,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -366,11 +385,11 @@
     "packers",
     "green",
     "chicago",
-    "christmas",
     "matt",
     "lafleur",
-    "playoff",
-    "loss"
+    "christmas",
+    "loss",
+    "watch"
    ],
    "headline_count": 100,
    "headlines": [
@@ -437,10 +456,10 @@
      "pub": "Sun, 27 Dec 2026 14:56:54 GMT"
     },
     {
-     "title": "Michigan football rumors: Gio Lopez following Jake Dickert to Wolverines is no sure thing",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOTY2MDRWWVNnMHJ1MFRiSEhJSnJxT2F3c0ZmOGhzNi1YRG1WUzlOWVpESHd4M1FUOC01aXRMLU1TVzdHYUt5cVFPakdubXAzcm1Mc2pfZ0RvRHJzN00xbFVzTGxKZXlBSlZZbnViQTFxTEh3SzVuTUwxOUJiQU1RMWFLd1UxS1RjT0hTeWxaQkJkTThkc2lDRWJ6UlJDLTMwR3c?oc=5",
+     "title": "Michigan Football Loses Player With Deep Family Ties to Wolverines",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZTBwR3l6MGRmYXlmVmFQZWMzRFRKU19leHZxbDRHX3VCanVsVlVBTE5ITHZSeE9vdDdWY2hwZmZ6RGt4OGxXd0JKQnhfa3ZQcTE4eWxsMVFqOGRXX0poRkxQdG5uVWNIZjFiREZtSUdXY2xpcGdraFNMMGo5dFlaUG1fb2dDQUNpbEczZk5jVGdsR0h2WXdFRjM5cVQxUEEwOVVr?oc=5",
      "source": "Yahoo Sports",
-     "pub": "Sun, 27 Dec 2026 18:06:13 GMT"
+     "pub": "Wed, 30 Dec 2026 15:45:00 GMT"
     },
     {
      "title": "Two more Michigan players set to transfer, including a coach\u2019s son",
@@ -458,7 +477,7 @@
      "title": "Michigan Football loses another 2027 recruit following coaching change",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1U2ajN5RkVFMVBodXdRam9FWVppdnJsOTJ1WDhVcnZyZElmbmZJbzNQcFZUSHRJeXM0OHBZR3J0QzB3UTJNcUdpRWdnX2RXbFh0NEp2WHBWbTlPOHlxRDNidzhmYWR4UWotZFRkRS05SG5kb18tZHlRQy0wLWZjVHlLOVdtZ1NHMkFybFhCZ1hSTWpMakduY2dHRk9WTlp0WVEyQUNPV0ktNGVyUERUdHZRYXV0NFdQN1E?oc=5",
      "source": "Maize n Brew",
-     "pub": "Sun, 27 Dec 2026 12:00:00 GMT"
+     "pub": "Mon, 28 Dec 2026 17:00:00 GMT"
     }
    ],
    "fti_count": 4
@@ -798,13 +817,13 @@
  ],
  "moments": [
   {
-   "title": "Can't-Miss Play: Denzel Ward's 53-yard TD off of Henry's fumble trims Ravens' lead to 20-19",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdmxkNFR4Nk9EMlZMWlRfZUlGeVBrbl9oZmJLTUpILXlfdlR4Vmg4WHhiZXVhSTgyWXpsWG16bnJuWGxIb2xqNUFjQTRqVlNJaENFZkhCNS1xVThoT3JlczAtWVhUcklKM1pmNzZGMTlTYmI2aF9yd2NsOUNhSnRzUmF1cFRwbGJDa0xkeHBkUDVNQ3pCN08tdkQ4Y3hkMFVDb1hPeUhpaWdtVUZGNzhORzNZcWFKNXc?oc=5",
-   "source": "NFL.com",
-   "pub": "Sun, 27 Dec 2026 21:11:12 GMT",
-   "collection": "cleveland-browns",
+   "title": "Green Bay Packers News: A Matt LaFleur move might shake up NFL offseason",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWE9pc2dTaHpTbmlhNjlFdjA4LURXSElCSHM5cTc0Q1h6RmpOaXVMcXhnT2t5TU94OUExSTFmUHpBN2ZrQXoyUUlETXVZMl9HdDh6bXhQYmN2MXpRTVJJcmNvM2tyZGJfNDhocEJlanJKb3pJTVNydXN4UWFleHFycUlicFZBU1k?oc=5",
+   "source": "Yahoo Sports",
+   "pub": "Wed, 30 Dec 2026 14:42:03 GMT",
+   "collection": "green-bay-packers",
    "entities": [
-    "denzel ward"
+    "matt lafleur"
    ]
   }
  ]
