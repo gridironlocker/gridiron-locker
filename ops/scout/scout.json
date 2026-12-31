@@ -2,7 +2,7 @@
  "generated": "2026-12-31",
  "window_days": 10,
  "fti_formula": "round(100 * entity_mentions / peak_mentions_in_window)",
- "peak_mentions": 28,
+ "peak_mentions": 20,
  "stats": {
   "products": 97,
   "collections": 4,
@@ -18,18 +18,9 @@
  },
  "fti_rows": [
   {
-   "name": "shedeur sanders",
-   "mentions": 28,
-   "index": 100,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "cleveland-browns"
-  },
-  {
    "name": "bryce underwood",
-   "mentions": 18,
-   "index": 64,
+   "mentions": 20,
+   "index": 100,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -37,17 +28,26 @@
   },
   {
    "name": "matt lafleur",
-   "mentions": 14,
-   "index": 50,
+   "mentions": 19,
+   "index": 95,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "green-bay-packers"
   },
   {
+   "name": "shedeur sanders",
+   "mentions": 17,
+   "index": 85,
+   "status": "trending",
+   "gap": false,
+   "shoppable": true,
+   "collection": "cleveland-browns"
+  },
+  {
    "name": "dak prescott",
    "mentions": 12,
-   "index": 43,
+   "index": 60,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -56,25 +56,16 @@
   {
    "name": "ceedee lamb",
    "mentions": 9,
-   "index": 32,
+   "index": 45,
    "status": "trending",
    "gap": true,
    "shoppable": false,
    "collection": "dallas-cowboys"
   },
   {
-   "name": "micah parsons",
-   "mentions": 8,
-   "index": 29,
-   "status": "trending",
-   "gap": false,
-   "shoppable": true,
-   "collection": "green-bay-packers"
-  },
-  {
    "name": "todd monken",
    "mentions": 6,
-   "index": 21,
+   "index": 30,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -83,7 +74,7 @@
   {
    "name": "denzel ward",
    "mentions": 3,
-   "index": 11,
+   "index": 15,
    "status": "trending",
    "gap": false,
    "shoppable": true,
@@ -92,7 +83,7 @@
   {
    "name": "deshaun watson",
    "mentions": 2,
-   "index": 7,
+   "index": 10,
    "status": "steady",
    "gap": false,
    "shoppable": false,
@@ -101,7 +92,7 @@
   {
    "name": "jordan love",
    "mentions": 1,
-   "index": 4,
+   "index": 5,
    "status": "steady",
    "gap": false,
    "shoppable": true,
@@ -110,7 +101,7 @@
   {
    "name": "jordan marshall",
    "mentions": 1,
-   "index": 4,
+   "index": 5,
    "status": "steady",
    "gap": false,
    "shoppable": false,
@@ -119,7 +110,7 @@
   {
    "name": "josh jacobs",
    "mentions": 1,
-   "index": 4,
+   "index": 5,
    "status": "steady",
    "gap": false,
    "shoppable": false,
@@ -162,6 +153,15 @@
    "collection": "michigan"
   },
   {
+   "name": "micah parsons",
+   "mentions": 0,
+   "index": 0,
+   "status": "quiet",
+   "gap": false,
+   "shoppable": true,
+   "collection": "green-bay-packers"
+  },
+  {
    "name": "myles garrett",
    "mentions": 0,
    "index": 0,
@@ -183,8 +183,8 @@
  "gaps": [
   {
    "name": "matt lafleur",
-   "mentions": 14,
-   "index": 50,
+   "mentions": 19,
+   "index": 95,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -193,7 +193,7 @@
   {
    "name": "dak prescott",
    "mentions": 12,
-   "index": 43,
+   "index": 60,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -202,7 +202,7 @@
   {
    "name": "ceedee lamb",
    "mentions": 9,
-   "index": 32,
+   "index": 45,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -211,7 +211,7 @@
   {
    "name": "todd monken",
    "mentions": 6,
-   "index": 21,
+   "index": 30,
    "status": "trending",
    "gap": true,
    "shoppable": false,
@@ -233,7 +233,7 @@
     {
      "name": "todd monken",
      "mentions": 6,
-     "index": 21,
+     "index": 30,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -243,12 +243,12 @@
    "top_terms": [
     "browns",
     "cleveland",
-    "shedeur",
-    "sanders",
     "playoff",
+    "sanders",
+    "shedeur",
     "baltimore",
-    "loss",
-    "todd"
+    "injury",
+    "monken"
    ],
    "headline_count": 100,
    "headlines": [
@@ -271,10 +271,10 @@
      "pub": "Mon, 28 Dec 2026 16:23:36 GMT"
     },
     {
-     "title": "It's Getting More Difficult to See These 3 Browns Return to Cleveland in 2027",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUGhva2lVNk9sQUlRb0J6c3FYSlZVOWNwaHRjRlpaVTU0UlpRSlZFRXFoY3FPS21kVGNCWFg0NERhV2RGSFVKNmEteEp1TEtuN2tPY2t4NVZuMC0tSjUyR09DMzR3VlpyQVAwTHlsVjZ0NDhFZXIwdnBfQlNaSU4zQWttRXlMZVdmcmxzMm9wVmt0M1oyOE1fSDFoMUFGT3ZUdWVIbjEtVmFITzc3ekQ5WjRlUmVndzdLTHFCbElNM09kV2c?oc=5",
+     "title": "3 New Year's Resolutions the Cleveland Browns Must Consider Heading Into 2027",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcGZ3Tm9sM1VZYVEyRGZsRkVjYl9IVmhOd3BKM0lUVERFaWo2T2QzVzExR210VDVjT190dHd3NEN1YmZXdEdwb2hlLVJiMXZKQnFiYnZESnZSS0pQbUxJbEE1UlF2NVZmdW95cW5ETzZnajBQeDNZYVFaMHExdVdobGxmeGZBb3lfcFV0MFJrelVWTVZRTXFKaWEyQ1lzVEM0WXRNNm9tX2ktLTVRNzhJdGx3bHF4S2NXdEVGclFZRklvLXM?oc=5",
      "source": "Sports Illustrated",
-     "pub": "Wed, 30 Dec 2026 19:00:05 GMT"
+     "pub": "Thu, 31 Dec 2026 14:59:04 GMT"
     },
     {
      "title": "Cleveland Browns' playoff chances take a hit after comeback bid falls short in 23-20 loss to Baltimore Ravens",
@@ -299,7 +299,7 @@
     {
      "name": "dak prescott",
      "mentions": 12,
-     "index": 43,
+     "index": 60,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -308,7 +308,7 @@
     {
      "name": "ceedee lamb",
      "mentions": 9,
-     "index": 32,
+     "index": 45,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -320,10 +320,10 @@
     "dallas",
     "jerry",
     "jones",
-    "schottenheimer",
     "loss",
     "brian",
-    "pickens"
+    "schottenheimer",
+    "bowl"
    ],
    "headline_count": 100,
    "headlines": [
@@ -334,28 +334,28 @@
      "pub": "Sun, 27 Dec 2026 08:00:00 GMT"
     },
     {
-     "title": "Dallas Cowboys star fined $100,000 for not complying with NFL media policy",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXNoNXd2dXhodF9KaU9IVVd4VmptVHJ3cHJVM2dQeWU0NndrcFBjNWdtVTJ3R2hMWjFud3k1N2RxeUpxMDZlNFlwUkY4VGVtUGpaQzhRTWdJSVg2RG1kZG91NlJVSmtSTjlXNnAzbElseXUwdHdjRWlJanNMZmRiOVgxSdIBgwFBVV95cUxNeTcxbHVoM1lWaDFIZnpEN2dSNnV3WUF0M2lURm02MldFQUVvLW1sc216c1pkSnUzU2dQdWMxS1V3Z0xhTFFiRENxTE5xV2FWNF85Tk1MaDlOcXZqRFZFdHlza0xWYnctS0J5dFdfRkJ1RXMzOWpDR0FYcHVrME5YR05Maw?oc=5",
-     "source": "Fort Worth Star-Telegram",
-     "pub": "Wed, 30 Dec 2026 21:06:00 GMT"
-    },
-    {
      "title": "Game Report, 2026 Week 16: Jaguars 30, Cowboys 24",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRzJXRjY2aTlfVUVKUEFuR044ZnVkS29lUjJtRm5Tdm5kc0lnZjc1dkNFbjJnalR1dkJiX2pzMHowUGdwR3otVEJxU1dhaVNpd0tVSnNQWkRZMmpwdWR5SUFHMjRnbWFXNl9mMEI5U1B2UGNkTDJVMjhHZk1SZUN2Ng?oc=5",
      "source": "Jacksonville Jaguars",
      "pub": "Mon, 28 Dec 2026 06:22:21 GMT"
     },
     {
-     "title": "Exclusive: Dak Prescott offers update on his Dallas Cowboys future",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjFmUXlQZl9RbDBEd3l1MF96VGl2Vk9KdC01QlUyMThvWWVpOVp3aVBxMlRqMy1XVHpmZ3d0MDNuazFFckpvSjk2OE5sdDN2bDZGa3RiS2xTbGd4b3JQRHJWQk51aGUyRHpiTDM0S184X0cyazZjLWxDank1S01ZclZ6eFhtVXlvNmtKekhvMFNRSHRsTFJFc3B2MTFwMjRSMHJ5emRjcWdBcUpFYS0zTC1R?oc=5",
-     "source": "Dallas News",
-     "pub": "Wed, 30 Dec 2026 23:39:19 GMT"
-    },
-    {
      "title": "Jerry Jones vows to 'do things differently' when offseason approaches",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZUlKR2l2UzhsSWF5aWVCbzZvclNaWmp5dTdWcE1WWnJTc3lPMDBfVWhEQXhENU5uUk1CbEdjRkM1ZmtuVnAtTjQzNkxkUmYtTEJQM1ZfYlFmSXF5TjRSczB5WVBZWjN5cHpxSFphTlZrZEk5bFRYVzBSYmE4ejN2czJ4N2VkSGlpaTVsRGFDbDFrSWZSWm5jUnZTTlg2TEtwSWNaeQ?oc=5",
      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
      "pub": "Mon, 28 Dec 2026 06:50:41 GMT"
+    },
+    {
+     "title": "Jerry Jones: 'There will be some changes made' with Cowboys after 2026 season",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXI5Uy0zYkhOX0QxYzZ5WUgzaURwS2djMGJ2bThNX0xnMTBxR25hNHRxX1hoUU1hX1NTa0ZfMERrT2hCN3hrcDlZMjhpMFM0YUNuQU5fNzdVTDNTaWgxcFNRdE9vOHNFNjd4aUFPQVFqY25KaGQzU1hQSmZJNlZjdGlrenJKekJRVlVYbngySlhIZVRhX1k5MWFkcEctRFVraEhubzJlWHAzWDRES0E?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "pub": "Tue, 29 Dec 2026 16:35:40 GMT"
+    },
+    {
+     "title": "Joey Porter Jr. on first year in Dallas, future with Cowboys and more",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVk1ckt5U2JINlNaWjV6ZXMtbUdoNmYyMk4zekRObGhjUUVhUDhrSGF0WmdpV0FGb09Lbmp1RkMwRVZxQWhfU0lTV3pMRHJtelhnUnFhV2ZQYlk5T3lpbHBzbFU2cFRzdzk3RUFId09BcUpmS2p1MU4zT0xzV25KVTJhSUZybzFYNF9vY2ZFYlJZV29jMXFoTW1FTGh6Z01vVVMzdw?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "pub": "Wed, 23 Dec 2026 08:00:00 GMT"
     }
    ],
    "fti_count": 2
@@ -373,8 +373,8 @@
    "gaps": [
     {
      "name": "matt lafleur",
-     "mentions": 14,
-     "index": 50,
+     "mentions": 19,
+     "index": 95,
      "status": "trending",
      "gap": true,
      "shoppable": false,
@@ -385,9 +385,9 @@
     "packers",
     "green",
     "chicago",
-    "christmas",
-    "matt",
     "lafleur",
+    "matt",
+    "christmas",
     "loss",
     "watch"
    ],
@@ -400,10 +400,16 @@
      "pub": "Fri, 25 Dec 2026 08:00:00 GMT"
     },
     {
-     "title": "Grading the Chicago Bears vs. the Green Bay Packers",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGk2X2dBWldIQktMcEdweENGVEYyempvSE5pbVZnUGdtaUktbnYxME9lak9UQzRpWVdBQlZoMDFVZ3ptY2RFWW1iUkEtU0twOURETzVEcUE4VWl6NG41SjZ6UWRoWWZBcFlNb2tfYnFSSFFWNFhWZDNzem5SXzNtWjBDOHXSAYoBQVVfeXFMTmNwMGM0Z3A5Rk1KakN3ZFVRcHhmcXN2QkxQREdjUGFaRHVYQTBUbVNkalBmYm04YTVZWlZleC1VTWhsYlExV19TVmQxRXF1M3JEVW1nSE4tTjdtdUZDQVRjRG9SNFg3dXFvYXlVbW5DcnAwTURfc2FMWXZpMjVhMG9ScFlTeE5UalVR?oc=5",
-     "source": "FOX 32 Chicago",
-     "pub": "Fri, 25 Dec 2026 21:11:19 GMT"
+     "title": "Green Bay Packers vs. Chicago Bears: How to watch the Christmas Day NFL game",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQVdOSmVmUkNHUlFUMG9RQzNrY29pa3F2N2xiM0l5SjB0U0JLVGI3YnhMVlBmX2RGRkJ0Y0JXbXF0dDRQM3RmbDRvc1A1V29kamozRkdBcGVYdW1rTmVUZEgwOXlVXzFFVkVfX0lQNVctcU56eUNWS2ZBb2phRlpJMlJqQlVQVURRYnp1YjV5bUpRRHlJaFZlVHY2SVVEMGlDODM5ZWhReTliQ191R0UwMXZDak9UMVN5UldLX045N1Z4YmVP?oc=5",
+     "source": "Yahoo Sports",
+     "pub": "Fri, 25 Dec 2026 11:30:00 GMT"
+    },
+    {
+     "title": "Three New Year\u2019s resolutions for the Packers",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORnIzemRFLXhZSGxYSUtVNE9yRWFibC16R200dEJKNy1nQ1NOZzR4T05JUVlpajNhbVRsZkExcHlPSDJnYVVsZzlHWHkwSWhMOHNoZ0w1b1FyS0haM2lOcjlLaVI3OURlLXplLTdaY09PQlpYcER5U0NsRmZFYTk0bGd5cENZQVBkRmFwZEQ5WnV6X092RWhSbU9rNmVrZE9RWXhMT0NoaDBRVWp3TlIyeVpxMlVodXhVazFYMXJ1OFYxMGVWeFlXWGxn?oc=5",
+     "source": "Acme Packing Company",
+     "pub": "Thu, 31 Dec 2026 18:21:15 GMT"
     },
     {
      "title": "D'Andre Swift scores 2 TDs as Chicago Bears beat Green Bay Packers 21-19 to clinch playoff spot at Soldier Field on Christmas Day",
@@ -416,12 +422,6 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OQU44THU4eGdFT2VxTzA2MGZPWVdoMlNuc2JLbmVjeHBKbzBfeGtmcFJORkR0UVBwc2o2RVhaMzdHeGxRNmFRdENJRGg2WkQyZ181YlNUTFdCbGhBajBRSmtCazBqTkVNdmMwamwzV2l5MjNxZmZ4bl9Bekw?oc=5",
      "source": "Green Bay Packers \u2013 packers.com",
      "pub": "Fri, 25 Dec 2026 16:31:08 GMT"
-    },
-    {
-     "title": "Chicago Leaves Green Bay Coal For Christmas: 3 Takeaways From Bears' Win vs. Packers",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdmNaS0ZjVWg2SDF4UVl1N2VjZUp4UEtubnRPY2J5OWVwQXg0MEQ1QjBtQl9aUEZWYkhXRUtVUXYyOHVtbUY3V2RaXzBuNHdCeEJCWm5ZeDltTVJDX2Y0a3g5c3pOZklSVDdrbFJhcllCSkZOaEVna0lVYk5pLVI0WtIBgAFBVV95cUxNQ2pxd2hBX1RDUUVvUFNEdUwtZl9tRXRLTXVucVZVcjI5cWYyYmdBa25IcWxxWjI2a1RYYzhRVnZkajNyWkx0ckVON2x2ejhRX3BJeHRxc3BHYWR5Qk1OT3B2V3htX2RzaDFDX2Q1NHgzcVlVWDh4TEpiMjR3cFJCXw?oc=5",
-     "source": "FOX Sports",
-     "pub": "Fri, 25 Dec 2026 21:47:30 GMT"
     }
    ],
    "fti_count": 5
@@ -474,10 +474,10 @@
      "pub": "Fri, 25 Dec 2026 19:04:02 GMT"
     },
     {
-     "title": "Michigan Football Loses Player With Deep Family Ties to Wolverines",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZTBwR3l6MGRmYXlmVmFQZWMzRFRKU19leHZxbDRHX3VCanVsVlVBTE5ITHZSeE9vdDdWY2hwZmZ6RGt4OGxXd0JKQnhfa3ZQcTE4eWxsMVFqOGRXX0poRkxQdG5uVWNIZjFiREZtSUdXY2xpcGdraFNMMGo5dFlaUG1fb2dDQUNpbEczZk5jVGdsR0h2WXdFRjM5cVQxUEEwOVVr?oc=5",
-     "source": "Yahoo Sports",
-     "pub": "Wed, 30 Dec 2026 15:45:00 GMT"
+     "title": "Michigan Football loses another 2027 recruit following coaching change",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1U2ajN5RkVFMVBodXdRam9FWVppdnJsOTJ1WDhVcnZyZElmbmZJbzNQcFZUSHRJeXM0OHBZR3J0QzB3UTJNcUdpRWdnX2RXbFh0NEp2WHBWbTlPOHlxRDNidzhmYWR4UWotZFRkRS05SG5kb18tZHlRQy0wLWZjVHlLOVdtZ1NHMkFybFhCZ1hSTWpMakduY2dHRk9WTlp0WVEyQUNPV0ktNGVyUERUdHZRYXV0NFdQN1E?oc=5",
+     "source": "Maize n Brew",
+     "pub": "Mon, 28 Dec 2026 17:00:00 GMT"
     }
    ],
    "fti_count": 4
@@ -827,13 +827,14 @@
    ]
   },
   {
-   "title": "Harold Fannin Jr., Carson Schwesinger and Denzel Ward earn Pro Bowl honors",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDQyQ083TzZiaWpTWXd4Y3Q3N3c4Nkg1OGlvU3hLVGEzclBBSnJmWjV3NC1ialJ0Q2VBQ2V3eTNYYWNlcl9TamlWdmZkVkNac2RkOENhamhpZEdvZmtOQl85X0RNMFZSM1FIZkhlYmd2ZE1YNTRhVGUwdjJQMENQR0k1Mnd0dDRQQlRPbmJwSE00RU9hb2RLNmw2ajVwRENnbGM0WlR0bGRqRC14VkE?oc=5",
-   "source": "Cleveland Browns",
-   "pub": "Thu, 31 Dec 2026 03:06:53 GMT",
-   "collection": "cleveland-browns",
+   "title": "Green Bay Packers: Matt LaFleur explains why Jordan Love is a Pro Bowl snub",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU2xwemY2djIwcjNGcm93MHpHMjdPSkxSc1dwYTZxTWRvNTlmaDRQYlRTNDlqZEZJMGYtYXZoYnVUcW9LYjA5cGw4VDZJNFNXZmhEci1QVDRxeDhIR1NpRGg3MnRtck9zejdVdXdHdzE4Q0hxN3I1LTZCUzRXZ2tSRGJ0S01IeHVrNjhJ?oc=5",
+   "source": "Yahoo Sports",
+   "pub": "Thu, 31 Dec 2026 18:40:01 GMT",
+   "collection": "green-bay-packers",
    "entities": [
-    "denzel ward"
+    "jordan love",
+    "matt lafleur"
    ]
   },
   {
@@ -847,13 +848,13 @@
    ]
   },
   {
-   "title": "Exclusive: Dak Prescott offers update on his Dallas Cowboys future",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjFmUXlQZl9RbDBEd3l1MF96VGl2Vk9KdC01QlUyMThvWWVpOVp3aVBxMlRqMy1XVHpmZ3d0MDNuazFFckpvSjk2OE5sdDN2bDZGa3RiS2xTbGd4b3JQRHJWQk51aGUyRHpiTDM0S184X0cyazZjLWxDank1S01ZclZ6eFhtVXlvNmtKekhvMFNRSHRsTFJFc3B2MTFwMjRSMHJ5emRjcWdBcUpFYS0zTC1R?oc=5",
-   "source": "Dallas News",
-   "pub": "Wed, 30 Dec 2026 23:39:19 GMT",
+   "title": "CeeDee Lamb, Quinnen Williams and Cooper Beebe named to 2027 Pro Bowl team",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS12SnJ5RGdGNjdBa1FFbEY1bEN1RWpCaTBfSGU4MkgzT0NmOFFBMFNwNk4wWFhlSGxkcjVXeG9fZTJjby10WW92T2VHNUdvbkctclgtYkxyWFlTOU9xcXYyUF9CTVBydTdWS0owR1hFVkNhaEtESDhOTFRHVGRBenJ2TkdJVE13M2JkdFhDMkJ6WUYzM09hQkVnOW1nWi1TWDBSMzlRM2dHeW9D?oc=5",
+   "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+   "pub": "Thu, 31 Dec 2026 03:07:06 GMT",
    "collection": "dallas-cowboys",
    "entities": [
-    "dak prescott"
+    "ceedee lamb"
    ]
   }
  ]
